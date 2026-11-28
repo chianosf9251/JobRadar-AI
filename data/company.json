@@ -8391,6 +8391,7 @@
     "domain": "https://bmo.wd3.myworkdayjobs.com/External",
     "page": "https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs",
     "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Reporting-Automation---AI-Developer_R260025992",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Irving-TX-USA/Software-Developer----AI---Java---Python--AWS-_R260030751-1",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Software-Developer----Automations--AI--Dev-Ops-_R260022970",
@@ -8420,8 +8421,7 @@
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Cloud-AI-Platform-Engineer_R260023188",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Data-Scientist---AI-Enablement_R260020650-1",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Application-Developer---Loan-Servicing---AI-Enablement_R260021240",
-      "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Developer---Java--AWS---PL-SQL--AI-Assisted-Development-_R260018539",
-      "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733"
+      "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Developer---Java--AWS---PL-SQL--AI-Assisted-Development-_R260018539"
     ]
   },
   {
@@ -25803,7 +25803,8 @@
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Software-Engineer---Custom-I-O_R3581",
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Software-Engineer---Observability-Instrumentation_R3628",
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Software-Engineer_R2489",
-      "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Software-Engineer_R3732-1"
+      "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Software-Engineer_R3732-1",
+      "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Contract-Software-Engineer---TAG_R3560"
     ]
   },
   {
@@ -49062,7 +49063,8 @@
       "https://lifeattiktok.com/search/7706481808216688901",
       "https://lifeattiktok.com/search/7707222170826623285",
       "https://lifeattiktok.com/search/7708750900450134325",
-      "https://lifeattiktok.com/search/7711598958485408053"
+      "https://lifeattiktok.com/search/7711598958485408053",
+      "https://lifeattiktok.com/search/7317393782285256969"
     ]
   },
   {
