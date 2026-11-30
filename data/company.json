@@ -40835,9 +40835,7 @@
     "identifier": "quantbot",
     "domain": "https://www.quantbot.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/quantbot/jobs",
-    "urls": [
-      "https://www.quantbot.com/careers/4299458009?gh_jid=4299458009"
-    ]
+    "urls": []
   },
   {
     "name": "quantbot-technologies",
@@ -40845,7 +40843,9 @@
     "identifier": "quantbot-technologies",
     "domain": "https://www.quantbot.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/quantbot-technologies/jobs",
-    "urls": []
+    "urls": [
+      "https://www.quantbot.com/careers/4299458009?gh_jid=4299458009"
+    ]
   },
   {
     "name": "quantco-",
@@ -41947,7 +41947,8 @@
       "https://revvity.wd103.myworkdayjobs.com/external/job/Mumbai/AI-Engineer---HR_JR-045290",
       "https://revvity.wd103.myworkdayjobs.com/external/job/Mumbai/Full-Stack-AI-Engineering-Intern_JR-045768",
       "https://revvity.wd103.myworkdayjobs.com/external/job/Mumbai/Salesforce-Software-Engineer_JR-045512",
-      "https://revvity.wd103.myworkdayjobs.com/external/job/Taicang-Suzhou/Asist-Software-Engineer_JR-044630"
+      "https://revvity.wd103.myworkdayjobs.com/external/job/Taicang-Suzhou/Asist-Software-Engineer_JR-044630",
+      "https://revvity.wd103.myworkdayjobs.com/external/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080"
     ]
   },
   {
@@ -47103,6 +47104,7 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/Superhuman%20Platform%20Inc",
     "urls": [
+      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1183b091-e1b7-437a-a485-9f8c24abd4f9",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/134c282c-2837-44a8-9f7c-74ca39486490",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1779ef05-5a7a-4067-bd64-cbc6ab3e6b82",
@@ -47116,6 +47118,7 @@
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5a447015-a4c6-4406-b56a-fc3a01d78db3",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f1f25ee-709d-4ae0-ada4-d1f243bde89c",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/70c8445a-d886-4bc4-adfa-81c9ab662ccf",
+      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9c887f7f-e416-4ae5-92c5-fd41dc78feb1",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9f17378e-635a-4d92-9941-e38363afab4f",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/acaeff20-fc22-42fa-b9b1-f960d9d86601",
@@ -47130,9 +47133,7 @@
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/edb3c03d-5a9d-47ef-a3de-63fc5f742776",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/f5fbe278-477e-4afe-adab-fdccee4f224d",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fab20ff5-63c9-4ea4-a961-a08338140ed2",
-      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fdc2d301-8f93-408f-93c2-3a599943558a",
-      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
-      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf"
+      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fdc2d301-8f93-408f-93c2-3a599943558a"
     ]
   },
   {
