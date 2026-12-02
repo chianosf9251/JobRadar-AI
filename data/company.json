@@ -1126,7 +1126,8 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
       "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
       "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-      "https://job-boards.greenhouse.io/affirm/jobs/8201471003"
+      "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+      "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
     ]
   },
   {
@@ -1298,11 +1299,9 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
     "urls": [
       "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
-      "https://careers.airbnb.com/positions/8239930?gh_jid=8239930",
       "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
       "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-      "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-      "https://careers.airbnb.com/positions/8386065?gh_jid=8386065"
+      "https://careers.airbnb.com/positions/8360478?gh_jid=8360478"
     ]
   },
   {
@@ -5094,7 +5093,8 @@
       "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922923",
       "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922929",
       "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922930",
-      "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922931"
+      "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922931",
+      "https://apply.careers.microsoft.com/careers/job/1970393557078228"
     ]
   },
   {
@@ -10997,6 +10997,7 @@
       "https://careers.airbnb.com/positions/8189374?gh_jid=8189374",
       "https://careers.airbnb.com/positions/8214444?gh_jid=8214444",
       "https://careers.airbnb.com/positions/8227620?gh_jid=8227620",
+      "https://careers.airbnb.com/positions/8239930?gh_jid=8239930",
       "https://careers.airbnb.com/positions/8239985?gh_jid=8239985",
       "https://careers.airbnb.com/positions/8245428?gh_jid=8245428",
       "https://careers.airbnb.com/positions/8247303?gh_jid=8247303",
@@ -11004,6 +11005,7 @@
       "https://careers.airbnb.com/positions/8274152?gh_jid=8274152",
       "https://careers.airbnb.com/positions/8280222?gh_jid=8280222",
       "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
+      "https://careers.airbnb.com/positions/8386065?gh_jid=8386065",
       "https://careers.airbnb.com/positions/8386083?gh_jid=8386083",
       "https://careers.airbnb.com/positions/8397762?gh_jid=8397762",
       "https://careers.aqr.com/jobs?gh_jid=7493461&gh_jid=7493461",
@@ -11026,7 +11028,8 @@
       "https://careers.withwaymo.com/jobs?gh_jid=8250220",
       "https://careers.withwaymo.com/jobs?gh_jid=8257237",
       "https://careers.withwaymo.com/jobs?gh_jid=8257660",
-      "https://careers.withwaymo.com/jobs?gh_jid=8350687"
+      "https://careers.withwaymo.com/jobs?gh_jid=8350687",
+      "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896"
     ]
   },
   {
@@ -23923,6 +23926,8 @@
       "https://go.vansh.nyc/1Mv?s=y",
       "https://go.vansh.nyc/1Mw?s=y",
       "https://go.vansh.nyc/1My?s=y",
+      "https://go.vansh.nyc/1No?s=y",
+      "https://go.vansh.nyc/1Np?s=y",
       "https://go.vansh.nyc/1a0?s=y",
       "https://go.vansh.nyc/1a2?s=z",
       "https://go.vansh.nyc/1a3?s=z",
@@ -24562,8 +24567,7 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/1Np?s=y",
-      "https://go.vansh.nyc/1No?s=y"
+      "https://go.vansh.nyc/17r?s=y"
     ]
   },
   {
@@ -30035,7 +30039,8 @@
       "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616",
       "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/99856180864",
       "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-4-or-8-months/27595/101130613680",
-      "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-front-end-8-months/27595/102435217392"
+      "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-front-end-8-months/27595/102435217392",
+      "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704"
     ]
   },
   {
@@ -30205,11 +30210,11 @@
       "https://jobs.paccar.com/job/Kirkland-Summer-2026-Intern-Application-Developer-%28OH%29-WA-98033/1260990901/",
       "https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-(OH)-WA-98033/1451927133/?ats=successfactors",
       "https://jobs.paccar.com/job/Mount-Vernon-Software-Engineering-Intern-Powertrain-Development-WA-98273-9671/1290590101/?ats=successfactors",
+      "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors",
       "https://jobs.paccar.com/job/Renton-2027-Winter-Internship-Software-Developer-Intern-WA-98057/1435928733/?ats=successfactors",
       "https://jobs.paccar.com/job/Renton-Summer-Internship-IT-Applications-WA-98055/1256156801/?ats=successfactors",
       "https://jobs.paccar.com/job/Renton-Summer-Internship-IT-Applications-WA-98055/1389651133/?ats=successfactors",
-      "https://jobs.paccar.com/job/Sunnyvale-2026-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1292877901/?ats=successfactors",
-      "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors"
+      "https://jobs.paccar.com/job/Sunnyvale-2026-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1292877901/?ats=successfactors"
     ]
   },
   {
@@ -41161,8 +41166,9 @@
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11010",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11213",
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
-      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321"
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150"
     ]
   },
   {
