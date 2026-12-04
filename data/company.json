@@ -24649,7 +24649,9 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/1Sh?s=y",
+      "https://go.vansh.nyc/1Sw?s=y"
     ]
   },
   {
@@ -33839,6 +33841,7 @@
       "https://www.metacareers.com/profile/job_details/1527384832276536",
       "https://www.metacareers.com/profile/job_details/1531275108530663",
       "https://www.metacareers.com/profile/job_details/1531341668630704",
+      "https://www.metacareers.com/profile/job_details/1541306731151489",
       "https://www.metacareers.com/profile/job_details/1546217040431552",
       "https://www.metacareers.com/profile/job_details/1550400850050836",
       "https://www.metacareers.com/profile/job_details/1551507749512061",
@@ -34009,6 +34012,7 @@
       "https://www.metacareers.com/profile/job_details/1951694715520954",
       "https://www.metacareers.com/profile/job_details/1951742679122711",
       "https://www.metacareers.com/profile/job_details/1952991802037374",
+      "https://www.metacareers.com/profile/job_details/1954243639287507",
       "https://www.metacareers.com/profile/job_details/1967414873947303",
       "https://www.metacareers.com/profile/job_details/1971769233797453",
       "https://www.metacareers.com/profile/job_details/1973193599967591",
@@ -34321,9 +34325,7 @@
       "https://www.metacareers.com/profile/job_details/994911809842621",
       "https://www.metacareers.com/profile/job_details/997597222780035",
       "https://www.metacareers.com/profile/job_details/997644772875988",
-      "https://www.metacareers.com/profile/job_details/998357492128826",
-      "https://www.metacareers.com/profile/job_details/1541306731151489",
-      "https://www.metacareers.com/profile/job_details/1954243639287507"
+      "https://www.metacareers.com/profile/job_details/998357492128826"
     ]
   },
   {
@@ -48047,7 +48049,8 @@
       "https://www.tesla.com/careers/search/job/289480",
       "https://www.tesla.com/careers/search/job/289683",
       "https://www.tesla.com/careers/search/job/291767",
-      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308"
+      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308",
+      "https://www.tesla.com/careers/search/job/292179"
     ]
   },
   {
@@ -48171,12 +48174,12 @@
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019254",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019710",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019732",
+      "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019810",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019880",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019892",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020282",
       "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
-      "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388",
-      "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019810"
+      "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388"
     ]
   },
   {
@@ -50766,6 +50769,16 @@
     ]
   },
   {
+    "name": "usfoods",
+    "ats": "workday",
+    "identifier": "usfoods-usfoodscareersexternal",
+    "domain": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal",
+    "page": "https://usfoods.wd1.myworkdayjobs.com/wday/cxs/usfoods/usfoodscareersExternal/jobs",
+    "urls": [
+      "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
+    ]
+  },
+  {
     "name": "usnh",
     "ats": "workday",
     "identifier": "usnh-careers",
@@ -52692,9 +52705,9 @@
       "https://jobs.lever.co/woven-by-toyota/e1cec56f-71b8-42d5-9ffe-7572b193b54a",
       "https://jobs.lever.co/woven-by-toyota/e5ebcad9-b648-4d04-8c15-0d8dffb36190",
       "https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7",
+      "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
       "https://jobs.lever.co/woven-by-toyota/fce9aba6-af37-45c9-9263-503a9c01ef1b",
-      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff",
-      "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f"
+      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff"
     ]
   },
   {
