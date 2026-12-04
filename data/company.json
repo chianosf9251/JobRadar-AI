@@ -1339,7 +1339,8 @@
     "domain": "https://jobs.smartrecruiters.com",
     "page": "https://api.smartrecruiters.com/v1/companies/AJBell1/postings",
     "urls": [
-      "https://jobs.smartrecruiters.com/AJBell1/744000163169494"
+      "https://jobs.smartrecruiters.com/AJBell1/744000163169494",
+      "https://jobs.smartrecruiters.com/AJBell1/744000165075561"
     ]
   },
   {
@@ -5998,7 +5999,8 @@
       "https://ats.rippling.com/tive-careers/jobs/e7ed0c47-bf2e-4105-a793-e48dc0e0f710",
       "https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c",
       "https://ats.rippling.com/usare/jobs/8db9bb37-aa5f-40e0-96ac-d1c4ca796aeb",
-      "https://ats.rippling.com/veryable-careers/jobs/cf74672c-c9c5-4be5-8858-04abfd64c20f"
+      "https://ats.rippling.com/veryable-careers/jobs/cf74672c-c9c5-4be5-8858-04abfd64c20f",
+      "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077"
     ]
   },
   {
@@ -9295,11 +9297,11 @@
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Edge-AI-ML-Engineer_R29046",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Embedded-Software-Engineer---Audio-Tech_R29195",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Embedded-Software-Engineer-Co-op----Audio-Tech_R29278",
+      "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Portfolio-Software-Architect---Auto-Tech_R29179",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MI---Bloomfield-Hills/Acoustic-Systems-Engineering-Co-op_R29347",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MI---Bloomfield-Hills/Noise-Management-Systems-Engineer_R29115",
-      "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/United-States-Work-from-Home/Machine-Learning---AI-Engineer_R29361",
-      "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Portfolio-Software-Architect---Auto-Tech_R29179"
+      "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/United-States-Work-from-Home/Machine-Learning---AI-Engineer_R29361"
     ]
   },
   {
@@ -12031,6 +12033,7 @@
       "https://careers.cisco.com/global/en/job/2027194?ph_id=2027194",
       "https://careers.cisco.com/global/en/job/2027198?ph_id=2027198",
       "https://careers.cisco.com/global/en/job/2027200?ph_id=2027200",
+      "https://careers.cisco.com/global/en/job/2027201?ph_id=2027201",
       "https://careers.cisco.com/global/en/job/2027270?ph_id=2027270",
       "https://careers.cisco.com/global/en/job/2027271?ph_id=2027271",
       "https://careers.cisco.com/global/en/job/2027309?ph_id=2027309",
@@ -12128,6 +12131,7 @@
       "https://careers.cisco.com/global/en/job/2028942?ph_id=2028942",
       "https://careers.cisco.com/global/en/job/2028968?ph_id=2028968",
       "https://careers.cisco.com/global/en/job/2028975?ph_id=2028975",
+      "https://careers.cisco.com/global/en/job/2029007?ph_id=2029007",
       "https://careers.cisco.com/global/en/job/2029023?ph_id=2029023",
       "https://careers.cisco.com/global/en/job/2029065?ph_id=2029065",
       "https://careers.cisco.com/global/en/job/2029067?ph_id=2029067",
@@ -12173,6 +12177,7 @@
       "https://careers.cisco.com/global/en/job/2029950?ph_id=2029950",
       "https://careers.cisco.com/global/en/job/2029975?ph_id=2029975",
       "https://careers.cisco.com/global/en/job/2030029?ph_id=2030029",
+      "https://careers.cisco.com/global/en/job/2030040?ph_id=2030040",
       "https://careers.cisco.com/global/en/job/2030081?ph_id=2030081",
       "https://careers.cisco.com/global/en/job/2030084?ph_id=2030084",
       "https://careers.cisco.com/global/en/job/2030087?ph_id=2030087",
@@ -12207,6 +12212,7 @@
       "https://careers.cisco.com/global/en/job/2031248?ph_id=2031248",
       "https://careers.cisco.com/global/en/job/2031249?ph_id=2031249",
       "https://careers.cisco.com/global/en/job/2031257?ph_id=2031257",
+      "https://careers.cisco.com/global/en/job/2031259?ph_id=2031259",
       "https://careers.cisco.com/global/en/job/2031308?ph_id=2031308",
       "https://careers.cisco.com/global/en/job/2031310?ph_id=2031310",
       "https://careers.cisco.com/global/en/job/2031313?ph_id=2031313",
@@ -12226,11 +12232,7 @@
       "https://careers.cisco.com/global/en/job/2032304?ph_id=2032304",
       "https://careers.cisco.com/global/en/job/2032549?ph_id=2032549",
       "https://careers.cisco.com/global/en/job/2032564?ph_id=2032564",
-      "https://careers.cisco.com/global/en/job/2032589?ph_id=2032589",
-      "https://careers.cisco.com/global/en/job/2031259?ph_id=2031259",
-      "https://careers.cisco.com/global/en/job/2030040?ph_id=2030040",
-      "https://careers.cisco.com/global/en/job/2027201?ph_id=2027201",
-      "https://careers.cisco.com/global/en/job/2029007?ph_id=2029007"
+      "https://careers.cisco.com/global/en/job/2032589?ph_id=2032589"
     ]
   },
   {
@@ -22424,6 +22426,16 @@
     ]
   },
   {
+    "name": "glencoreuk",
+    "ats": "greenhouse",
+    "identifier": "glencoreuk",
+    "domain": "https://job-boards.eu.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/glencoreuk/jobs",
+    "urls": [
+      "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101"
+    ]
+  },
+  {
     "name": "gliacelltechnologies.applytojob.com",
     "ats": "custom",
     "identifier": "gliacelltechnologies.applytojob.com",
@@ -24606,7 +24618,15 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/1S0?s=y",
+      "https://go.vansh.nyc/1RT?s=y",
+      "https://go.vansh.nyc/1RU?s=y",
+      "https://go.vansh.nyc/1RW?s=y",
+      "https://go.vansh.nyc/1Rw?s=y",
+      "https://go.vansh.nyc/1RC?s=y",
+      "https://go.vansh.nyc/1RS?s=y",
+      "https://go.vansh.nyc/1Rx?s=y"
     ]
   },
   {
@@ -24671,6 +24691,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/100939146771473094-ml-software-engineer-genai-for-youth?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/100971067236852422-software-engineer-infrastructure-search-intelligence?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/100999358991737542-frontend-software-engineer-google-photos?sort_by=date&page=7",
+      "https://www.google.com/about/careers/applications/jobs/results/101001878258492102-software-engineer-xr-platform-automation-infra?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/101051533449142982-research-scientist-ai-safety-and-security?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/101055451801494214-wholepage-optimization-software-engineer-google-ads?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/101056866456347334-strategic-cloud-engineer-platform-and-ai-infrastructure?sort_by=date&page=1",
@@ -25706,8 +25727,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/99817746379743942-fullstack-software-engineer-genai-deepmind?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/99858021361820358-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/99875129290302150-npi-engineer-embedded-firmware-and-software-emerging-accelerator-software?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/101001878258492102-software-engineer-xr-platform-automation-infra?sort_by=date&page=7"
+      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2"
     ]
   },
   {
@@ -27896,7 +27916,8 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/icapitalnetwork/jobs",
     "urls": [
-      "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002"
+      "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002",
+      "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002"
     ]
   },
   {
@@ -33811,11 +33832,13 @@
       "https://www.metacareers.com/profile/job_details/1586604899752430",
       "https://www.metacareers.com/profile/job_details/1587760759663502",
       "https://www.metacareers.com/profile/job_details/1590348436203666",
+      "https://www.metacareers.com/profile/job_details/1598332891844375",
       "https://www.metacareers.com/profile/job_details/1600320521294242",
       "https://www.metacareers.com/profile/job_details/1602887798274791",
       "https://www.metacareers.com/profile/job_details/1603944021501959",
       "https://www.metacareers.com/profile/job_details/1610059107505555",
       "https://www.metacareers.com/profile/job_details/1611638196412238",
+      "https://www.metacareers.com/profile/job_details/1612644337209778",
       "https://www.metacareers.com/profile/job_details/1612676913871919",
       "https://www.metacareers.com/profile/job_details/1612727887131849",
       "https://www.metacareers.com/profile/job_details/1613643980303295",
@@ -33888,6 +33911,7 @@
       "https://www.metacareers.com/profile/job_details/1754853365771854",
       "https://www.metacareers.com/profile/job_details/1758173792115415",
       "https://www.metacareers.com/profile/job_details/1761926741754475",
+      "https://www.metacareers.com/profile/job_details/1763059401583227",
       "https://www.metacareers.com/profile/job_details/1765096791303185",
       "https://www.metacareers.com/profile/job_details/1766347491109788",
       "https://www.metacareers.com/profile/job_details/1768080781159715",
@@ -34271,10 +34295,7 @@
       "https://www.metacareers.com/profile/job_details/994911809842621",
       "https://www.metacareers.com/profile/job_details/997597222780035",
       "https://www.metacareers.com/profile/job_details/997644772875988",
-      "https://www.metacareers.com/profile/job_details/998357492128826",
-      "https://www.metacareers.com/profile/job_details/1612644337209778",
-      "https://www.metacareers.com/profile/job_details/1598332891844375",
-      "https://www.metacareers.com/profile/job_details/1763059401583227"
+      "https://www.metacareers.com/profile/job_details/998357492128826"
     ]
   },
   {
@@ -35905,6 +35926,7 @@
       "https://explore.jobs.netflix.net/careers/job/790318313236",
       "https://explore.jobs.netflix.net/careers/job/790318333462",
       "https://explore.jobs.netflix.net/careers/job/790318333614",
+      "https://explore.jobs.netflix.net/careers/job/790318335775",
       "https://explore.jobs.netflix.net/careers/job/790318346280",
       "https://explore.jobs.netflix.net/careers/job/790318346409",
       "https://explore.jobs.netflix.net/careers/job/790318406760",
@@ -35924,8 +35946,7 @@
       "https://explore.jobs.netflix.net/careers/job/790319560051",
       "https://explore.jobs.netflix.net/careers/job/790319610169",
       "https://explore.jobs.netflix.net/careers/job/790319836457",
-      "https://explore.jobs.netflix.net/careers/job?domain=netflix.com&pid=790313310824&location=any&domain=netflix.com&sort_by=new&job_index=5",
-      "https://explore.jobs.netflix.net/careers/job/790318335775"
+      "https://explore.jobs.netflix.net/careers/job?domain=netflix.com&pid=790313310824&location=any&domain=netflix.com&sort_by=new&job_index=5"
     ]
   },
   {
@@ -41480,7 +41501,8 @@
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
-      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389"
+      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
+      "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a"
     ]
   },
   {
@@ -42274,10 +42296,12 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/rivianvw.tech",
     "urls": [
+      "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
       "https://jobs.ashbyhq.com/rivianvw.tech/13eeb795-a5dd-4b5a-9b98-808e5ec357c2",
       "https://jobs.ashbyhq.com/rivianvw.tech/1530ba59-26f7-48f6-a15a-8fdddb61848a",
       "https://jobs.ashbyhq.com/rivianvw.tech/259f1a7c-3102-47a3-9919-c1174d9be89c/application",
       "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
+      "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
       "https://jobs.ashbyhq.com/rivianvw.tech/32f6b882-414f-4bac-959c-83691d120322",
       "https://jobs.ashbyhq.com/rivianvw.tech/356406ce-9df0-45b3-be3f-9bfa493db5d2",
       "https://jobs.ashbyhq.com/rivianvw.tech/3f314ca7-978e-4ad6-b527-0487a9a9598c/application",
@@ -42299,6 +42323,7 @@
       "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
       "https://jobs.ashbyhq.com/rivianvw.tech/b6017142-1123-4999-8c04-d6d3b897f8d9",
       "https://jobs.ashbyhq.com/rivianvw.tech/bc8e38eb-b68c-4234-a06a-99875df7d600",
+      "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
       "https://jobs.ashbyhq.com/rivianvw.tech/bede70c1-9c88-4772-aa0d-fccfc7b3994b",
       "https://jobs.ashbyhq.com/rivianvw.tech/c5c0f2e3-ae78-4ca6-94f8-b6940d3cdb69",
       "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1",
@@ -42308,10 +42333,7 @@
       "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
       "https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e",
       "https://jobs.ashbyhq.com/rivianvw.tech/f5aa59d9-4fdc-42d5-931d-efd9e6d96f2f",
-      "https://jobs.ashbyhq.com/rivianvw.tech/f9c41182-435b-45ae-88e8-691bb724989e",
-      "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
-      "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
-      "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083"
+      "https://jobs.ashbyhq.com/rivianvw.tech/f9c41182-435b-45ae-88e8-691bb724989e"
     ]
   },
   {
@@ -46578,8 +46600,8 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/startree/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/startree/jobs/6142775004",
-      "https://job-boards.greenhouse.io/startree/jobs/6235909004",
-      "https://job-boards.greenhouse.io/startree/jobs/6182426004"
+      "https://job-boards.greenhouse.io/startree/jobs/6182426004",
+      "https://job-boards.greenhouse.io/startree/jobs/6235909004"
     ]
   },
   {
@@ -47483,7 +47505,8 @@
     "page": "",
     "urls": [
       "https://synopsys.avature.net/careers/JobDetail/19909",
-      "https://synopsys.avature.net/careers/JobDetail/19943"
+      "https://synopsys.avature.net/careers/JobDetail/19943",
+      "https://synopsys.avature.net/careers/JobDetail/19962"
     ]
   },
   {
@@ -51593,7 +51616,8 @@
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Foundational-AI_REF088579W-1",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum_REF088578W-2",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF088591W-1",
-      "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF089919W-1"
+      "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF089919W-1",
+      "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W"
     ]
   },
   {
@@ -52659,7 +52683,8 @@
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95951",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96047",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96339",
-      "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96340"
+      "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96340",
+      "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625"
     ]
   },
   {
