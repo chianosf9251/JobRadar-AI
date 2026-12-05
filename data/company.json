@@ -5071,7 +5071,8 @@
       "https://apply.careers.microsoft.com/careers/job/1970393557073388?domain=microsoft.com&8fold_id=1970393557073388",
       "https://apply.careers.microsoft.com/careers/job/1970393557074611?domain=microsoft.com&8fold_id=1970393557074611",
       "https://apply.careers.microsoft.com/careers/job/1970393557074643?domain=microsoft.com&8fold_id=1970393557074643",
-      "https://apply.careers.microsoft.com/careers/job/1970393557076012?domain=microsoft.com&8fold_id=1970393557076012"
+      "https://apply.careers.microsoft.com/careers/job/1970393557076012?domain=microsoft.com&8fold_id=1970393557076012",
+      "https://apply.careers.microsoft.com/careers/job/1970393557113179?domain=microsoft.com&8fold_id=1970393557113179"
     ]
   },
   {
@@ -7822,16 +7823,6 @@
     "urls": [
       "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Olivette-MO-USA/Software-Engineer_R26_0000003648",
       "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Remote---USA/Software-Engineer_R26_0000002843"
-    ]
-  },
-  {
-    "name": "BC Pensions Career Site",
-    "ats": "oraclecloud",
-    "identifier": "fa-exby-saasfaprod1.fa.ocs.oraclecloud.com",
-    "domain": "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1013/job",
-    "page": "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1013%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
-    "urls": [
-      "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1013/job/227"
     ]
   },
   {
@@ -18613,6 +18604,17 @@
     "urls": []
   },
   {
+    "name": "efet.fa.us2.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "efet.fa.us2.oraclecloud.com",
+    "domain": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job",
+    "page": "https://efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1009%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/218257",
+      "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs/job/213354"
+    ]
+  },
+  {
     "name": "efficientcomputer",
     "ats": "greenhouse",
     "identifier": "efficientcomputer",
@@ -19838,6 +19840,16 @@
     ]
   },
   {
+    "name": "fa-exby-saasfaprod1.fa.ocs.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "fa-exby-saasfaprod1.fa.ocs.oraclecloud.com",
+    "domain": "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1013/job",
+    "page": "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1013%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fa-exby-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1013/job/227"
+    ]
+  },
+  {
     "name": "fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com",
     "ats": "oraclecloud",
     "identifier": "fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -20072,7 +20084,9 @@
     "identifier": "fhlbatl-fhlbatl",
     "domain": "https://fhlbatl.wd1.myworkdayjobs.com/fhlbatl",
     "page": "https://fhlbatl.wd1.myworkdayjobs.com/wday/cxs/fhlbatl/fhlbatl/jobs",
-    "urls": []
+    "urls": [
+      "https://fhlbatl.wd1.myworkdayjobs.com/fhlbatl/job/Atlanta-Georgia/Financial-Risk-Management-Data-and-Systems-Engineer_JR327"
+    ]
   },
   {
     "name": "fhlbc",
@@ -24011,6 +24025,8 @@
       "https://go.vansh.nyc/1Rw?s=y",
       "https://go.vansh.nyc/1Rx?s=y",
       "https://go.vansh.nyc/1S0?s=y",
+      "https://go.vansh.nyc/1Sh?s=y",
+      "https://go.vansh.nyc/1Sw?s=y",
       "https://go.vansh.nyc/1a0?s=y",
       "https://go.vansh.nyc/1a2?s=z",
       "https://go.vansh.nyc/1a3?s=z",
@@ -24649,9 +24665,7 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/1Sh?s=y",
-      "https://go.vansh.nyc/1Sw?s=y"
+      "https://go.vansh.nyc/i?s=y"
     ]
   },
   {
@@ -26902,17 +26916,6 @@
       "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Architecture-Software-Engineer---Architect-enGen-Undergradute-Intern_J289821",
       "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Epic-Systems-Analyst---Epic-AI-enGen-Undergraduate-Internship_J289801",
       "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Wexford-PA-15090-12351-Perry-Highway/RHVAC-Systems-Engineer-I-Wexford-Hospital_J283817"
-    ]
-  },
-  {
-    "name": "Hilton",
-    "ats": "oraclecloud",
-    "identifier": "efet.fa.us2.oraclecloud.com",
-    "domain": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job",
-    "page": "https://efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1009%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
-    "urls": [
-      "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/218257",
-      "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs/job/213354"
     ]
   },
   {
@@ -38310,7 +38313,8 @@
       "https://jobs.ashbyhq.com/openai/f7d155c9-06e8-44f0-b2eb-bfa88707f2c1",
       "https://jobs.ashbyhq.com/openai/f8b84ae5-743b-41c9-8432-02dff9993d6b",
       "https://jobs.ashbyhq.com/openai/fcb0ed1a-9329-4e8f-8aab-92bb626d8141",
-      "https://jobs.ashbyhq.com/openai/fff02c39-1185-427c-bf89-70d7eaa5e3db"
+      "https://jobs.ashbyhq.com/openai/fff02c39-1185-427c-bf89-70d7eaa5e3db",
+      "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa"
     ]
   },
   {
@@ -46625,7 +46629,8 @@
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Systems-Engineer_R1591",
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/AI-ML-Engineer_R1379",
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/AI-ML-Engineer_R1510",
-      "https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/Full-Stack-Software-Engineer_R1146"
+      "https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/Full-Stack-Software-Engineer_R1146",
+      "https://starfish.wd501.myworkdayjobs.com/Careers/job/Kettering-OH/Systems-Engineer--Journeyman-_R2264"
     ]
   },
   {
@@ -47439,7 +47444,8 @@
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Robotics-Software-Engineer_R8496",
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392",
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420"
+      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Embedded-Software-Engineer_R8582"
     ]
   },
   {
@@ -48049,8 +48055,8 @@
       "https://www.tesla.com/careers/search/job/289480",
       "https://www.tesla.com/careers/search/job/289683",
       "https://www.tesla.com/careers/search/job/291767",
-      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308",
-      "https://www.tesla.com/careers/search/job/292179"
+      "https://www.tesla.com/careers/search/job/292179",
+      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308"
     ]
   },
   {
@@ -49278,7 +49284,8 @@
       "https://lifeattiktok.com/search/7711598958485408053",
       "https://lifeattiktok.com/search/7712360286937843973",
       "https://lifeattiktok.com/search/7712474541516687621",
-      "https://lifeattiktok.com/search/7712474642816764213"
+      "https://lifeattiktok.com/search/7712474642816764213",
+      "https://lifeattiktok.com/search/7704981006856145205"
     ]
   },
   {
@@ -50493,7 +50500,8 @@
       "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-IV---Digital-Commerce_R-100715",
       "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-IV_R-100718-2",
       "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-Intern_R-100761",
-      "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-Intern_R-100762"
+      "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-Intern_R-100762",
+      "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Headquarters---Field-Support-Center/AI---Analytics-Engineer_R-100887"
     ]
   },
   {
