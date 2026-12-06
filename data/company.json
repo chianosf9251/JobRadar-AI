@@ -377,6 +377,7 @@
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Building-Beta/AI-Native-Product-Engineer---Orchestrator--all-gender-_R00326642",
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Campus-Kronberg-1/AI-Native-Software-Engineering--Junior-_R00345665",
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Campus-Kronberg-1/Generative-AI-Software-Engineer-Specialist--all-genders-_R00362247",
+      "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg/AI-Native-Engineer---Quality---Testing_R00373381",
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg/XMLNAME--Junior--AI-Native-Software-Engineer---all-genders-_R00359893-1",
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Software-Engineer---Leeds_R00288598",
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon-Amoreiras-Square/AI---ML-Engineer_14508745",
@@ -412,8 +413,7 @@
       "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Infrastructure-Engineer--GCP-_R00323621",
       "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bogota-Carrera-7/Agentic-AI-Developer_R00336436",
       "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Jakarta/Cloud---Network-Infrastructure-Engineering_R00314047",
-      "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pernambuco---Recife/Analistas-e-Consultores-Data-migration_R00253076",
-      "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg/AI-Native-Engineer---Quality---Testing_R00373381"
+      "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pernambuco---Recife/Analistas-e-Consultores-Data-migration_R00253076"
     ]
   },
   {
@@ -1662,6 +1662,7 @@
     "domain": "https://altera.wd1.myworkdayjobs.com/altera",
     "page": "https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs",
     "urls": [
+      "https://altera.wd1.myworkdayjobs.com/altera/job/Bengaluru-Karnataka-India/ARM---HPC-Engineer_R03545",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Marlow-Buckinghamshire-United-Kingdom/FPGA-Development-Tools-Engineer_R02593",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Marlow-Buckinghamshire-United-Kingdom/High-Level-Synthesis--HLS--Compiler-Engineer--Intern--_R03313",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Penang-15-Penang-Malaysia/MTS-Product-Development-Engineer_R02609",
@@ -1681,15 +1682,14 @@
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Compiler--Placer--Engineer_R02895",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/High-Level-Synthesis--HLS--Compiler-Engineer--Contract-_R03151",
+      "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer----Intern_R03252",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer----Intern_R03320",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer----Intern_R03414",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Factory-Apps---Intern_R03384",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Intern_R03193",
       "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Intern_R03382",
-      "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Software-Intern_R03373",
-      "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
-      "https://altera.wd1.myworkdayjobs.com/altera/job/Bengaluru-Karnataka-India/ARM---HPC-Engineer_R03545"
+      "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Software-Intern_R03373"
     ]
   },
   {
@@ -36804,7 +36804,8 @@
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-94367",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-94808",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-II-SAP-Billing---Pricing--ITC_R-95494",
-      "https://nike.wd1.myworkdayjobs.com/nke/job/ng-Nai-Vietnam/Software-Engineer-I--Dong-Nai-_R-95178"
+      "https://nike.wd1.myworkdayjobs.com/nke/job/ng-Nai-Vietnam/Software-Engineer-I--Dong-Nai-_R-95178",
+      "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392"
     ]
   },
   {
@@ -40992,7 +40993,8 @@
       "https://qualcomm.eightfold.ai/careers/job/446722247054?domain=qualcomm.com&8fold_id=446722247054",
       "https://qualcomm.eightfold.ai/careers/job/446722247294?domain=qualcomm.com&8fold_id=446722247294",
       "https://qualcomm.eightfold.ai/careers/job/446722503728?domain=qualcomm.com&8fold_id=446722503728",
-      "https://qualcomm.eightfold.ai/careers/job/446722504016?domain=qualcomm.com&8fold_id=446722504016"
+      "https://qualcomm.eightfold.ai/careers/job/446722504016?domain=qualcomm.com&8fold_id=446722504016",
+      "https://qualcomm.eightfold.ai/careers/job/446722528364?domain=qualcomm.com&8fold_id=446722528364"
     ]
   },
   {
@@ -47433,6 +47435,7 @@
     "domain": "https://swift.wd3.myworkdayjobs.com/join-swift",
     "page": "https://swift.wd3.myworkdayjobs.com/wday/cxs/swift/join-swift/jobs",
     "urls": [
+      "https://swift.wd3.myworkdayjobs.com/join-swift/job/Brussels-area-Belgium/Software-engineer-AMH_2026-16701",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Kuala-Lumpur-Malaysia/Dev-Systems-Engineer_2026-16033",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Kuala-Lumpur-Malaysia/Observability-Software-Engineer_2026-16344",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Kuala-Lumpur-Malaysia/Software-Developer---Systems-Engineer_2026-16283",
@@ -47440,13 +47443,12 @@
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Kuala-Lumpur-Malaysia/Test-Engineer_2026-15683",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Leiden-area-Netherlands/Network-and-Systems-Engineer_2026-16557-1",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/London-United-Kingdom/Applied-AI-Security-Engineer_2026-16355",
+      "https://swift.wd3.myworkdayjobs.com/join-swift/job/London-United-Kingdom/Applied-AI-Security-Engineer_2026-16724",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Manassas-United-States/Associate-Dev-Systems-Engineer_2026-16475",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Manassas-United-States/Developer-Systems-Engineer----Java_2026-16507",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Manassas-United-States/Jr-Software-Development-Engineer-in-Test--SDET-_2026-16083",
       "https://swift.wd3.myworkdayjobs.com/join-swift/job/Manassas-United-States/Software-Engineer_2026-15645-1",
-      "https://swift.wd3.myworkdayjobs.com/join-swift/job/Tysons-United-States/Full-Stack-Software-Engineer_2026-15628",
-      "https://swift.wd3.myworkdayjobs.com/join-swift/job/Brussels-area-Belgium/Software-engineer-AMH_2026-16701",
-      "https://swift.wd3.myworkdayjobs.com/join-swift/job/London-United-Kingdom/Applied-AI-Security-Engineer_2026-16724"
+      "https://swift.wd3.myworkdayjobs.com/join-swift/job/Tysons-United-States/Full-Stack-Software-Engineer_2026-15628"
     ]
   },
   {
@@ -49313,7 +49315,8 @@
       "https://lifeattiktok.com/search/7711598958485408053",
       "https://lifeattiktok.com/search/7712360286937843973",
       "https://lifeattiktok.com/search/7712474541516687621",
-      "https://lifeattiktok.com/search/7712474642816764213"
+      "https://lifeattiktok.com/search/7712474642816764213",
+      "https://lifeattiktok.com/search/7360907590663932170"
     ]
   },
   {
