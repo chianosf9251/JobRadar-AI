@@ -907,7 +907,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-08T04:10:57.583Z</code>
+      🕒 Last updated <code>2026-12-08T16:28:35.581Z</code>
     </span>
   </p>
 </div>
