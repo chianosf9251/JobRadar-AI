@@ -2061,13 +2061,13 @@
       "https://amazon.jobs/en/jobs/10610208",
       "https://amazon.jobs/en/jobs/10610936",
       "https://amazon.jobs/en/jobs/10618707",
+      "https://amazon.jobs/en/jobs/10622885",
       "https://amazon.jobs/en/jobs/3116030",
       "https://amazon.jobs/en/jobs/3127861",
       "https://amazon.jobs/en/jobs/3179209",
       "https://www.amazon.jobs/en/jobs/3066646/business-intelligence-engineer-co-op-2026-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
-      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1",
-      "https://amazon.jobs/en/jobs/10622885"
+      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1"
     ]
   },
   {
@@ -8655,6 +8655,7 @@
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Systems-Engineer---Test_JR2026508494-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Associate-Systems-Engineer_JR2026523876-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Experienced-Systems-Engineer_JR2026523874-1",
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Experienced-Systems-Engineer_JR2026531447-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Systems-Engineer--Experienced-_JR2026518697-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Experienced-Software-Engineer-Developer--Development-_JR2026512185-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2",
@@ -8685,6 +8686,7 @@
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Experienced-Real-Time-Software-Engineer---Simulation_JR2026523364-2",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Systems-Engineer--Systems-Engineering-Engineer-General-_JR2026518839-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Experienced-Systems-Engineer_JR2026525017-2",
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Experienced-Systems-Engineer_JR2026526856-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Schriever-SFB-CO/Satellite-Systems-Engineer--Associate-_JR2026529315-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seal-Beach-CA/Associate-Systems-Engineer_JR2026520114-1",
       "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seal-Beach-CA/Associate-Systems-Engineer_JR2026524693-1",
@@ -8760,9 +8762,7 @@
       "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Seal-Beach-CA/Experienced-Software-Engineer---Vehicle-Management-Systems_JR2026516293-1",
       "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Tukwila-WA/Associate-Systems-Engineer_JR2026516552-1",
       "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Tukwila-WA/Associate-Systems-Engineer_JR2026518058-1",
-      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Tukwila-WA/Systems-Engineer--Comm---Networks-Sys-Engrg-_JR2026516739-1",
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Experienced-Systems-Engineer_JR2026531447-1",
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Experienced-Systems-Engineer_JR2026526856-1"
+      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Tukwila-WA/Systems-Engineer--Comm---Networks-Sys-Engrg-_JR2026516739-1"
     ]
   },
   {
@@ -11866,6 +11866,7 @@
       "https://careers.cisco.com/global/en/job/2024495?ph_id=2024495",
       "https://careers.cisco.com/global/en/job/2024514?ph_id=2024514",
       "https://careers.cisco.com/global/en/job/2024519?ph_id=2024519",
+      "https://careers.cisco.com/global/en/job/2024526?ph_id=2024526",
       "https://careers.cisco.com/global/en/job/2024560?ph_id=2024560",
       "https://careers.cisco.com/global/en/job/2024583?ph_id=2024583",
       "https://careers.cisco.com/global/en/job/2024610?ph_id=2024610",
@@ -12260,8 +12261,7 @@
       "https://careers.cisco.com/global/en/job/2032549?ph_id=2032549",
       "https://careers.cisco.com/global/en/job/2032564?ph_id=2032564",
       "https://careers.cisco.com/global/en/job/2032589?ph_id=2032589",
-      "https://careers.cisco.com/global/en/job/2032645?ph_id=2032645",
-      "https://careers.cisco.com/global/en/job/2024526?ph_id=2024526"
+      "https://careers.cisco.com/global/en/job/2032645?ph_id=2032645"
     ]
   },
   {
@@ -12326,7 +12326,8 @@
     "domain": "https://careers.ctg.com",
     "page": "",
     "urls": [
-      "https://careers.ctg.com/jobs/17557?icims=1"
+      "https://careers.ctg.com/jobs/17557?icims=1",
+      "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us"
     ]
   },
   {
@@ -14882,6 +14883,7 @@
     "domain": "https://cibc.wd3.myworkdayjobs.com/campus",
     "page": "https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs",
     "urls": [
+      "https://cibc.wd3.myworkdayjobs.com/campus/job/Calgary-AB/Global-Investment-Banking--Student-Analyst_2623655",
       "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Spring-Term-Software-Engineer-Co-op---Chicago--Northeastern-University-_2617782",
       "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
       "https://cibc.wd3.myworkdayjobs.com/campus/job/Montral-QC/AI-Developer-Co-op---Bilingual---Winter-2027_2622390",
@@ -14893,8 +14895,7 @@
       "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Associate-AI-Scientist---Technology-Leadership-Advancement-Program-TLAP-_2623088-2",
       "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Global-Markets--Electronic-Trading---Summer-2027-Analyst--4-months-_2618801",
       "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Application-Software-Developer-Co-op--Winter-2027---Capital-Markets-Technology_2621523",
-      "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Application-Software-Developer-Co-op--Winter-2027---Enterprise-Technology---Business-Management_2621524-2",
-      "https://cibc.wd3.myworkdayjobs.com/campus/job/Calgary-AB/Global-Investment-Banking--Student-Analyst_2623655"
+      "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Application-Software-Developer-Co-op--Winter-2027---Enterprise-Technology---Business-Management_2621524-2"
     ]
   },
   {
@@ -24707,7 +24708,17 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/1Vs?s=y",
+      "https://go.vansh.nyc/1Vb?s=y",
+      "https://go.vansh.nyc/1Vx?s=y",
+      "https://go.vansh.nyc/1V7?s=y",
+      "https://go.vansh.nyc/1V8?s=y",
+      "https://go.vansh.nyc/1Vf?s=y",
+      "https://go.vansh.nyc/1Vw?s=y",
+      "https://go.vansh.nyc/1Ve?s=y",
+      "https://go.vansh.nyc/1Vh?s=y",
+      "https://go.vansh.nyc/1Vv?s=y"
     ]
   },
   {
@@ -25114,6 +25125,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/122277379132269254-software-engineer-full-stack-scu?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/122305935027643078-business-systems-analyst-quantum-ai?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/122385708944892614-ai-outcome-customer-engineer-forward-deployed-engineering-google-cloud?sort_by=date&page=13",
+      "https://www.google.com/about/careers/applications/jobs/results/122434374950888134-software-engineer-business-mobile-app-payments?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/122491079525049030-software-engineer-content-safety?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/122507436371124934-ai-customer-engineer-automotive-google-cloud-english-korean?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/122537766893298374-software-engineer-hardware-accelerators-performance-geminiapp-deepmind?sort_by=date&page=4",
@@ -25809,8 +25821,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/99817746379743942-fullstack-software-engineer-genai-deepmind?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/99858021361820358-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/99875129290302150-npi-engineer-embedded-firmware-and-software-emerging-accelerator-software?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/122434374950888134-software-engineer-business-mobile-app-payments?sort_by=date&page=4"
+      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2"
     ]
   },
   {
@@ -31826,7 +31837,9 @@
       "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Systems-Engineer-Intern_R-00193940",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Arnold-MO/Software-Engineer-Data-Science-Librarian_R-00184468",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer---TS-SCI-Cleared_R-00189035",
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer---TS-SCI-Cleared_R-00197367",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer_R-00194950",
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer_R-00197364",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Jr-Software-Engineer_R-00195656",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer--SME-_R-00174214",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer--SME-_R-00195649",
@@ -31841,8 +31854,10 @@
       "https://leidos.wd5.myworkdayjobs.com/External/job/Hampton-VA/Intelligence-Analytics-Instructor_R-00190605",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Honolulu-HI/Systems-Engineer_R-00194590",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Indianapolis-IN/Application-Developer-Intern_R-00188193-1",
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Lynnwood-WA/Software-Engineer_R-00198625-1",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Omaha-NE/Software-Engineer_R-00195132",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Omaha-NE/Software-Engineer_R-00195792-1",
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/AI-Software-Developer_R-00198633-1",
       "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Senior-Naval-Systems-Engineer_R-00191874",
       "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Senior-Systems-Engineer---Test-and-Evaluation_R-00191871",
       "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Software-Engineer---UUV-Systems_R-00196730",
@@ -31858,11 +31873,7 @@
       "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/DevOps-Software-Engineer---TS-SCI-Cleared_R-00182209",
       "https://leidos.wd5.myworkdayjobs.com/external/job/Honolulu-HI/Systems-Engineer_R-00187709-1",
       "https://leidos.wd5.myworkdayjobs.com/external/job/Melbourne-Victoria-Australia/Software-Engineer_R-00182909",
-      "https://leidos.wd5.myworkdayjobs.com/external/job/San-Diego-CA/Software-Engineer_R-00187128",
-      "https://leidos.wd5.myworkdayjobs.com/External/job/Lynnwood-WA/Software-Engineer_R-00198625-1",
-      "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer_R-00197364",
-      "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/DevOps-Software-Engineer---TS-SCI-Cleared_R-00197367",
-      "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/AI-Software-Developer_R-00198633-1"
+      "https://leidos.wd5.myworkdayjobs.com/external/job/San-Diego-CA/Software-Engineer_R-00187128"
     ]
   },
   {
@@ -32968,12 +32979,12 @@
     "page": "https://marmon.wd501.myworkdayjobs.com/wday/cxs/marmon/Marmon_Careers/jobs",
     "urls": [
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Carol-Stream-IL/Infrastructure-Engineer--Automation---AI-_JR0000045726",
+      "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Karnataka-IN/Software-Engineer_JR0000044725",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/McAllen-TX/Infrastructure-Engineer--Automation---AI-_JR0000045725",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Remote---United-States-of-America/Data---AI-Solutions-Developer_JR0000046702",
       "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Milwaukee-WI/Digital-Production-Engineering-Intern-OR-Student-Co-Op_JR0000037451-2",
-      "https://marmon.wd501.myworkdayjobs.com/marmon_careers/job/Karnataka-IN/Product-Development-Engineer_JR0000043785",
-      "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1"
+      "https://marmon.wd501.myworkdayjobs.com/marmon_careers/job/Karnataka-IN/Product-Development-Engineer_JR0000043785"
     ]
   },
   {
@@ -41626,7 +41637,8 @@
       "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
-      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389"
+      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
+      "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5"
     ]
   },
   {
@@ -44365,10 +44377,10 @@
     "domain": "https://seic.wd1.myworkdayjobs.com/sei_global_services",
     "page": "https://seic.wd1.myworkdayjobs.com/wday/cxs/seic/sei_global_services/jobs",
     "urls": [
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/IND-Hyderabad-GCC/Software-Engineer_R0039272",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/AI-Cybersecurity-Engineer_R0037042",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Infrastructure-Engineer_R0038816",
-      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1",
-      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/IND-Hyderabad-GCC/Software-Engineer_R0039272"
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1"
     ]
   },
   {
@@ -45144,8 +45156,8 @@
     "page": "https://simonsfoundation.wd1.myworkdayjobs.com/wday/cxs/simonsfoundation/simonsfoundationcareers/jobs",
     "urls": [
       "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/160-Fifth-Avenue-New-York-NY/Systems-Engineer_R0002185",
-      "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-and-Infrastructure-Engineer_R0002177",
-      "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
+      "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+      "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-and-Infrastructure-Engineer_R0002177"
     ]
   },
   {
@@ -47407,6 +47419,7 @@
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f1f25ee-709d-4ae0-ada4-d1f243bde89c",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/70c8445a-d886-4bc4-adfa-81c9ab662ccf",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf",
+      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9185b03c-02b9-48d4-8e2f-163202c0e690",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9c887f7f-e416-4ae5-92c5-fd41dc78feb1",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9f17378e-635a-4d92-9941-e38363afab4f",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/acaeff20-fc22-42fa-b9b1-f960d9d86601",
@@ -47421,8 +47434,7 @@
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/edb3c03d-5a9d-47ef-a3de-63fc5f742776",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/f5fbe278-477e-4afe-adab-fdccee4f224d",
       "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fab20ff5-63c9-4ea4-a961-a08338140ed2",
-      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fdc2d301-8f93-408f-93c2-3a599943558a",
-      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9185b03c-02b9-48d4-8e2f-163202c0e690"
+      "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fdc2d301-8f93-408f-93c2-3a599943558a"
     ]
   },
   {
@@ -47647,7 +47659,8 @@
       "https://synopsys.avature.net/careers/JobDetail/19909",
       "https://synopsys.avature.net/careers/JobDetail/19910",
       "https://synopsys.avature.net/careers/JobDetail/19943",
-      "https://synopsys.avature.net/careers/JobDetail/19962"
+      "https://synopsys.avature.net/careers/JobDetail/19962",
+      "https://synopsys.avature.net/careers/JobDetail/19985"
     ]
   },
   {
@@ -48165,7 +48178,10 @@
       "https://www.tesla.com/careers/search/job/289683",
       "https://www.tesla.com/careers/search/job/291767",
       "https://www.tesla.com/careers/search/job/292179",
-      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308"
+      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308",
+      "https://www.tesla.com/careers/search/job/291577",
+      "https://www.tesla.com/careers/search/job/292388",
+      "https://www.tesla.com/careers/search/job/292511"
     ]
   },
   {
@@ -48615,9 +48631,9 @@
       "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990016605866",
       "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017029026",
       "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017122296",
-      "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017307246",
+      "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017299276",
       "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017302086",
-      "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017299276"
+      "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017307246"
     ]
   },
   {
