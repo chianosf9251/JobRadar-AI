@@ -13961,7 +13961,8 @@
       "https://careers.usbank.com/global/en/job/2026-0034153?ph_id=2026-0034153",
       "https://careers.usbank.com/global/en/job/2026-0034197?ph_id=2026-0034197",
       "https://careers.usbank.com/global/en/job/2026-0035352?ph_id=2026-0035352",
-      "https://careers.usbank.com/global/en/job/2026-0037995?ph_id=2026-0037995"
+      "https://careers.usbank.com/global/en/job/2026-0037995?ph_id=2026-0037995",
+      "https://careers.usbank.com/global/en/job/2026-0038159?ph_id=2026-0038159"
     ]
   },
   {
@@ -15243,22 +15244,6 @@
     "domain": "https://www.citadelsecurities.com",
     "page": "",
     "urls": []
-  },
-  {
-    "name": "Citco",
-    "ats": "oraclecloud",
-    "identifier": "fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com",
-    "domain": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
-    "page": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
-    "urls": [
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13957",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14258",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16188",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17045",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17789",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18043",
-      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964"
-    ]
   },
   {
     "name": "citi",
@@ -18709,22 +18694,6 @@
     "domain": "https://www.eduarcline.us",
     "page": "",
     "urls": []
-  },
-  {
-    "name": "eedu.fa.em3.oraclecloud.com",
-    "ats": "oraclecloud",
-    "identifier": "eedu.fa.em3.oraclecloud.com",
-    "domain": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job",
-    "page": "https://eedu.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1003%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
-    "urls": [
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605020",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605435",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605453",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606659",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607005",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607174"
-    ]
   },
   {
     "name": "efficientcomputer",
@@ -37218,6 +37187,8 @@
     "domain": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers",
     "page": "https://nordsonhcm.wd501.myworkdayjobs.com/wday/cxs/nordsonhcm/nordsoncareers/jobs",
     "urls": [
+      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/India---Bangalore/Software-Engineer-I_REQ54212-1",
+      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/India---Bangalore/Software-Engineer-I_REQ54213",
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/Italy---Rubiera/Software-Engineer_REQ52054-1",
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/Taiwan---Hsinchu/Supervisor--Software-Engineering_REQ53154",
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/Taiwan---Taipei/Data-Scientist---AI-ML_REQ51068",
@@ -37227,9 +37198,7 @@
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006",
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Texas---Allen/Intern---Manufacturing-Electronics---Software-Engineering_REQ52925",
       "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/United-Kingdom---Colchester/Senior-Software-Engineer_REQ50209",
-      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/United-Kingdom---Colchester/Software-Engineer_REQ50800-1",
-      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/India---Bangalore/Software-Engineer-I_REQ54213",
-      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/India---Bangalore/Software-Engineer-I_REQ54212-1"
+      "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/United-Kingdom---Colchester/Software-Engineer_REQ50800-1"
     ]
   },
   {
@@ -39605,7 +39574,7 @@
     ]
   },
   {
-    "name": "Pearson",
+    "name": "Pearson Candidate Experience Site",
     "ats": "oraclecloud",
     "identifier": "hccz.fa.em3.oraclecloud.com",
     "domain": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job",
@@ -48677,6 +48646,22 @@
     ]
   },
   {
+    "name": "The Citco Group Limited",
+    "ats": "oraclecloud",
+    "identifier": "fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com",
+    "domain": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13957",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14258",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16188",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17045",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17789",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18043",
+      "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964"
+    ]
+  },
+  {
     "name": "the-exploration-company",
     "ats": "ashby",
     "identifier": "the-exploration-company",
@@ -49372,6 +49357,7 @@
       "https://lifeattiktok.com/search/7665994926887291189",
       "https://lifeattiktok.com/search/7666280347193477429",
       "https://lifeattiktok.com/search/7666284293297506565",
+      "https://lifeattiktok.com/search/7666287860598081845",
       "https://lifeattiktok.com/search/7666289679172831541",
       "https://lifeattiktok.com/search/7666290648937400629",
       "https://lifeattiktok.com/search/7667057616217311541",
@@ -49589,8 +49575,7 @@
       "https://lifeattiktok.com/search/7712360286937843973",
       "https://lifeattiktok.com/search/7712474541516687621",
       "https://lifeattiktok.com/search/7712474642816764213",
-      "https://lifeattiktok.com/search/7715583830782019893",
-      "https://lifeattiktok.com/search/7666287860598081845"
+      "https://lifeattiktok.com/search/7715583830782019893"
     ]
   },
   {
@@ -53082,6 +53067,22 @@
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96047",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96339",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96340"
+    ]
+  },
+  {
+    "name": "WTW External Careers Site",
+    "ats": "oraclecloud",
+    "identifier": "eedu.fa.em3.oraclecloud.com",
+    "domain": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job",
+    "page": "https://eedu.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1003%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605020",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605435",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605453",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606659",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607005",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607174"
     ]
   },
   {
