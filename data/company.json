@@ -11120,14 +11120,14 @@
       "https://careers.formlabs.com/job/8400855/apply/?gh_jid=8400855",
       "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
       "https://careers.roblox.com/jobs/8315883?gh_jid=8315883",
+      "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
       "https://careers.withwaymo.com/jobs?gh_jid=8174099",
       "https://careers.withwaymo.com/jobs?gh_jid=8174504",
       "https://careers.withwaymo.com/jobs?gh_jid=8210170",
       "https://careers.withwaymo.com/jobs?gh_jid=8250220",
       "https://careers.withwaymo.com/jobs?gh_jid=8257237",
       "https://careers.withwaymo.com/jobs?gh_jid=8257660",
-      "https://careers.withwaymo.com/jobs?gh_jid=8350687",
-      "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
+      "https://careers.withwaymo.com/jobs?gh_jid=8350687"
     ]
   },
   {
@@ -11275,7 +11275,8 @@
     "page": "",
     "urls": [
       "https://careers.arthrex.com/NorthAmerica/job/Naples-Custom-Dev-_NET-Intern-FL-34108/1335818300/",
-      "https://careers.arthrex.com/NorthAmerica/job/Naples-SAP-Global-Release-Management-Intern-FL-34108/1335816400/"
+      "https://careers.arthrex.com/NorthAmerica/job/Naples-SAP-Global-Release-Management-Intern-FL-34108/1335816400/",
+      "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors"
     ]
   },
   {
@@ -14141,6 +14142,16 @@
       "https://careersus-shure.icims.com/jobs/5007/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/5020/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/5021/job?mobile=true&needsRedirect=false"
+    ]
+  },
+  {
+    "name": "caresource",
+    "ats": "workday",
+    "identifier": "caresource-caresource",
+    "domain": "https://caresource.wd1.myworkdayjobs.com/caresource",
+    "page": "https://caresource.wd1.myworkdayjobs.com/wday/cxs/caresource/caresource/jobs",
+    "urls": [
+      "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126"
     ]
   },
   {
@@ -24760,7 +24771,23 @@
       "https://go.vansh.nyc/204?s=y",
       "https://go.vansh.nyc/205?s=y",
       "https://go.vansh.nyc/208?s=y",
+      "https://go.vansh.nyc/21A?s=y",
+      "https://go.vansh.nyc/21B?s=y",
+      "https://go.vansh.nyc/21D?s=y",
+      "https://go.vansh.nyc/21G?s=y",
+      "https://go.vansh.nyc/21I?s=y",
+      "https://go.vansh.nyc/21J?s=z",
+      "https://go.vansh.nyc/21O?s=z",
       "https://go.vansh.nyc/21j?s=y",
+      "https://go.vansh.nyc/21m?s=z",
+      "https://go.vansh.nyc/21s?s=y",
+      "https://go.vansh.nyc/21t?s=y",
+      "https://go.vansh.nyc/22a?s=y",
+      "https://go.vansh.nyc/22g?s=y",
+      "https://go.vansh.nyc/22i?s=z",
+      "https://go.vansh.nyc/22l?s=y",
+      "https://go.vansh.nyc/22m?s=y",
+      "https://go.vansh.nyc/22n?s=z",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -24888,22 +24915,8 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/22g?s=y",
-      "https://go.vansh.nyc/21t?s=y",
-      "https://go.vansh.nyc/21I?s=y",
-      "https://go.vansh.nyc/21D?s=y",
-      "https://go.vansh.nyc/21B?s=y",
-      "https://go.vansh.nyc/22a?s=y",
-      "https://go.vansh.nyc/21G?s=y",
-      "https://go.vansh.nyc/22l?s=y",
-      "https://go.vansh.nyc/22m?s=y",
-      "https://go.vansh.nyc/21A?s=y",
-      "https://go.vansh.nyc/21s?s=y",
-      "https://go.vansh.nyc/22n?s=z",
-      "https://go.vansh.nyc/22i?s=z",
-      "https://go.vansh.nyc/21O?s=z",
-      "https://go.vansh.nyc/21J?s=z",
-      "https://go.vansh.nyc/21m?s=z"
+      "https://go.vansh.nyc/22F?s=y",
+      "https://go.vansh.nyc/22D?s=y"
     ]
   },
   {
@@ -30641,8 +30654,8 @@
     "domain": "https://jobs.scotiabank.com",
     "page": "",
     "urls": [
-      "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors",
-      "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors"
+      "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+      "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors"
     ]
   },
   {
@@ -35770,7 +35783,8 @@
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/Pune-India/AI-Developer-1_R2617120",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Poland/Software-Engineer-1_R2616789",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Texas/AI-Engineer---GenAI-Application-Development_R2614939",
-      "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Texas/Forward-Deployed-Engineer---Generative---Agentic-AI_R2614940-1"
+      "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Texas/Forward-Deployed-Engineer---Generative---Agentic-AI_R2614940-1",
+      "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039"
     ]
   },
   {
@@ -48177,7 +48191,8 @@
       "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-I_R_1501250",
       "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/XMLNAME-2027-Summer-Analyst---Software-Engineering-Rotational-Program--Toronto-_R_1509435",
       "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Job-Posting-Title-L-H-Product-Management-Intern-Co-op--Winter-2027-_R_1506721",
-      "https://td.wd3.myworkdayjobs.com/td_bank_careers/job/Belfast-United-Kingdom/KDB-Developer_R_1469153"
+      "https://td.wd3.myworkdayjobs.com/td_bank_careers/job/Belfast-United-Kingdom/KDB-Developer_R_1469153",
+      "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160"
     ]
   },
   {
@@ -49826,7 +49841,8 @@
       "https://tmobile.wd1.myworkdayjobs.com/external/job/Philadelphia-Pennsylvania/Summer-2027-Software-Engineering-Internship_REQ380882",
       "https://tmobile.wd1.myworkdayjobs.com/external/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381219",
       "https://tmobile.wd1.myworkdayjobs.com/external/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381225",
-      "https://tmobile.wd1.myworkdayjobs.com/external/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381234"
+      "https://tmobile.wd1.myworkdayjobs.com/external/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381234",
+      "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
     ]
   },
   {
