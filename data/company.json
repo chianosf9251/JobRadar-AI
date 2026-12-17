@@ -6054,7 +6054,8 @@
       "https://ats.rippling.com/tive-careers/jobs/e7ed0c47-bf2e-4105-a793-e48dc0e0f710",
       "https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c",
       "https://ats.rippling.com/usare/jobs/8db9bb37-aa5f-40e0-96ac-d1c4ca796aeb",
-      "https://ats.rippling.com/veryable-careers/jobs/cf74672c-c9c5-4be5-8858-04abfd64c20f"
+      "https://ats.rippling.com/veryable-careers/jobs/cf74672c-c9c5-4be5-8858-04abfd64c20f",
+      "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288"
     ]
   },
   {
@@ -11250,6 +11251,16 @@
     "urls": []
   },
   {
+    "name": "careers.amtrak.com",
+    "ats": "custom",
+    "identifier": "careers.amtrak.com",
+    "domain": "https://careers.amtrak.com",
+    "page": "",
+    "urls": [
+      "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.arcfield.com",
     "ats": "custom",
     "identifier": "careers.arcfield.com",
@@ -12297,6 +12308,7 @@
       "https://careers.cisco.com/global/en/job/2030653?ph_id=2030653",
       "https://careers.cisco.com/global/en/job/2030658?ph_id=2030658",
       "https://careers.cisco.com/global/en/job/2030721?ph_id=2030721",
+      "https://careers.cisco.com/global/en/job/2030752?ph_id=2030752",
       "https://careers.cisco.com/global/en/job/2030978?ph_id=2030978",
       "https://careers.cisco.com/global/en/job/2030989?ph_id=2030989",
       "https://careers.cisco.com/global/en/job/2031038?ph_id=2031038",
@@ -12335,8 +12347,7 @@
       "https://careers.cisco.com/global/en/job/2033102?ph_id=2033102",
       "https://careers.cisco.com/global/en/job/2033704?ph_id=2033704",
       "https://careers.cisco.com/global/en/job/2033710?ph_id=2033710",
-      "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560",
-      "https://careers.cisco.com/global/en/job/2030752?ph_id=2030752"
+      "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560"
     ]
   },
   {
@@ -20342,7 +20353,8 @@
       "https://job-boards.greenhouse.io/figureai/jobs/4705296006",
       "https://job-boards.greenhouse.io/figureai/jobs/4714381006",
       "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-      "https://job-boards.greenhouse.io/figureai/jobs/4724521006"
+      "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
+      "https://job-boards.greenhouse.io/figureai/jobs/4736967006"
     ]
   },
   {
@@ -24917,7 +24929,20 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/22O?s=y",
+      "https://go.vansh.nyc/23n?s=y",
+      "https://go.vansh.nyc/22T?s=y",
+      "https://go.vansh.nyc/230?s=y",
+      "https://go.vansh.nyc/23l?s=y",
+      "https://go.vansh.nyc/23m?s=y",
+      "https://go.vansh.nyc/236?s=y",
+      "https://go.vansh.nyc/22U?s=y",
+      "https://go.vansh.nyc/23k?s=y",
+      "https://go.vansh.nyc/232?s=y",
+      "https://go.vansh.nyc/23f?s=y",
+      "https://go.vansh.nyc/22P?s=y",
+      "https://go.vansh.nyc/22M?s=y"
     ]
   },
   {
@@ -29723,12 +29748,7 @@
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4694486005&gh_jid=4694486005",
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4704992005&gh_jid=4704992005",
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4716665005&gh_jid=4716665005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743100005&gh_jid=4743100005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743104005&gh_jid=4743104005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743113005&gh_jid=4743113005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743564005&gh_jid=4743564005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750006005&gh_jid=4750006005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750320005&gh_jid=4750320005"
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743564005&gh_jid=4743564005"
     ]
   },
   {
@@ -34267,6 +34287,7 @@
       "https://www.metacareers.com/profile/job_details/1699791864446162",
       "https://www.metacareers.com/profile/job_details/1704822071642848",
       "https://www.metacareers.com/profile/job_details/1707885460952119",
+      "https://www.metacareers.com/profile/job_details/1708516640623154",
       "https://www.metacareers.com/profile/job_details/1709091470277807",
       "https://www.metacareers.com/profile/job_details/1710381673750348",
       "https://www.metacareers.com/profile/job_details/1710830543977644",
@@ -34685,8 +34706,7 @@
       "https://www.metacareers.com/profile/job_details/994911809842621",
       "https://www.metacareers.com/profile/job_details/997597222780035",
       "https://www.metacareers.com/profile/job_details/997644772875988",
-      "https://www.metacareers.com/profile/job_details/998357492128826",
-      "https://www.metacareers.com/profile/job_details/1708516640623154"
+      "https://www.metacareers.com/profile/job_details/998357492128826"
     ]
   },
   {
@@ -45967,7 +45987,13 @@
     "identifier": "solarwinds",
     "domain": "https://jobs.solarwinds.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/solarwinds/jobs",
-    "urls": []
+    "urls": [
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743100005&gh_jid=4743100005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743104005&gh_jid=4743104005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743113005&gh_jid=4743113005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750006005&gh_jid=4750006005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750320005&gh_jid=4750320005"
+    ]
   },
   {
     "name": "solidpower",
@@ -47867,8 +47893,8 @@
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Robotics-Software-Engineer_R8496",
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392",
       "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
-      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497"
+      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497",
+      "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420"
     ]
   },
   {
@@ -47975,7 +48001,9 @@
       "https://synopsys.avature.net/careers/JobDetail/19943",
       "https://synopsys.avature.net/careers/JobDetail/19962",
       "https://synopsys.avature.net/careers/JobDetail/19985",
-      "https://synopsys.avature.net/careers/JobDetail/20003"
+      "https://synopsys.avature.net/careers/JobDetail/20003",
+      "https://synopsys.avature.net/careers/JobDetail/20125",
+      "https://synopsys.avature.net/careers/JobDetail/20028"
     ]
   },
   {
