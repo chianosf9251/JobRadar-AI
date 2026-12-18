@@ -18,6 +18,13 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Corsair</td>
+      <td width="420" align="left" valign="top">Software Engineering: Ecommerce Platform Intern</td>
+      <td width="180" align="left" valign="top">Milpitas, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 18</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Prophet</td>
       <td width="420" align="left" valign="top">Software Engineer Intern, AI Foundry &amp; Digital Growth</td>
       <td width="180" align="left" valign="top">New York, NY</td>
@@ -4676,4 +4683,4 @@ Every opportunity matching your current filters (country, category, citizenship/
 
 ---
 
-📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-18T04:48:56.995Z`
+📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-18T11:08:38.520Z`
