@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Medical Associates Clinic &amp; Health Plans</td>
+      <td width="420" align="left" valign="top">IT AI Development Intern</td>
+      <td width="180" align="left" valign="top">Dubuque, IA</td>
+      <td width="120" align="left" valign="top"><a href="https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&amp;nl=1&amp;fr=false" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 18</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Corsair</td>
       <td width="420" align="left" valign="top">Software Engineering: Ecommerce Platform Intern</td>
       <td width="180" align="left" valign="top">Milpitas, CA</td>
@@ -487,7 +494,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-18T11:08:38.520Z</code>
+      🕒 Last updated <code>2026-12-18T17:35:35.240Z</code>
     </span>
   </p>
 </div>
