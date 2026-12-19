@@ -3158,6 +3158,8 @@
       "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5304457007?gh_jid=5304457007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007",
+      "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007",
+      "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007",
@@ -3166,9 +3168,7 @@
       "https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007",
       "https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007",
-      "https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007",
-      "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007",
-      "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007"
+      "https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007"
     ]
   },
   {
@@ -4750,6 +4750,7 @@
       "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200698985-3278/backend-software-engineer-java?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200699352-0836/software-engineer-streaming-media-ecosystem-tech?team=SFTWR",
+      "https://jobs.apple.com/en-us/details/200699654-3956/macos-ios-software-engineer-sensing-software?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200699899-2114/software-engineer-intern-ai-data-platforms-aidp-london?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200699902-0836/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200699902-3760/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR",
@@ -4774,13 +4775,12 @@
       "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200701260-4170/machine-learning-engineer-siri-ai?team=MLAI",
       "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200701763-0836/ios-macos-software-engineer-screen-time?team=SFTWR",
-      "https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200701400-3956/machine-learning-systems-engineer-video-computer-vision?team=MLAI",
+      "https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200701684-0836/applied-ai-engineer-health?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200699654-3956/macos-ios-software-engineer-sensing-software?team=HRDWR",
+      "https://jobs.apple.com/en-us/details/200701763-0836/ios-macos-software-engineer-screen-time?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200701872-0836/embedded-software-engineer-firmware?team=HRDWR",
+      "https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200701935-2494/software-engineer-distributed-build-systems-pa-t?team=SFTWR"
     ]
   },
@@ -12472,6 +12472,8 @@
       "https://careers.cisco.com/global/en/job/2030462?ph_id=2030462",
       "https://careers.cisco.com/global/en/job/2030558?ph_id=2030558",
       "https://careers.cisco.com/global/en/job/2030569?ph_id=2030569",
+      "https://careers.cisco.com/global/en/job/2030608?ph_id=2030608",
+      "https://careers.cisco.com/global/en/job/2030611?ph_id=2030611",
       "https://careers.cisco.com/global/en/job/2030616?ph_id=2030616",
       "https://careers.cisco.com/global/en/job/2030653?ph_id=2030653",
       "https://careers.cisco.com/global/en/job/2030658?ph_id=2030658",
@@ -12534,9 +12536,7 @@
       "https://careers.cisco.com/global/en/job/2034064?ph_id=2034064",
       "https://careers.cisco.com/global/en/job/2034177?ph_id=2034177",
       "https://careers.cisco.com/global/en/job/2034397?ph_id=2034397",
-      "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560",
-      "https://careers.cisco.com/global/en/job/2030611?ph_id=2030611",
-      "https://careers.cisco.com/global/en/job/2030608?ph_id=2030608"
+      "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560"
     ]
   },
   {
@@ -20000,7 +20000,9 @@
     "identifier": "exowatt",
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/exowatt?mode=json",
-    "urls": []
+    "urls": [
+      "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply"
+    ]
   },
   {
     "name": "expedia",
@@ -28709,8 +28711,8 @@
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129027",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131467",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499",
-      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122791",
-      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131685"
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131685",
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122791"
     ]
   },
   {
@@ -42182,8 +42184,8 @@
       "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8936042002",
       "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8937795002",
       "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8939127002",
-      "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992438002",
-      "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002"
+      "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002",
+      "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992438002"
     ]
   },
   {
