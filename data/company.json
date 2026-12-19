@@ -2099,13 +2099,26 @@
       "https://amazon.jobs/en/jobs/10633146",
       "https://amazon.jobs/en/jobs/10633381",
       "https://amazon.jobs/en/jobs/10633456",
+      "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
       "https://amazon.jobs/en/jobs/3116030",
       "https://amazon.jobs/en/jobs/3127861",
       "https://amazon.jobs/en/jobs/3179209",
       "https://www.amazon.jobs/en/jobs/3066646/business-intelligence-engineer-co-op-2026-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
       "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1",
-      "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027"
+      "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
     ]
   },
   {
@@ -5311,7 +5324,8 @@
       "https://apply.workable.com/tmeic-corporation-americas/j/D44B74C42B/apply",
       "https://apply.workable.com/trycaddi/j/9D1291C697/apply",
       "https://apply.workable.com/western-magnetics/j/E366930F3F/apply",
-      "https://apply.workable.com/zaber/j/EAB5877DC3/apply"
+      "https://apply.workable.com/zaber/j/EAB5877DC3/apply",
+      "https://apply.workable.com/evolv-technology/j/164E81E772/apply"
     ]
   },
   {
@@ -9476,9 +9490,10 @@
     "name": "bostondynamics",
     "ats": "workday",
     "identifier": "bostondynamics-boston_dynamics",
-    "domain": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics",
-    "page": "https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/boston_dynamics/jobs",
+    "domain": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics",
+    "page": "https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs",
     "urls": [
+      "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-MA/Atlas-ML-Software-Engineer---Large-Scale-Behavior-Cloning_R3020",
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-MA/Full-Stack-Software-Engineer--Atlas-Applications_R2804",
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Research-Scientist--Atlas-Behavior-Learning_R2550",
@@ -9487,8 +9502,7 @@
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Research-Scientist--VLA-Models---Atlas_R2968",
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Senior-Software-Engineer--Test-Infrastructure_R3393",
       "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Engineer-in-Test--Humanoid-Robotics_R3187",
-      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Staff-Research-Scientist_R2027",
-      "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549"
+      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Staff-Research-Scientist_R2027"
     ]
   },
   {
@@ -12505,7 +12519,8 @@
     "page": "",
     "urls": [
       "https://careers.cisco.com/global/en/job/1449197",
-      "https://careers.cisco.com/global/en/job/2025313"
+      "https://careers.cisco.com/global/en/job/2025313",
+      "https://careers.cisco.com/global/en/job/2025924"
     ]
   },
   {
@@ -18832,8 +18847,8 @@
       "https://eaton.eightfold.ai/careers/job/687240037171?domain=eaton.com&8fold_id=687240037171",
       "https://eaton.eightfold.ai/careers/job/687240042959?domain=eaton.com&8fold_id=687240042959",
       "https://eaton.eightfold.ai/careers/job/687240062032?domain=eaton.com&8fold_id=687240062032",
-      "https://eaton.eightfold.ai/careers/job/687240525230?domain=eaton.com&8fold_id=687240525230",
-      "https://eaton.eightfold.ai/careers/job/687240420337"
+      "https://eaton.eightfold.ai/careers/job/687240420337",
+      "https://eaton.eightfold.ai/careers/job/687240525230?domain=eaton.com&8fold_id=687240525230"
     ]
   },
   {
@@ -19738,7 +19753,8 @@
       "https://job-boards.greenhouse.io/eulerity/jobs/4705868006",
       "https://job-boards.greenhouse.io/eulerity/jobs/4709040006",
       "https://job-boards.greenhouse.io/eulerity/jobs/4716146006",
-      "https://job-boards.greenhouse.io/eulerity/jobs/4735861006"
+      "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+      "https://job-boards.greenhouse.io/eulerity/jobs/4737533006"
     ]
   },
   {
@@ -21113,7 +21129,8 @@
     "urls": [
       "https://job-boards.greenhouse.io/forwardnetworks/jobs/7767544003",
       "https://job-boards.greenhouse.io/forwardnetworks/jobs/7822161003",
-      "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003"
+      "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003",
+      "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003"
     ]
   },
   {
@@ -23961,7 +23978,8 @@
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260957",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261051",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
-      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496",
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498"
     ]
   },
   {
@@ -25084,10 +25102,16 @@
       "https://go.vansh.nyc/249?s=z",
       "https://go.vansh.nyc/24M?s=z",
       "https://go.vansh.nyc/24O?s=y",
+      "https://go.vansh.nyc/24W?s=y",
+      "https://go.vansh.nyc/24Y?s=y",
+      "https://go.vansh.nyc/24Z?s=y",
       "https://go.vansh.nyc/24a?s=y",
       "https://go.vansh.nyc/24x?s=y",
       "https://go.vansh.nyc/24y?s=y",
       "https://go.vansh.nyc/24z?s=y",
+      "https://go.vansh.nyc/250?s=y",
+      "https://go.vansh.nyc/255?s=y",
+      "https://go.vansh.nyc/257?s=y",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25215,12 +25239,22 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/255?s=y",
-      "https://go.vansh.nyc/250?s=y",
-      "https://go.vansh.nyc/24W?s=y",
-      "https://go.vansh.nyc/257?s=y",
-      "https://go.vansh.nyc/24Y?s=y",
-      "https://go.vansh.nyc/24Z?s=y"
+      "https://go.vansh.nyc/25K?s=y",
+      "https://go.vansh.nyc/25u?s=y",
+      "https://go.vansh.nyc/25o?s=y",
+      "https://go.vansh.nyc/25s?s=y",
+      "https://go.vansh.nyc/25v?s=y",
+      "https://go.vansh.nyc/25w?s=y",
+      "https://go.vansh.nyc/25x?s=y",
+      "https://go.vansh.nyc/25y?s=y",
+      "https://go.vansh.nyc/25z?s=y",
+      "https://go.vansh.nyc/25A?s=y",
+      "https://go.vansh.nyc/25B?s=y",
+      "https://go.vansh.nyc/25C?s=y",
+      "https://go.vansh.nyc/25D?s=y",
+      "https://go.vansh.nyc/25E?s=y",
+      "https://go.vansh.nyc/25F?s=y",
+      "https://go.vansh.nyc/25G?s=y"
     ]
   },
   {
@@ -29802,6 +29836,16 @@
     ]
   },
   {
+    "name": "jackhenry.avature.net",
+    "ats": "custom",
+    "identifier": "jackhenry.avature.net",
+    "domain": "https://jackhenry.avature.net",
+    "page": "",
+    "urls": [
+      "https://jackhenry.avature.net/careers/JobDetail/17462"
+    ]
+  },
+  {
     "name": "jacobs.taleo.net",
     "ats": "custom",
     "identifier": "jacobs.taleo.net",
@@ -30662,8 +30706,8 @@
     "domain": "https://jobs.dayforcehcm.com",
     "page": "",
     "urls": [
-      "https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878",
-      "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876"
+      "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
+      "https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878"
     ]
   },
   {
@@ -33775,6 +33819,7 @@
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-280783",
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-291661",
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-292618-1",
+      "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/AI-Engineer_R-277211",
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/AI-Engineer_R-290015",
       "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer---1_R-288516",
@@ -33809,8 +33854,7 @@
       "https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/Pune-India/Software-engineer_R-281108",
       "https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/Pune-India/Sr-Tester-Data-Engineer_R-271045",
       "https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/San-Francisco-California/Data-Scientist_R-275200-1",
-      "https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/Singapore/Software-Engineer--Real-Time-Payments-_R-279322",
-      "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725"
+      "https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/Singapore/Software-Engineer--Real-Time-Payments-_R-279322"
     ]
   },
   {
@@ -35480,17 +35524,17 @@
     "name": "millerknoll",
     "ats": "workday",
     "identifier": "millerknoll-millerknoll",
-    "domain": "https://millerknoll.wd1.myworkdayjobs.com/millerknoll",
-    "page": "https://millerknoll.wd1.myworkdayjobs.com/wday/cxs/millerknoll/millerknoll/jobs",
+    "domain": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll",
+    "page": "https://millerknoll.wd1.myworkdayjobs.com/wday/cxs/millerknoll/MillerKnoll/jobs",
     "urls": [
+      "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/India---Bengaluru/Associate-Software-Engineer---Business-Intelligence_JR109656-1",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/India---Bengaluru/Associate-Software-Engineer---Salesforce_JR109705-1",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/India---Bengaluru/Product-Development-Engineer_JR109113-1",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/India---Bengaluru/Software-Engineer---Business-Intelligence_JR109501-1",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/MI---Holland/Software-Engineer---CET_JR109473-1",
       "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/NC---Hildebran/Engineer_JR108940-1",
-      "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/PA---East-Greenville/Systems-Engineer_JR110271-1",
-      "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2"
+      "https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/PA---East-Greenville/Systems-Engineer_JR110271-1"
     ]
   },
   {
@@ -35515,6 +35559,16 @@
     "urls": [
       "https://jobs.smartrecruiters.com/Mirantis/744000162186029",
       "https://jobs.smartrecruiters.com/Mirantis/744000165107709"
+    ]
+  },
+  {
+    "name": "mirego",
+    "ats": "lever",
+    "identifier": "mirego",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/mirego?mode=json",
+    "urls": [
+      "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply"
     ]
   },
   {
@@ -35936,6 +35990,7 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R65351",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Systems-Engineer--Guardian-Mobile-_R65951",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R66979",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R70224",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glostrup-Denmark-ZDK02/Software-Engineer--Functional-Programming-_R70115",
@@ -36085,8 +36140,7 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Manufacturing-Test-Systems-Engineer_R64983",
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Software-Engineer_R64168",
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Software-Engineer_R65386",
-      "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/United-Kingdom-Offsite-ZUK99/Software-Engineer_R62991",
-      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541"
+      "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/United-Kingdom-Offsite-ZUK99/Software-Engineer_R62991"
     ]
   },
   {
@@ -43905,7 +43959,8 @@
       "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
       "https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288",
       "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
-      "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+      "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+      "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
     ]
   },
   {
@@ -47946,7 +48001,8 @@
       "https://jobs.lever.co/steerbridge/48998b31-69da-4092-bd06-e1a6fbe38652",
       "https://jobs.lever.co/steerbridge/718b3135-d15d-4cbc-9541-1cbb8a6f5ec5/apply",
       "https://jobs.lever.co/steerbridge/9c68e2a1-72d9-43a2-9347-847ebe6dcc86",
-      "https://jobs.lever.co/steerbridge/a74f449f-bb72-40d6-a4e7-4a0824723746"
+      "https://jobs.lever.co/steerbridge/a74f449f-bb72-40d6-a4e7-4a0824723746",
+      "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply"
     ]
   },
   {
@@ -48665,9 +48721,9 @@
       "https://synopsys.avature.net/careers/JobDetail/20003",
       "https://synopsys.avature.net/careers/JobDetail/20028",
       "https://synopsys.avature.net/careers/JobDetail/20043",
+      "https://synopsys.avature.net/careers/JobDetail/20122",
       "https://synopsys.avature.net/careers/JobDetail/20125",
-      "https://synopsys.avature.net/careers/JobDetail/20126",
-      "https://synopsys.avature.net/careers/JobDetail/20122"
+      "https://synopsys.avature.net/careers/JobDetail/20126"
     ]
   },
   {
@@ -49206,7 +49262,8 @@
       "https://www.tesla.com/careers/search/job/292512",
       "https://www.tesla.com/careers/search/job/292993",
       "https://www.tesla.com/careers/search/job/293227",
-      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308"
+      "https://www.tesla.com/careers/search/job/internship-localization-specialist-it-applications-fall-2026-276308",
+      "https://www.tesla.com/careers/search/job/283995"
     ]
   },
   {
