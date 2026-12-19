@@ -357,6 +357,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Exowatt</td>
+      <td width="420" align="left" valign="top">Physical Systems &amp; AI Intern - Austin</td>
+      <td width="180" align="left" valign="top">Austin, TX</td>
+      <td width="120" align="left" valign="top"><a href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 19</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Skyworks</td>
       <td width="420" align="left" valign="top">AI Engineering Co-op 🎓</td>
       <td width="180" align="left" valign="top">Woburn, MA</td>
@@ -515,7 +522,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-19T17:30:26.143Z</code>
+      🕒 Last updated <code>2026-12-19T18:20:05.670Z</code>
     </span>
   </p>
 </div>
