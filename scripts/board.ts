@@ -84,6 +84,10 @@ async function main() {
 
   await fs.mkdir(OUTPUT_DIR, { recursive: true });
   await fs.writeFile(OUTPUT_PATH, html, "utf-8");
+  await fs.copyFile(
+    path.join(ROOT, "public", "favicon.svg"),
+    path.join(OUTPUT_DIR, "favicon.svg")
+  );
 
   console.log(`Board generated: ${OUTPUT_PATH}`);
   console.log(`Opportunities included: ${eligibleOpportunities.length}`);
@@ -114,6 +118,7 @@ function buildPage(input: {
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>JobRadar AI — Job Board</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <meta name="description" content="Fresh tech opportunities from ATS APIs, community lists, and AI-parsed job descriptions." />
 ${STYLE}
 </head>
