@@ -1320,8 +1320,7 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
     "urls": [
       "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
-      "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
-      "https://careers.airbnb.com/positions/8312713?gh_jid=8312713"
+      "https://careers.airbnb.com/positions/8263303?gh_jid=8263303"
     ]
   },
   {
@@ -11264,6 +11263,7 @@
       "https://careers.airbnb.com/positions/8257855?gh_jid=8257855",
       "https://careers.airbnb.com/positions/8274152?gh_jid=8274152",
       "https://careers.airbnb.com/positions/8280222?gh_jid=8280222",
+      "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
       "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
       "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
       "https://careers.airbnb.com/positions/8386065?gh_jid=8386065",
@@ -23943,7 +23943,8 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Warminster-Wiltshire/Business-Performance-Analyst_01870069",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Warminster-Wiltshire/CAST-Systems-engineer_01856214",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Warminster-Wiltshire/Principle-Training-Systems-Engineer_01888951",
-      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Winnersh-Wokingham/Systems-Engineer_01877067"
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Winnersh-Wokingham/Systems-Engineer_01877067",
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343"
     ]
   },
   {
@@ -25179,6 +25180,12 @@
       "https://go.vansh.nyc/25x?s=y",
       "https://go.vansh.nyc/25y?s=y",
       "https://go.vansh.nyc/25z?s=y",
+      "https://go.vansh.nyc/26u?s=y",
+      "https://go.vansh.nyc/26v?s=y",
+      "https://go.vansh.nyc/26w?s=y",
+      "https://go.vansh.nyc/26x?s=y",
+      "https://go.vansh.nyc/26y?s=y",
+      "https://go.vansh.nyc/26z?s=y",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25306,12 +25313,8 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/26v?s=y",
-      "https://go.vansh.nyc/26w?s=y",
-      "https://go.vansh.nyc/26x?s=y",
-      "https://go.vansh.nyc/26y?s=y",
-      "https://go.vansh.nyc/26z?s=y",
-      "https://go.vansh.nyc/26u?s=y"
+      "https://go.vansh.nyc/26E?s=y",
+      "https://go.vansh.nyc/26F?s=y"
     ]
   },
   {
@@ -36209,7 +36212,8 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Manufacturing-Test-Systems-Engineer_R64983",
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Software-Engineer_R64168",
       "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Software-Engineer_R65386",
-      "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/United-Kingdom-Offsite-ZUK99/Software-Engineer_R62991"
+      "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/United-Kingdom-Offsite-ZUK99/Software-Engineer_R62991",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544"
     ]
   },
   {
@@ -36703,7 +36707,8 @@
     "page": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_non_us/jobs",
     "urls": [
       "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Junior-DevOps-Engineer_R0158519",
-      "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer_R0156991"
+      "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer_R0156991",
+      "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242"
     ]
   },
   {
