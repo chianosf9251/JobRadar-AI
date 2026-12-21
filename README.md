@@ -256,13 +256,6 @@
       <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/23e?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="100" align="left" valign="top">December 16</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">ServiceNow</td>
-      <td width="420" align="left" valign="top">Security Software Engineer Intern 🎓</td>
-      <td width="180" align="left" valign="top">Kirkland, WA</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.smartrecruiters.com/ServiceNow/744000162827365" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="100" align="left" valign="top">November 20</td>
-    </tr>
   </tbody>
 </table>
 
@@ -292,13 +285,6 @@
       <td width="180" align="left" valign="top">Woburn, MA</td>
       <td width="120" align="left" valign="top"><a href="https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="100" align="left" valign="top">December 17</td>
-    </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Bombardier</td>
-      <td width="420" align="left" valign="top">Software Engineering Intern</td>
-      <td width="180" align="left" valign="top">Wichita, KS</td>
-      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/1FS?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="100" align="left" valign="top">November 20</td>
     </tr>
   </tbody>
 </table>
@@ -424,7 +410,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-21T01:03:43.974Z</code>
+      🕒 Last updated <code>2026-12-21T01:51:00.828Z</code>
     </span>
   </p>
 </div>
