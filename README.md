@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Copart</td>
+      <td width="420" align="left" valign="top">Software Engineering Intern</td>
+      <td width="180" align="left" valign="top">Dallas, TX</td>
+      <td width="120" align="left" valign="top"><a href="https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Planet</td>
       <td width="420" align="left" valign="top">Intern, Software Engineer - Enterprise AI</td>
       <td width="180" align="left" valign="top">San Francisco, CA</td>
@@ -273,6 +280,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Centerfield</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern (6-Month)</td>
+      <td width="180" align="left" valign="top">Playa Vista, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Exowatt</td>
       <td width="420" align="left" valign="top">Physical Systems &amp; AI Intern - Austin</td>
       <td width="180" align="left" valign="top">Austin, TX</td>
@@ -410,7 +424,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-21T17:46:23.285Z</code>
+      🕒 Last updated <code>2026-12-21T21:29:12.733Z</code>
     </span>
   </p>
 </div>
