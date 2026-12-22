@@ -18,6 +18,13 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Bosch</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern, Agentic AI Platform</td>
+      <td width="180" align="left" valign="top">Sunnyvale, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/27t?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 22</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Savannah river national laboratory</td>
       <td width="420" align="left" valign="top">Global Security Software Engineer ASPIRE Undergraduate Intern</td>
       <td width="180" align="left" valign="top">Aiken, SC</td>
@@ -4564,4 +4571,4 @@ Every opportunity matching your current filters (country, category, citizenship/
 
 ---
 
-📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-22T19:51:22.549Z`
+📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-22T21:21:36.514Z`
