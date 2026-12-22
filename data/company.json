@@ -1139,7 +1139,8 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
       "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
       "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-      "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
+      "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+      "https://job-boards.greenhouse.io/affirm/jobs/8234910003"
     ]
   },
   {
@@ -25242,6 +25243,16 @@
       "https://go.vansh.nyc/26y?s=y",
       "https://go.vansh.nyc/26z?s=y",
       "https://go.vansh.nyc/275?s=y",
+      "https://go.vansh.nyc/27b?s=y",
+      "https://go.vansh.nyc/27c?s=y",
+      "https://go.vansh.nyc/27e?s=y",
+      "https://go.vansh.nyc/27f?s=y",
+      "https://go.vansh.nyc/27h?s=y",
+      "https://go.vansh.nyc/27i?s=y",
+      "https://go.vansh.nyc/27j?s=y",
+      "https://go.vansh.nyc/27k?s=y",
+      "https://go.vansh.nyc/27l?s=y",
+      "https://go.vansh.nyc/27o?s=z",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25368,17 +25379,7 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/27i?s=y",
-      "https://go.vansh.nyc/27j?s=y",
-      "https://go.vansh.nyc/27k?s=y",
-      "https://go.vansh.nyc/27l?s=y",
-      "https://go.vansh.nyc/27f?s=y",
-      "https://go.vansh.nyc/27c?s=y",
-      "https://go.vansh.nyc/27b?s=y",
-      "https://go.vansh.nyc/27h?s=y",
-      "https://go.vansh.nyc/27e?s=y",
-      "https://go.vansh.nyc/27o?s=z"
+      "https://go.vansh.nyc/i?s=y"
     ]
   },
   {
@@ -30268,7 +30269,11 @@
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4704992005&gh_jid=4704992005",
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4716665005&gh_jid=4716665005",
       "https://jobs.solarwinds.com/job-detail/?gh_jid=4743100005&gh_jid=4743100005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743564005&gh_jid=4743564005"
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743104005&gh_jid=4743104005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743113005&gh_jid=4743113005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743564005&gh_jid=4743564005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750006005&gh_jid=4750006005",
+      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750320005&gh_jid=4750320005"
     ]
   },
   {
@@ -30686,11 +30691,11 @@
       "https://jobs.bmwgroup.com/job/Greer-Metrology-Automation-Co-op-(Fall-2026)-Sout/1370727333/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/Mountain-View-Intern,-Digital-Life-Innovation-In-Car-Entertainment-SpringSummer-2026-Cali/1275683401/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Fall-2026)-Sout/1381872233/?ats=successfactors",
+      "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/Spartanburg-Software-Engineer-Co-Op-(Fall-2026)-Sout/1376199233/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/Spartanburg-TX-S-12-Innovations-Software-Developer-Intern-Fall-2026-SC-29301/1370737533/?ats=successfactors",
-      "https://jobs.bmwgroup.com/job/Woodruff-TX-S-12-Innovations-Software-Developer-Intern-(Summer)-Sout/1276052601/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
-      "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors"
+      "https://jobs.bmwgroup.com/job/Woodruff-TX-S-12-Innovations-Software-Developer-Intern-(Summer)-Sout/1276052601/?ats=successfactors"
     ]
   },
   {
@@ -41290,6 +41295,16 @@
     ]
   },
   {
+    "name": "pnc",
+    "ats": "workday",
+    "identifier": "pnc-external",
+    "domain": "https://pnc.wd5.myworkdayjobs.com/External",
+    "page": "https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs",
+    "urls": [
+      "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1"
+    ]
+  },
+  {
     "name": "podium81",
     "ats": "greenhouse",
     "identifier": "podium81",
@@ -45231,20 +45246,20 @@
     "page": "",
     "urls": [
       "https://seagatecareers.com/job/Bloomington-Software-Engineer-Internship-Summer-2026-MN/1345601900/?ats=successfactors",
+      "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+      "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
       "https://seagatecareers.com/job/Bloomington-Wafer-Manufacturing-Intern-MN/1333017700/?ats=successfactors",
       "https://seagatecareers.com/job/Bloomington-Wafer-Metrology-Internship-Summer-2026-MN/1333345600/?ats=successfactors",
       "https://seagatecareers.com/job/Bloomington-Wafer-Photo-Process-Engineering-Internship-Summer-2026-MN/1336336400/?ats=successfactors",
+      "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
+      "https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors",
+      "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
       "https://seagatecareers.com/job/Longmont-Firmware-Development-Engineering-Intern-Summer-2026-CO-80501/1348189200/?feedId=325900",
       "https://seagatecareers.com/job/Longmont-Software-Engineering-Intern-Summer-2026-CO-80501/1325866700/",
       "https://seagatecareers.com/job/Shakopee-FPGA-System-Developer-Intern-MN/1324226500/",
       "https://seagatecareers.com/job/Shakopee-Firmware-EngineerResearch-Intern-Summer-2026-MN/1325865400/",
       "https://seagatecareers.com/job/Shakopee-Firmware-Engineering-Internship-Summer-2026-MN/1331398300/",
-      "https://seagatecareers.com/job/Shakopee-Summer-Intern-Software-Engineer-MN/1318324100/",
-      "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
-      "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
-      "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
-      "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
-      "https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors"
+      "https://seagatecareers.com/job/Shakopee-Summer-Intern-Software-Engineer-MN/1318324100/"
     ]
   },
   {
@@ -46943,12 +46958,7 @@
     "identifier": "solarwinds",
     "domain": "https://jobs.solarwinds.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/solarwinds/jobs",
-    "urls": [
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743104005&gh_jid=4743104005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4743113005&gh_jid=4743113005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750006005&gh_jid=4750006005",
-      "https://jobs.solarwinds.com/job-detail/?gh_jid=4750320005&gh_jid=4750320005"
-    ]
+    "urls": []
   },
   {
     "name": "solidpower",
