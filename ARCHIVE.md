@@ -18,6 +18,13 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Bosch</td>
+      <td width="420" align="left" valign="top">Foundation Models Intern, AI/ML</td>
+      <td width="180" align="left" valign="top">Sunnyvale, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/27h?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Copart</td>
       <td width="420" align="left" valign="top">Software Engineering Intern</td>
       <td width="180" align="left" valign="top">Dallas, TX</td>
@@ -2701,6 +2708,13 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">BEUMER Group</td>
+      <td width="420" align="left" valign="top">AI Development Intern</td>
+      <td width="180" align="left" valign="top">Somerset, NJ</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/27o?s=z" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Centerfield</td>
       <td width="420" align="left" valign="top">Software Engineer Intern (6-Month)</td>
       <td width="180" align="left" valign="top">Playa Vista, CA</td>
@@ -4529,4 +4543,4 @@ Every opportunity matching your current filters (country, category, citizenship/
 
 ---
 
-📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-22T03:42:55.526Z`
+📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-22T07:28:12.960Z`
