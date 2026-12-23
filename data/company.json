@@ -2127,7 +2127,8 @@
       "https://amazon.jobs/en/jobs/3179209",
       "https://www.amazon.jobs/en/jobs/3066646/business-intelligence-engineer-co-op-2026-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
-      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1"
+      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1",
+      "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
     ]
   },
   {
@@ -5359,7 +5360,8 @@
       "https://apply.workable.com/tmeic-corporation-americas/j/D44B74C42B/apply",
       "https://apply.workable.com/trycaddi/j/9D1291C697/apply",
       "https://apply.workable.com/western-magnetics/j/E366930F3F/apply",
-      "https://apply.workable.com/zaber/j/EAB5877DC3/apply"
+      "https://apply.workable.com/zaber/j/EAB5877DC3/apply",
+      "https://apply.workable.com/infleqtion/j/EB77DE8198/apply"
     ]
   },
   {
@@ -14935,9 +14937,10 @@
     "name": "centrica",
     "ats": "workday",
     "identifier": "centrica-centrica",
-    "domain": "https://centrica.wd3.myworkdayjobs.com/centrica",
-    "page": "https://centrica.wd3.myworkdayjobs.com/wday/cxs/centrica/centrica/jobs",
+    "domain": "https://centrica.wd3.myworkdayjobs.com/Centrica",
+    "page": "https://centrica.wd3.myworkdayjobs.com/wday/cxs/centrica/Centrica/jobs",
     "urls": [
+      "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Aalborg/Senior-Software-Engineer_R0086966",
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Aalborg/Trading-Solutions-Software-Engineer_R0082591",
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Antwerp/Senior-Software-Engineer_R0086967-1",
@@ -14948,8 +14951,7 @@
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Windsor/AI-Software-Engineer_R0083247-1",
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Windsor/Software-Engineer---FSD_R0090585-1",
       "https://centrica.wd3.myworkdayjobs.com/centrica/job/Windsor/Software-Engineer--React-Native-_R0083334-1",
-      "https://centrica.wd3.myworkdayjobs.com/centrica/job/Windsor/Software-Engineer--TypeScript-_R0077140-1",
-      "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714"
+      "https://centrica.wd3.myworkdayjobs.com/centrica/job/Windsor/Software-Engineer--TypeScript-_R0077140-1"
     ]
   },
   {
@@ -17212,6 +17214,16 @@
     ]
   },
   {
+    "name": "cylndrstudios",
+    "ats": "greenhouse",
+    "identifier": "cylndrstudios",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/cylndrstudios/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"
+    ]
+  },
+  {
     "name": "cypresscreekrenewables",
     "ats": "greenhouse",
     "identifier": "cypresscreekrenewables",
@@ -19373,6 +19385,16 @@
     "page": "https://api.smartrecruiters.com/v1/companies/EncephaloInvestments/postings",
     "urls": [
       "https://jobs.smartrecruiters.com/EncephaloInvestments/743999734497349"
+    ]
+  },
+  {
+    "name": "encepta.bamboohr.com",
+    "ats": "custom",
+    "identifier": "encepta.bamboohr.com",
+    "domain": "https://encepta.bamboohr.com",
+    "page": "",
+    "urls": [
+      "https://encepta.bamboohr.com/careers/189/"
     ]
   },
   {
@@ -25285,6 +25307,8 @@
       "https://go.vansh.nyc/27k?s=y",
       "https://go.vansh.nyc/27l?s=y",
       "https://go.vansh.nyc/27o?s=z",
+      "https://go.vansh.nyc/27t?s=y",
+      "https://go.vansh.nyc/27y?s=y",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25412,8 +25436,14 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/27y?s=y",
-      "https://go.vansh.nyc/27t?s=y"
+      "https://go.vansh.nyc/27G?s=y",
+      "https://go.vansh.nyc/27T?s=y",
+      "https://go.vansh.nyc/27O?s=y",
+      "https://go.vansh.nyc/27N?s=y",
+      "https://go.vansh.nyc/27H?s=y",
+      "https://go.vansh.nyc/27I?s=z",
+      "https://go.vansh.nyc/27J?s=z",
+      "https://go.vansh.nyc/27K?s=z"
     ]
   },
   {
@@ -43867,12 +43897,12 @@
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery--AIDD-_202611-128905",
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657",
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Product-Technical-Development---Digital-Sciences-Focus_202609-123436",
+      "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Product-Technical-Development---Digital-Sciences-Focus_202610-126833",
       "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York/Machine-Learning-Scientist--Structure-Function-ML--AI-for-Drug-Discovery--AIDD-_202607-119350",
       "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Imaging-AI-Scientist_202606-116764-1",
-      "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Machine-Learning-Engineer--Infra--AI-for-Drug-Discovery_202607-120009",
-      "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1"
+      "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Machine-Learning-Engineer--Infra--AI-for-Drug-Discovery_202607-120009"
     ]
   },
   {
@@ -49193,6 +49223,16 @@
     ]
   },
   {
+    "name": "tangramflex.bamboohr.com",
+    "ats": "custom",
+    "identifier": "tangramflex.bamboohr.com",
+    "domain": "https://tangramflex.bamboohr.com",
+    "page": "",
+    "urls": [
+      "https://tangramflex.bamboohr.com/careers/157/"
+    ]
+  },
+  {
     "name": "tanium",
     "ats": "greenhouse",
     "identifier": "tanium",
@@ -49207,6 +49247,16 @@
       "https://job-boards.greenhouse.io/tanium/jobs/8180082",
       "https://job-boards.greenhouse.io/tanium/jobs/8181017",
       "https://job-boards.greenhouse.io/tanium/jobs/8232146"
+    ]
+  },
+  {
+    "name": "tapestryenergy",
+    "ats": "greenhouse",
+    "identifier": "tapestryenergy",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/tapestryenergy/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"
     ]
   },
   {
