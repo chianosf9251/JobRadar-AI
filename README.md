@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">QuEra Computing</td>
+      <td width="420" align="left" valign="top">Applied AI Engineer Intern</td>
+      <td width="180" align="left" valign="top">Boston, MA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/289?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 23</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Synopsys</td>
       <td width="420" align="left" valign="top">AI Intern</td>
       <td width="180" align="left" valign="top">Sunnyvale, CA</td>
@@ -473,7 +480,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-23T03:06:09.445Z</code>
+      🕒 Last updated <code>2026-12-23T17:10:09.970Z</code>
     </span>
   </p>
 </div>
