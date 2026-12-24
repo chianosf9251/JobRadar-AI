@@ -2126,13 +2126,13 @@
       "https://amazon.jobs/en/jobs/10635284",
       "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
       "https://amazon.jobs/en/jobs/10636899",
+      "https://amazon.jobs/en/jobs/10636962",
       "https://amazon.jobs/en/jobs/3116030",
       "https://amazon.jobs/en/jobs/3127861",
       "https://amazon.jobs/en/jobs/3179209",
       "https://www.amazon.jobs/en/jobs/3066646/business-intelligence-engineer-co-op-2026-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
-      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1",
-      "https://amazon.jobs/en/jobs/10636962"
+      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1"
     ]
   },
   {
@@ -4843,12 +4843,12 @@
       "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200702422-0321/ml-system-software-engineer?team=OPMFG",
       "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR",
+      "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad?team=MLAI",
       "https://jobs.apple.com/en-us/details/200702794-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200702796-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
-      "https://jobs.apple.com/en-us/details/200702820-7141/ai-application-engineer?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200702820-3401/ai-application-engineer?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad?team=MLAI"
+      "https://jobs.apple.com/en-us/details/200702820-7141/ai-application-engineer?team=HRDWR"
     ]
   },
   {
@@ -11477,8 +11477,8 @@
       "https://careers.adobe.com/us/en/job/R173018?ph_id=R173018",
       "https://careers.adobe.com/us/en/job/R173019?ph_id=R173019",
       "https://careers.adobe.com/us/en/job/R173345?ph_id=R173345",
-      "https://careers.adobe.com/us/en/job/R173591?ph_id=R173591",
-      "https://careers.adobe.com/us/en/job/R173509?ph_id=R173509"
+      "https://careers.adobe.com/us/en/job/R173509?ph_id=R173509",
+      "https://careers.adobe.com/us/en/job/R173591?ph_id=R173591"
     ]
   },
   {
@@ -12635,14 +12635,14 @@
       "https://careers.cisco.com/global/en/job/2034064?ph_id=2034064",
       "https://careers.cisco.com/global/en/job/2034067?ph_id=2034067",
       "https://careers.cisco.com/global/en/job/2034177?ph_id=2034177",
+      "https://careers.cisco.com/global/en/job/2034347?ph_id=2034347",
       "https://careers.cisco.com/global/en/job/2034397?ph_id=2034397",
       "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560",
       "https://careers.cisco.com/global/en/job/2034679?ph_id=2034679",
       "https://careers.cisco.com/global/en/job/2034845?ph_id=2034845",
       "https://careers.cisco.com/global/en/job/2034846?ph_id=2034846",
       "https://careers.cisco.com/global/en/job/2035276?ph_id=2035276",
-      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546",
-      "https://careers.cisco.com/global/en/job/2034347?ph_id=2034347"
+      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546"
     ]
   },
   {
@@ -15996,6 +15996,16 @@
     ]
   },
   {
+    "name": "clovirtualfashion",
+    "ats": "lever",
+    "identifier": "clovirtualfashion",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/clovirtualfashion?mode=json",
+    "urls": [
+      "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply"
+    ]
+  },
+  {
     "name": "cmegroup",
     "ats": "workday",
     "identifier": "cmegroup-cme_careers",
@@ -17921,10 +17931,10 @@
       "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Back-End-Software-Engineer--Contractor-_2026-8654",
       "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-8902",
       "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9108",
+      "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138",
       "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Principle-Software-Engineer_2026-9095",
       "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Other/Software-Engineer--Contractor-_2026-8917",
-      "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Texas/Back-End-Software-Engineer--Contractor-_2024-8073",
-      "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138"
+      "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Remote---Texas/Back-End-Software-Engineer--Contractor-_2024-8073"
     ]
   },
   {
@@ -18146,6 +18156,7 @@
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Orlando-FL-USA/Sr-Software-Engineer--DevSecOps_10153898-1",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Orlando-FL-USA/Sr-Software-Engineer_10153889-1",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Orlando-FL-USA/Sr-Systems-Engineer_10158207-1",
+      "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Remote-Worker-Location-CO-USA/Software-Engineer_10168022",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Remote-Worker-Location-Sweden/Core-Systems-Engineer_10153874-1",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/San-Francisco-CA-USA/Sr-Software-Engineer-in-Test_10162164",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Santa-Monica-CA-USA/Senior-Software-Engineer_10149909-1",
@@ -18162,8 +18173,7 @@
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Seattle-WA-USA/Sr-Software-Engineer_10152758",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Zurich-Switzerland/Associate-Research-Scientist-_10161350",
       "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Zurich-Switzerland/Associate-Research-Scientist-_10161355",
-      "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Zurich-Switzerland/Associate-Research-Scientist-_10161357",
-      "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Remote-Worker-Location-CO-USA/Software-Engineer_10168022"
+      "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Zurich-Switzerland/Associate-Research-Scientist-_10161357"
     ]
   },
   {
@@ -25532,7 +25542,13 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/28z?s=y",
+      "https://go.vansh.nyc/28I?s=y",
+      "https://go.vansh.nyc/28A?s=y",
+      "https://go.vansh.nyc/28G?s=y",
+      "https://go.vansh.nyc/28H?s=y",
+      "https://go.vansh.nyc/28L?s=y"
     ]
   },
   {
@@ -30842,19 +30858,19 @@
       "https://jobs.baesystems.com/global/en/job/133116BR?ph_id=133116BR",
       "https://jobs.baesystems.com/global/en/job/133159BR?ph_id=133159BR",
       "https://jobs.baesystems.com/global/en/job/133183BR?ph_id=133183BR",
+      "https://jobs.baesystems.com/global/en/job/133276BR?ph_id=133276BR",
       "https://jobs.baesystems.com/global/en/job/133521BR?ph_id=133521BR",
       "https://jobs.baesystems.com/global/en/job/133596BR?ph_id=133596BR",
       "https://jobs.baesystems.com/global/en/job/133606BR?ph_id=133606BR",
+      "https://jobs.baesystems.com/global/en/job/133688BR?ph_id=133688BR",
+      "https://jobs.baesystems.com/global/en/job/133689BR?ph_id=133689BR",
       "https://jobs.baesystems.com/global/en/job/133937BR?ph_id=133937BR",
       "https://jobs.baesystems.com/global/en/job/133973BR?ph_id=133973BR",
       "https://jobs.baesystems.com/global/en/job/134073BR?ph_id=134073BR",
       "https://jobs.baesystems.com/global/en/job/134131BR?ph_id=134131BR",
       "https://jobs.baesystems.com/global/en/job/134135BR?ph_id=134135BR",
       "https://jobs.baesystems.com/global/en/job/134144BR?ph_id=134144BR",
-      "https://jobs.baesystems.com/global/en/job/134287BR?ph_id=134287BR",
-      "https://jobs.baesystems.com/global/en/job/133276BR?ph_id=133276BR",
-      "https://jobs.baesystems.com/global/en/job/133688BR?ph_id=133688BR",
-      "https://jobs.baesystems.com/global/en/job/133689BR?ph_id=133689BR"
+      "https://jobs.baesystems.com/global/en/job/134287BR?ph_id=134287BR"
     ]
   },
   {
@@ -43053,7 +43069,8 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662",
-      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796"
     ]
   },
   {
@@ -45158,18 +45175,18 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/saronic",
     "urls": [
+      "https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05",
       "https://jobs.ashbyhq.com/saronic/4b601575-99ba-4a5e-962f-d884bb3a85ac",
       "https://jobs.ashbyhq.com/saronic/4bd52e96-1903-4d2a-8e04-0e4d8851059e",
       "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
+      "https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b",
       "https://jobs.ashbyhq.com/saronic/70d12fb4-31ac-4f7e-a7ab-9e172ee4d1e1",
       "https://jobs.ashbyhq.com/saronic/846faa91-763f-4c16-aec5-2cd48830d3ff",
       "https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9",
       "https://jobs.ashbyhq.com/saronic/cd6ce7c6-d0f4-4383-b34a-fe3cf4c93132",
       "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce/application?embed=true",
       "https://jobs.ashbyhq.com/saronic/f33184f4-52ef-4b75-b644-2a7d6d525118",
-      "https://jobs.ashbyhq.com/saronic/f818fdb4-7802-4bbd-9d0b-b3deb883cf4a",
-      "https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b",
-      "https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05"
+      "https://jobs.ashbyhq.com/saronic/f818fdb4-7802-4bbd-9d0b-b3deb883cf4a"
     ]
   },
   {
@@ -50467,9 +50484,9 @@
       "https://job-boards.greenhouse.io/thetradedesk/jobs/5294149007",
       "https://job-boards.greenhouse.io/thetradedesk/jobs/5297148007",
       "https://job-boards.greenhouse.io/thetradedesk/jobs/5297281007",
+      "https://job-boards.greenhouse.io/thetradedesk/jobs/5310375007",
       "https://job-boards.greenhouse.io/thetradedesk/jobs/5312395007",
-      "https://job-boards.greenhouse.io/thetradedesk/jobs/5327857007",
-      "https://job-boards.greenhouse.io/thetradedesk/jobs/5310375007"
+      "https://job-boards.greenhouse.io/thetradedesk/jobs/5327857007"
     ]
   },
   {
@@ -52385,10 +52402,10 @@
     "domain": "https://ursamajor.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/ursamajor/jobs",
     "urls": [
+      "https://ursamajor.com/careers/?gh_jid=4741627005",
       "https://ursamajor.com/careers/?gh_jid=4746827005",
       "https://ursamajor.com/careers/?gh_jid=4746900005",
-      "https://ursamajor.com/careers/?gh_jid=4747324005",
-      "https://ursamajor.com/careers/?gh_jid=4741627005"
+      "https://ursamajor.com/careers/?gh_jid=4747324005"
     ]
   },
   {
@@ -54615,6 +54632,7 @@
       "https://jobs.lever.co/woven-by-toyota/3251f1ce-592c-4711-b224-383ccb766f0b",
       "https://jobs.lever.co/woven-by-toyota/3b01d9e1-327d-4449-8349-40b7b77db732",
       "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
+      "https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc",
       "https://jobs.lever.co/woven-by-toyota/43133a01-733c-40b9-88c7-2f0454f62465",
       "https://jobs.lever.co/woven-by-toyota/46b183ab-385a-432f-b2d2-16bdfb9113d3",
       "https://jobs.lever.co/woven-by-toyota/4afeadd3-5418-41d8-b292-0c65a2ce8191",
@@ -54632,8 +54650,7 @@
       "https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7",
       "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
       "https://jobs.lever.co/woven-by-toyota/fce9aba6-af37-45c9-9263-503a9c01ef1b",
-      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff",
-      "https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc"
+      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff"
     ]
   },
   {
