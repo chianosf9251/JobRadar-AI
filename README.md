@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Lockheed Martin</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern - Space</td>
+      <td width="180" align="left" valign="top">Littleton, CO</td>
+      <td width="120" align="left" valign="top"><a href="https://lockheedmartin.eightfold.ai/careers/job/996477854794" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 25</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Lam Research</td>
       <td width="420" align="left" valign="top">Computational Software Engineer Intern 🎓</td>
       <td width="180" align="left" valign="top">Waltham, MA</td>
@@ -343,6 +350,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">First Solar</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern</td>
+      <td width="180" align="left" valign="top">Perrysburg, OH</td>
+      <td width="120" align="left" valign="top"><a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 25</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Hologic careers</td>
       <td width="420" align="left" valign="top">Co-op, Software Engineer</td>
       <td width="180" align="left" valign="top">Marlborough, MA</td>
@@ -522,7 +536,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-25T19:46:50.267Z</code>
+      🕒 Last updated <code>2026-12-25T23:51:03.160Z</code>
     </span>
   </p>
 </div>
