@@ -8576,8 +8576,8 @@
     "urls": [
       "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Mumbai-Maharashtra/Forward-Deployed-Engineer--Agentic-AI-Solutions-engineer_JR-25115",
       "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361",
-      "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363",
-      "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Power-Systems-Engineer_JR-25942"
+      "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Power-Systems-Engineer_JR-25942",
+      "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363"
     ]
   },
   {
@@ -12651,11 +12651,11 @@
       "https://careers.cisco.com/global/en/job/2034667?ph_id=2034667",
       "https://careers.cisco.com/global/en/job/2034672?ph_id=2034672",
       "https://careers.cisco.com/global/en/job/2034679?ph_id=2034679",
+      "https://careers.cisco.com/global/en/job/2034829?ph_id=2034829",
       "https://careers.cisco.com/global/en/job/2034845?ph_id=2034845",
       "https://careers.cisco.com/global/en/job/2034846?ph_id=2034846",
       "https://careers.cisco.com/global/en/job/2035276?ph_id=2035276",
-      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546",
-      "https://careers.cisco.com/global/en/job/2034829?ph_id=2034829"
+      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546"
     ]
   },
   {
@@ -13230,6 +13230,32 @@
       "https://careers.huntingtoningalls.com/job/Newport-News-SOFTWARE-ENGINEER-1-Virg/1408046100/?ats=successfactors",
       "https://careers.huntingtoningalls.com/job/Newport-News-SOFTWARE-ENGINEER-1-Virg/1412050700/?ats=successfactors",
       "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMPUTER-ENGINEERING-Miss/1430053700/?ats=successfactors"
+    ]
+  },
+  {
+    "name": "careers.ibm.com",
+    "ats": "custom",
+    "identifier": "careers.ibm.com",
+    "domain": "https://careers.ibm.com",
+    "page": "",
+    "urls": [
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787"
     ]
   },
   {
@@ -25589,7 +25615,18 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/29h?s=y",
+      "https://go.vansh.nyc/29r?s=y",
+      "https://go.vansh.nyc/29q?s=y",
+      "https://go.vansh.nyc/29i?s=y",
+      "https://go.vansh.nyc/29j?s=y",
+      "https://go.vansh.nyc/29k?s=y",
+      "https://go.vansh.nyc/29l?s=y",
+      "https://go.vansh.nyc/29m?s=y",
+      "https://go.vansh.nyc/29n?s=y",
+      "https://go.vansh.nyc/29o?s=y",
+      "https://go.vansh.nyc/29p?s=y"
     ]
   },
   {
@@ -32789,6 +32826,16 @@
     ]
   },
   {
+    "name": "lamresearch",
+    "ats": "eightfold",
+    "identifier": "lamresearch",
+    "domain": "lamresearch.com",
+    "page": "https://lamresearch.eightfold.ai/api/pcsx/search?domain=lamresearch.com",
+    "urls": [
+      "https://lamresearch.eightfold.ai/careers/job/1099557272232"
+    ]
+  },
+  {
     "name": "larian",
     "ats": "lever",
     "identifier": "larian",
@@ -33941,6 +33988,16 @@
     "page": "https://manh.wd5.myworkdayjobs.com/wday/cxs/manh/campus/jobs",
     "urls": [
       "https://manh.wd5.myworkdayjobs.com/campus/job/Atlanta-GA/Software-Engineer---Early-Career_16977"
+    ]
+  },
+  {
+    "name": "Manitowoc Career Site",
+    "ats": "oraclecloud",
+    "identifier": "fda.fa.us1.oraclecloud.com",
+    "domain": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fda.fa.us1.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369"
     ]
   },
   {
@@ -36867,7 +36924,10 @@
     "domain": "https://myjobs.adp.com",
     "page": "",
     "urls": [
-      "https://myjobs.adp.com/bessemer/job/5001244571500"
+      "https://myjobs.adp.com/bessemer/job/5001244571500",
+      "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
+      "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
+      "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
     ]
   },
   {
@@ -42186,9 +42246,9 @@
       "https://job-boards.greenhouse.io/purestorage/jobs/8385794",
       "https://job-boards.greenhouse.io/purestorage/jobs/8393948",
       "https://job-boards.greenhouse.io/purestorage/jobs/8402414",
-      "https://job-boards.greenhouse.io/purestorage/jobs/8484652",
       "https://job-boards.greenhouse.io/purestorage/jobs/8416250",
-      "https://job-boards.greenhouse.io/purestorage/jobs/8416308"
+      "https://job-boards.greenhouse.io/purestorage/jobs/8416308",
+      "https://job-boards.greenhouse.io/purestorage/jobs/8484652"
     ]
   },
   {
@@ -43192,7 +43252,8 @@
       "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
-      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389"
+      "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
+      "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321"
     ]
   },
   {
@@ -46544,7 +46605,19 @@
     "page": "",
     "urls": [
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/525502",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526984"
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526984",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
     ]
   },
   {
@@ -54690,7 +54763,8 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2"
     ]
   },
   {
