@@ -6434,6 +6434,21 @@
     ]
   },
   {
+    "name": "autodesk",
+    "ats": "eightfold",
+    "identifier": "autodesk",
+    "domain": "autodesk.com",
+    "page": "https://autodesk.eightfold.ai/api/pcsx/search?domain=autodesk.com",
+    "urls": [
+      "https://autodesk.eightfold.ai/careers/job/1443153772173",
+      "https://autodesk.eightfold.ai/careers/job/1443154045294",
+      "https://autodesk.eightfold.ai/careers/job/1443154567435",
+      "https://autodesk.eightfold.ai/careers/job/1443154510155",
+      "https://autodesk.eightfold.ai/careers/job/1443154045299",
+      "https://autodesk.eightfold.ai/careers/job/1443153846546"
+    ]
+  },
+  {
     "name": "autonation",
     "ats": "workday",
     "identifier": "autonation-careers",
@@ -12737,6 +12752,17 @@
     ]
   },
   {
+    "name": "careers.deloitte.ca",
+    "ats": "custom",
+    "identifier": "careers.deloitte.ca",
+    "domain": "https://careers.deloitte.ca",
+    "page": "",
+    "urls": [
+      "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+      "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.dexcom.com",
     "ats": "custom",
     "identifier": "careers.dexcom.com",
@@ -13239,22 +13265,22 @@
     "domain": "https://careers.ibm.com",
     "page": "",
     "urls": [
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
       "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
       "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
       "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
       "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
-      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
       "https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787"
     ]
   },
@@ -20899,6 +20925,16 @@
     "urls": []
   },
   {
+    "name": "First Solar (US)",
+    "ats": "oraclecloud",
+    "identifier": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "domain": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352"
+    ]
+  },
+  {
     "name": "firstam",
     "ats": "workday",
     "identifier": "firstam-firstamericancareers",
@@ -25489,6 +25525,17 @@
       "https://go.vansh.nyc/29b?s=z",
       "https://go.vansh.nyc/29c?s=y",
       "https://go.vansh.nyc/29f?s=z",
+      "https://go.vansh.nyc/29h?s=y",
+      "https://go.vansh.nyc/29i?s=y",
+      "https://go.vansh.nyc/29j?s=y",
+      "https://go.vansh.nyc/29k?s=y",
+      "https://go.vansh.nyc/29l?s=y",
+      "https://go.vansh.nyc/29m?s=y",
+      "https://go.vansh.nyc/29n?s=y",
+      "https://go.vansh.nyc/29o?s=y",
+      "https://go.vansh.nyc/29p?s=y",
+      "https://go.vansh.nyc/29q?s=y",
+      "https://go.vansh.nyc/29r?s=y",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25616,17 +25663,24 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/29h?s=y",
-      "https://go.vansh.nyc/29r?s=y",
-      "https://go.vansh.nyc/29q?s=y",
-      "https://go.vansh.nyc/29i?s=y",
-      "https://go.vansh.nyc/29j?s=y",
-      "https://go.vansh.nyc/29k?s=y",
-      "https://go.vansh.nyc/29l?s=y",
-      "https://go.vansh.nyc/29m?s=y",
-      "https://go.vansh.nyc/29n?s=y",
-      "https://go.vansh.nyc/29o?s=y",
-      "https://go.vansh.nyc/29p?s=y"
+      "https://go.vansh.nyc/29E?s=y",
+      "https://go.vansh.nyc/29I?s=y",
+      "https://go.vansh.nyc/29J?s=y",
+      "https://go.vansh.nyc/29K?s=y",
+      "https://go.vansh.nyc/29L?s=y",
+      "https://go.vansh.nyc/29M?s=y",
+      "https://go.vansh.nyc/29N?s=y",
+      "https://go.vansh.nyc/29O?s=y",
+      "https://go.vansh.nyc/29P?s=y",
+      "https://go.vansh.nyc/29S?s=y",
+      "https://go.vansh.nyc/29T?s=y",
+      "https://go.vansh.nyc/29U?s=y",
+      "https://go.vansh.nyc/29W?s=y",
+      "https://go.vansh.nyc/29F?s=y",
+      "https://go.vansh.nyc/29G?s=y",
+      "https://go.vansh.nyc/29H?s=y",
+      "https://go.vansh.nyc/29R?s=z",
+      "https://go.vansh.nyc/29V?s=z"
     ]
   },
   {
@@ -33473,6 +33527,26 @@
     ]
   },
   {
+    "name": "lockheedmartin",
+    "ats": "eightfold",
+    "identifier": "lockheedmartin",
+    "domain": "lockheedmartin.com",
+    "page": "https://lockheedmartin.eightfold.ai/api/pcsx/search?domain=lockheedmartin.com",
+    "urls": [
+      "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477384815",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478132136"
+    ]
+  },
+  {
     "name": "lockheedmartinjobs.com",
     "ats": "custom",
     "identifier": "lockheedmartinjobs.com",
@@ -36925,9 +36999,9 @@
     "page": "",
     "urls": [
       "https://myjobs.adp.com/bessemer/job/5001244571500",
-      "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
+      "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
       "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
-      "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
+      "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500"
     ]
   },
   {
@@ -37583,6 +37657,16 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/newtonresearch/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/newtonresearch/jobs/5442149008"
+    ]
+  },
+  {
+    "name": "newyorklife",
+    "ats": "eightfold",
+    "identifier": "newyorklife",
+    "domain": "newyorklife.com",
+    "page": "https://newyorklife.eightfold.ai/api/pcsx/search?domain=newyorklife.com",
+    "urls": [
+      "https://newyorklife.eightfold.ai/careers/job/45406361"
     ]
   },
   {
@@ -43248,12 +43332,13 @@
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9",
       "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
+      "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
       "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
       "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
       "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
-      "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321"
+      "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627"
     ]
   },
   {
@@ -46605,19 +46690,19 @@
     "page": "",
     "urls": [
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/525502",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/526984",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
-      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917"
     ]
   },
   {
@@ -54763,8 +54848,14 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1"
     ]
   },
   {
