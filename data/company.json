@@ -6335,6 +6335,21 @@
   },
   {
     "name": "autodesk",
+    "ats": "eightfold",
+    "identifier": "autodesk",
+    "domain": "autodesk.com",
+    "page": "https://autodesk.eightfold.ai/api/pcsx/search?domain=autodesk.com",
+    "urls": [
+      "https://autodesk.eightfold.ai/careers/job/1443153772173",
+      "https://autodesk.eightfold.ai/careers/job/1443153846546",
+      "https://autodesk.eightfold.ai/careers/job/1443154045294",
+      "https://autodesk.eightfold.ai/careers/job/1443154045299",
+      "https://autodesk.eightfold.ai/careers/job/1443154510155",
+      "https://autodesk.eightfold.ai/careers/job/1443154567435"
+    ]
+  },
+  {
+    "name": "autodesk",
     "ats": "workday",
     "identifier": "autodesk-ext",
     "domain": "https://autodesk.wd1.myworkdayjobs.com/Ext",
@@ -6431,21 +6446,6 @@
       "https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/Intern--AI-Data-Developer--Winter-_26WD101082",
       "https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/PhD-Intern---AI-Researcher-for-CAD--B-Rep--Generation_25WD92254",
       "https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/PhD-Researcher--AI-Research_26WD101373"
-    ]
-  },
-  {
-    "name": "autodesk",
-    "ats": "eightfold",
-    "identifier": "autodesk",
-    "domain": "autodesk.com",
-    "page": "https://autodesk.eightfold.ai/api/pcsx/search?domain=autodesk.com",
-    "urls": [
-      "https://autodesk.eightfold.ai/careers/job/1443153772173",
-      "https://autodesk.eightfold.ai/careers/job/1443154045294",
-      "https://autodesk.eightfold.ai/careers/job/1443154567435",
-      "https://autodesk.eightfold.ai/careers/job/1443154510155",
-      "https://autodesk.eightfold.ai/careers/job/1443154045299",
-      "https://autodesk.eightfold.ai/careers/job/1443153846546"
     ]
   },
   {
@@ -25522,6 +25522,24 @@
       "https://go.vansh.nyc/28z?s=y",
       "https://go.vansh.nyc/290?s=y",
       "https://go.vansh.nyc/298?s=y",
+      "https://go.vansh.nyc/29E?s=y",
+      "https://go.vansh.nyc/29F?s=y",
+      "https://go.vansh.nyc/29G?s=y",
+      "https://go.vansh.nyc/29H?s=y",
+      "https://go.vansh.nyc/29I?s=y",
+      "https://go.vansh.nyc/29J?s=y",
+      "https://go.vansh.nyc/29K?s=y",
+      "https://go.vansh.nyc/29L?s=y",
+      "https://go.vansh.nyc/29M?s=y",
+      "https://go.vansh.nyc/29N?s=y",
+      "https://go.vansh.nyc/29O?s=y",
+      "https://go.vansh.nyc/29P?s=y",
+      "https://go.vansh.nyc/29R?s=z",
+      "https://go.vansh.nyc/29S?s=y",
+      "https://go.vansh.nyc/29T?s=y",
+      "https://go.vansh.nyc/29U?s=y",
+      "https://go.vansh.nyc/29V?s=z",
+      "https://go.vansh.nyc/29W?s=y",
       "https://go.vansh.nyc/29b?s=z",
       "https://go.vansh.nyc/29c?s=y",
       "https://go.vansh.nyc/29f?s=z",
@@ -25662,25 +25680,7 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/29E?s=y",
-      "https://go.vansh.nyc/29I?s=y",
-      "https://go.vansh.nyc/29J?s=y",
-      "https://go.vansh.nyc/29K?s=y",
-      "https://go.vansh.nyc/29L?s=y",
-      "https://go.vansh.nyc/29M?s=y",
-      "https://go.vansh.nyc/29N?s=y",
-      "https://go.vansh.nyc/29O?s=y",
-      "https://go.vansh.nyc/29P?s=y",
-      "https://go.vansh.nyc/29S?s=y",
-      "https://go.vansh.nyc/29T?s=y",
-      "https://go.vansh.nyc/29U?s=y",
-      "https://go.vansh.nyc/29W?s=y",
-      "https://go.vansh.nyc/29F?s=y",
-      "https://go.vansh.nyc/29G?s=y",
-      "https://go.vansh.nyc/29H?s=y",
-      "https://go.vansh.nyc/29R?s=z",
-      "https://go.vansh.nyc/29V?s=z"
+      "https://go.vansh.nyc/i?s=y"
     ]
   },
   {
@@ -30121,7 +30121,8 @@
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Adv-Analyst-I--Infra-CX_R-14277",
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Adv-Eng-I--Infra-Run---Stability_R-14630-1",
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Eng-I--Infra-Stblty-4_R-14522",
-      "https://invesco.wd1.myworkdayjobs.com/ivz/job/Tokyo-Japan/Adv-Analyst--Infra-CX_R-14254"
+      "https://invesco.wd1.myworkdayjobs.com/ivz/job/Tokyo-Japan/Adv-Analyst--Infra-CX_R-14254",
+      "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-I--Infra-Stblty_R-15918-1"
     ]
   },
   {
@@ -33533,17 +33534,17 @@
     "domain": "lockheedmartin.com",
     "page": "https://lockheedmartin.eightfold.ai/api/pcsx/search?domain=lockheedmartin.com",
     "urls": [
-      "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
-      "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
-      "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
-      "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
       "https://lockheedmartin.eightfold.ai/careers/job/996477384815",
-      "https://lockheedmartin.eightfold.ai/careers/job/996478132136"
+      "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478132136",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478761923"
     ]
   },
   {
@@ -53857,7 +53858,10 @@
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---London-United-Kingdom/Software-Engineer-Intern_REF090469W",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Reading-United-Kingdom/Software-Engineer-Intern_REF090466W-2",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1",
-      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-3"
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-3",
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineering-Internship_REF089737W",
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineer_REF085557W",
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W"
     ]
   },
   {
@@ -54848,14 +54852,14 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
     ]
   },
   {
