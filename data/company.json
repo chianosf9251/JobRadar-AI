@@ -1046,13 +1046,13 @@
       "https://aero.wd5.myworkdayjobs.com/external/job/Los-Angeles-AFB-CA/Propulsion-Systems-Engineer_R017103",
       "https://aero.wd5.myworkdayjobs.com/external/job/Los-Angeles-AFB-CA/Space-Based-Environmental-Monitoring-Systems-Engineer_R016565",
       "https://aero.wd5.myworkdayjobs.com/external/job/Los-Angeles-AFB-CA/Vulcan-Launch-Vehicle-Systems-Engineer_R015954",
+      "https://aero.wd5.myworkdayjobs.com/external/job/Other/Aerospace-UK-Ltd---Project-Systems-Engineer_R017591",
       "https://aero.wd5.myworkdayjobs.com/external/job/Pentagon-VA/Model-Based-Systems-Engineer---Space-Force-Requirements_R015451",
       "https://aero.wd5.myworkdayjobs.com/external/job/Remote---US/Space-Vehicle-Systems-Engineer---Retiree-Casual_R016519",
       "https://aero.wd5.myworkdayjobs.com/external/job/Westfield-VA/Space-Ground-Systems-Engineer_R015939",
       "https://aero.wd5.myworkdayjobs.com/external/job/Westfield-VA/Space-Systems-Engineer_R015149",
       "https://aero.wd5.myworkdayjobs.com/external/job/Westfield-VA/Space-Systems-Engineer_R016813",
-      "https://aero.wd5.myworkdayjobs.com/external/job/Wright-Patterson-AFB-OH/Space-Systems-Engineering-Leader_R016650",
-      "https://aero.wd5.myworkdayjobs.com/external/job/Other/Aerospace-UK-Ltd---Project-Systems-Engineer_R017591"
+      "https://aero.wd5.myworkdayjobs.com/external/job/Wright-Patterson-AFB-OH/Space-Systems-Engineering-Leader_R016650"
     ]
   },
   {
@@ -1689,8 +1689,8 @@
     "domain": "https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude",
     "page": "https://alsacstjude.wd1.myworkdayjobs.com/wday/cxs/alsacstjude/careersalsacstjude/jobs",
     "urls": [
-      "https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude/job/Memphis-TN/Software-Engineer-IV---Data-Platforms--Memphis--TN-or-Remote-in-USA-_R0010721",
-      "https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude/job/Memphis-TN/Database-Engineer---IT-Infrastructure_R0011405"
+      "https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude/job/Memphis-TN/Database-Engineer---IT-Infrastructure_R0011405",
+      "https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude/job/Memphis-TN/Software-Engineer-IV---Data-Platforms--Memphis--TN-or-Remote-in-USA-_R0010721"
     ]
   },
   {
@@ -2385,6 +2385,16 @@
     ]
   },
   {
+    "name": "americo.clearcompany.com",
+    "ats": "custom",
+    "identifier": "americo.clearcompany.com",
+    "domain": "https://americo.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply"
+    ]
+  },
+  {
     "name": "amfam",
     "ats": "workday",
     "identifier": "amfam-amfamgroupinterncareers",
@@ -2593,6 +2603,8 @@
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/Turkey-Istanbul-Bilisim-Vadisi/Embedded-Software-Engineering-Intern_R267002",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/Turkey-Istanbul-Bilisim-Vadisi/Engineer--Software-Infrastructure_R268142",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/Turkey-Istanbul-Bilisim-Vadisi/Software-Engineer-Intern_R267005",
+      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/AI-ML-Engineer-Intern_R265579",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Android-Mobile-Developer_R262556",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Associate-Embedded-Software-Engineer_R266131",
@@ -2600,9 +2612,7 @@
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Embedded-Linux-Software-Engineer_R264062",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
       "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Field-Robotics-Systems-Engineer_R266640",
-      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Principal-Engineer--AI-ML-Software_R266702",
-      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128",
-      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126"
+      "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Wilmington/Principal-Engineer--AI-ML-Software_R266702"
     ]
   },
   {
@@ -9592,8 +9602,8 @@
       "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
       "https://jobs.smartrecruiters.com/BoschGroup/744000168660021",
       "https://jobs.smartrecruiters.com/BoschGroup/744000168671200",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169001989",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169001559"
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169001559",
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169001989"
     ]
   },
   {
@@ -15360,6 +15370,16 @@
     ]
   },
   {
+    "name": "chartway.csod.com",
+    "ats": "custom",
+    "identifier": "chartway.csod.com",
+    "domain": "https://chartway.csod.com",
+    "page": "",
+    "urls": [
+      "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway"
+    ]
+  },
+  {
     "name": "chathamfinancial",
     "ats": "workday",
     "identifier": "chathamfinancial-chathamfinancial",
@@ -20067,6 +20087,16 @@
     ]
   },
   {
+    "name": "etcconnect.clearcompany.com",
+    "ats": "custom",
+    "identifier": "etcconnect.clearcompany.com",
+    "domain": "https://etcconnect.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply"
+    ]
+  },
+  {
     "name": "etched",
     "ats": "ashby",
     "identifier": "etched",
@@ -20767,6 +20797,16 @@
     "urls": [
       "https://www.fastly.com/about/jobs/apply?gh_jid=7774594",
       "https://www.fastly.com/about/jobs/apply?gh_jid=8256238"
+    ]
+  },
+  {
+    "name": "fbfs.csod.com",
+    "ats": "custom",
+    "identifier": "fbfs.csod.com",
+    "domain": "https://fbfs.csod.com",
+    "page": "",
+    "urls": [
+      "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs"
     ]
   },
   {
@@ -25773,7 +25813,48 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/2a7?s=y",
+      "https://go.vansh.nyc/2ag?s=y",
+      "https://go.vansh.nyc/2aH?s=y",
+      "https://go.vansh.nyc/2aI?s=y",
+      "https://go.vansh.nyc/2aK?s=y",
+      "https://go.vansh.nyc/2aL?s=y",
+      "https://go.vansh.nyc/2a5?s=y",
+      "https://go.vansh.nyc/2a6?s=y",
+      "https://go.vansh.nyc/2a9?s=y",
+      "https://go.vansh.nyc/2ap?s=y",
+      "https://go.vansh.nyc/2au?s=y",
+      "https://go.vansh.nyc/2av?s=y",
+      "https://go.vansh.nyc/2aP?s=y",
+      "https://go.vansh.nyc/2aa?s=y",
+      "https://go.vansh.nyc/2ab?s=y",
+      "https://go.vansh.nyc/2ac?s=y",
+      "https://go.vansh.nyc/2ad?s=y",
+      "https://go.vansh.nyc/2ae?s=y",
+      "https://go.vansh.nyc/2af?s=y",
+      "https://go.vansh.nyc/2a8?s=y",
+      "https://go.vansh.nyc/2an?s=y",
+      "https://go.vansh.nyc/2aq?s=y",
+      "https://go.vansh.nyc/2ar?s=y",
+      "https://go.vansh.nyc/2aw?s=y",
+      "https://go.vansh.nyc/2am?s=y",
+      "https://go.vansh.nyc/2aD?s=y",
+      "https://go.vansh.nyc/2aj?s=y",
+      "https://go.vansh.nyc/2ak?s=y",
+      "https://go.vansh.nyc/2al?s=y",
+      "https://go.vansh.nyc/2ai?s=y",
+      "https://go.vansh.nyc/2aO?s=z",
+      "https://go.vansh.nyc/2aC?s=z",
+      "https://go.vansh.nyc/2aG?s=z",
+      "https://go.vansh.nyc/2aJ?s=z",
+      "https://go.vansh.nyc/2aF?s=z",
+      "https://go.vansh.nyc/2ah?s=z",
+      "https://go.vansh.nyc/2as?s=z",
+      "https://go.vansh.nyc/2aE?s=z",
+      "https://go.vansh.nyc/2ao?s=z",
+      "https://go.vansh.nyc/2aM?s=z",
+      "https://go.vansh.nyc/2at?s=z"
     ]
   },
   {
@@ -29264,6 +29345,17 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/ideasunited?mode=json",
     "urls": []
+  },
+  {
+    "name": "identitydigital.clearcompany.com",
+    "ats": "custom",
+    "identifier": "identitydigital.clearcompany.com",
+    "domain": "https://identitydigital.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+      "https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply"
+    ]
   },
   {
     "name": "idexcorp",
@@ -33372,6 +33464,16 @@
     ]
   },
   {
+    "name": "linde.csod.com",
+    "ats": "custom",
+    "identifier": "linde.csod.com",
+    "domain": "https://linde.csod.com",
+    "page": "",
+    "urls": [
+      "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde"
+    ]
+  },
+  {
     "name": "linkedin.com",
     "ats": "custom",
     "identifier": "linkedin.com",
@@ -34817,6 +34919,16 @@
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Developer---Software-Engineering_R2616200-1",
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Developer---Software-Engineering_R2616202-1",
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Sr-Software-Engineer-DevOps_R2611243-1"
+    ]
+  },
+  {
+    "name": "medprou.csod.com",
+    "ats": "custom",
+    "identifier": "medprou.csod.com",
+    "domain": "https://medprou.csod.com",
+    "page": "",
+    "urls": [
+      "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou"
     ]
   },
   {
@@ -48818,6 +48930,17 @@
     "urls": []
   },
   {
+    "name": "stata.clearcompany.com",
+    "ats": "custom",
+    "identifier": "stata.clearcompany.com",
+    "domain": "https://stata.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply",
+      "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply"
+    ]
+  },
+  {
     "name": "statestreet",
     "ats": "workday",
     "identifier": "statestreet-global",
@@ -50343,6 +50466,16 @@
       "https://job-boards.greenhouse.io/testnisc/jobs/8204131",
       "https://job-boards.greenhouse.io/testnisc/jobs/8204156",
       "https://job-boards.greenhouse.io/testnisc/jobs/8204161"
+    ]
+  },
+  {
+    "name": "tetramem.clearcompany.com",
+    "ats": "custom",
+    "identifier": "tetramem.clearcompany.com",
+    "domain": "https://tetramem.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply"
     ]
   },
   {
@@ -55041,7 +55174,8 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66"
     ]
   },
   {
