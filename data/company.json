@@ -12686,6 +12686,18 @@
     ]
   },
   {
+    "name": "careers.cn.ca",
+    "ats": "custom",
+    "identifier": "careers.cn.ca",
+    "domain": "https://careers.cn.ca",
+    "page": "",
+    "urls": [
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors",
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.cobank.com",
     "ats": "custom",
     "identifier": "careers.cobank.com",
@@ -13238,6 +13250,17 @@
     ]
   },
   {
+    "name": "careers.hubbell.com",
+    "ats": "custom",
+    "identifier": "careers.hubbell.com",
+    "domain": "https://careers.hubbell.com",
+    "page": "",
+    "urls": [
+      "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors",
+      "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.huntingtoningalls.com",
     "ats": "custom",
     "identifier": "careers.huntingtoningalls.com",
@@ -13468,6 +13491,16 @@
     "page": "",
     "urls": [
       "https://careers.leonardodrs.com/job/Bridgeton-Embedded-Software-Engineer-Intern-MO-63044/1311812900/?jobPipeline=Indeed"
+    ]
+  },
+  {
+    "name": "careers.ll.mit.edu",
+    "ats": "custom",
+    "identifier": "careers.ll.mit.edu",
+    "domain": "https://careers.ll.mit.edu",
+    "page": "",
+    "urls": [
+      "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors"
     ]
   },
   {
@@ -13715,6 +13748,16 @@
     ]
   },
   {
+    "name": "careers.nypa.gov",
+    "ats": "custom",
+    "identifier": "careers.nypa.gov",
+    "domain": "https://careers.nypa.gov",
+    "page": "",
+    "urls": [
+      "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.oracle.com",
     "ats": "custom",
     "identifier": "careers.oracle.com",
@@ -13929,6 +13972,29 @@
     ]
   },
   {
+    "name": "careers.purdue.edu",
+    "ats": "custom",
+    "identifier": "careers.purdue.edu",
+    "domain": "https://careers.purdue.edu",
+    "page": "",
+    "urls": [
+      "https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors"
+    ]
+  },
+  {
+    "name": "careers.qinetiq.com",
+    "ats": "custom",
+    "identifier": "careers.qinetiq.com",
+    "domain": "https://careers.qinetiq.com",
+    "page": "",
+    "urls": [
+      "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.qorvo.com",
     "ats": "custom",
     "identifier": "careers.qorvo.com",
@@ -14131,6 +14197,16 @@
     "page": "",
     "urls": [
       "https://careers.spiritaero.com/jobs/17481?icims=1"
+    ]
+  },
+  {
+    "name": "careers.spx.com",
+    "ats": "custom",
+    "identifier": "careers.spx.com",
+    "domain": "https://careers.spx.com",
+    "page": "",
+    "urls": [
+      "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors"
     ]
   },
   {
@@ -14473,6 +14549,17 @@
     "domain": "https://careers.withwaymo.com",
     "page": "",
     "urls": []
+  },
+  {
+    "name": "careers.yazaki.com",
+    "ats": "custom",
+    "identifier": "careers.yazaki.com",
+    "domain": "https://careers.yazaki.com",
+    "page": "",
+    "urls": [
+      "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors",
+      "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors"
+    ]
   },
   {
     "name": "careers.zebra.com",
@@ -30114,6 +30201,7 @@
     "page": "https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs",
     "urls": [
       "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Eng--Infra-Platform_R-14282",
+      "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-I--Infra-Stblty_R-15918-1",
       "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Eng-I--Infra-Stblty_R-15364",
       "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Technology_R-15619-1",
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Henley-on-Thames-Oxfordshire/Strategy---Planning-Analyst--Technology--Engineering---Infrastructure_R-14161",
@@ -30121,8 +30209,7 @@
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Adv-Analyst-I--Infra-CX_R-14277",
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Adv-Eng-I--Infra-Run---Stability_R-14630-1",
       "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Eng-I--Infra-Stblty-4_R-14522",
-      "https://invesco.wd1.myworkdayjobs.com/ivz/job/Tokyo-Japan/Adv-Analyst--Infra-CX_R-14254",
-      "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-I--Infra-Stblty_R-15918-1"
+      "https://invesco.wd1.myworkdayjobs.com/ivz/job/Tokyo-Japan/Adv-Analyst--Infra-CX_R-14254"
     ]
   },
   {
@@ -31333,6 +31420,18 @@
     ]
   },
   {
+    "name": "jobs.hii-tsd.com",
+    "ats": "custom",
+    "identifier": "jobs.hii-tsd.com",
+    "domain": "https://jobs.hii-tsd.com",
+    "page": "",
+    "urls": [
+      "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors"
+    ]
+  },
+  {
     "name": "jobs.hilton.com",
     "ats": "custom",
     "identifier": "jobs.hilton.com",
@@ -31484,6 +31583,16 @@
     "urls": []
   },
   {
+    "name": "jobs.lincolnelectric.com",
+    "ats": "custom",
+    "identifier": "jobs.lincolnelectric.com",
+    "domain": "https://jobs.lincolnelectric.com",
+    "page": "",
+    "urls": [
+      "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors"
+    ]
+  },
+  {
     "name": "jobs.lumen.com",
     "ats": "custom",
     "identifier": "jobs.lumen.com",
@@ -31555,6 +31664,16 @@
     "urls": [
       "https://jobs.plexus.com/careers/job/1099542501274",
       "https://jobs.plexus.com/careers/job/1099542548181"
+    ]
+  },
+  {
+    "name": "jobs.precisiondrilling.com",
+    "ats": "custom",
+    "identifier": "jobs.precisiondrilling.com",
+    "domain": "https://jobs.precisiondrilling.com",
+    "page": "",
+    "urls": [
+      "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors"
     ]
   },
   {
@@ -31705,6 +31824,16 @@
     "domain": "https://jobs.universalparks.com",
     "page": "",
     "urls": []
+  },
+  {
+    "name": "jobs.voith.com",
+    "ats": "custom",
+    "identifier": "jobs.voith.com",
+    "domain": "https://jobs.voith.com",
+    "page": "",
+    "urls": [
+      "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors"
+    ]
   },
   {
     "name": "johndeere",
@@ -31869,6 +31998,16 @@
     "domain": "https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwareusa",
     "page": "https://talentmanagementsolution.wd3.myworkdayjobs.com/wday/cxs/talentmanagementsolution/jonassoftwareusa/jobs",
     "urls": []
+  },
+  {
+    "name": "jpl.applytojob.com",
+    "ats": "custom",
+    "identifier": "jpl.applytojob.com",
+    "domain": "https://jpl.applytojob.com",
+    "page": "",
+    "urls": [
+      "https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027"
+    ]
   },
   {
     "name": "jpmc.fa.oraclecloud.com",
@@ -33926,6 +34065,16 @@
     "domain": "https://careersen-mackenzieinvestments.icims.com",
     "page": "https://api.icims.com/v1/companies/mackenzieinvestments/jobs",
     "urls": []
+  },
+  {
+    "name": "macomtech.csod.com",
+    "ats": "custom",
+    "identifier": "macomtech.csod.com",
+    "domain": "https://macomtech.csod.com",
+    "page": "",
+    "urls": [
+      "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech"
+    ]
   },
   {
     "name": "Macy's",
@@ -37002,7 +37151,8 @@
       "https://myjobs.adp.com/bessemer/job/5001244571500",
       "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
       "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
-      "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500"
+      "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
+      "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006"
     ]
   },
   {
@@ -39992,6 +40142,16 @@
       "https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272",
       "https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659",
       "https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728"
+    ]
+  },
+  {
+    "name": "opportunities.lamresearch.com",
+    "ats": "custom",
+    "identifier": "opportunities.lamresearch.com",
+    "domain": "https://opportunities.lamresearch.com",
+    "page": "",
+    "urls": [
+      "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors"
     ]
   },
   {
@@ -43370,7 +43530,8 @@
     "domain": "https://recruitingbypaycor.com",
     "page": "",
     "urls": [
-      "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0958c3c9401959580867801e4&id=8a7883a89881bb7201988638b55055cf&source=&lang=en&source=Indeed.com"
+      "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0958c3c9401959580867801e4&id=8a7883a89881bb7201988638b55055cf&source=&lang=en&source=Indeed.com",
+      "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef"
     ]
   },
   {
@@ -45747,6 +45908,18 @@
     "page": "",
     "urls": [
       "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us"
+    ]
+  },
+  {
+    "name": "seacorp.csod.com",
+    "ats": "custom",
+    "identifier": "seacorp.csod.com",
+    "domain": "https://seacorp.csod.com",
+    "page": "",
+    "urls": [
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp",
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp",
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp"
     ]
   },
   {
@@ -53858,9 +54031,9 @@
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---London-United-Kingdom/Software-Engineer-Intern_REF090469W",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Reading-United-Kingdom/Software-Engineer-Intern_REF090466W-2",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1",
-      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-3",
-      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineering-Internship_REF089737W",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineer_REF085557W",
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineering-Internship_REF089737W",
+      "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-3",
       "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W"
     ]
   },
@@ -54859,7 +55032,10 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72"
     ]
   },
   {
