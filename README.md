@@ -390,13 +390,6 @@
       <td width="100" align="left" valign="top">December 16</td>
     </tr>
     <tr>
-      <td width="180" align="left" valign="top">Smartsheet</td>
-      <td width="420" align="left" valign="top">Software Engineer Intern - Create, Onboarding &amp; Learning Team</td>
-      <td width="180" align="left" valign="top">Bellevue, WA</td>
-      <td width="120" align="left" valign="top"><a href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="100" align="left" valign="top">December 16</td>
-    </tr>
-    <tr>
       <td width="180" align="left" valign="top">Copart</td>
       <td width="420" align="left" valign="top">AI Engineer Intern</td>
       <td width="180" align="left" valign="top">Dallas, TX</td>
@@ -627,7 +620,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-27T02:15:00.598Z</code>
+      🕒 Last updated <code>2026-12-27T16:05:08.390Z</code>
     </span>
   </p>
 </div>
