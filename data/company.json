@@ -8699,7 +8699,13 @@
       "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Sophomore-Analyst--Toronto_R260028848-1",
       "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/BMO-Capital-Markets-Winter-2027--Full-Stack-Engineer--Toronto--Co-Op--Internship-_R260021769-1",
       "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/UX-UI-Designer--Winter-2027--Co-op-Internship---8-months_R260026951",
-      "https://bmo.wd3.myworkdayjobs.com/campus/job/Toronto-ON-CAN/Cloud-AI-Platform-Engineer_R260023188-1"
+      "https://bmo.wd3.myworkdayjobs.com/campus/job/Toronto-ON-CAN/Cloud-AI-Platform-Engineer_R260023188-1",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2",
+      "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2"
     ]
   },
   {
@@ -8739,7 +8745,13 @@
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Cloud-AI-Platform-Engineer_R260023188",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Data-Scientist---AI-Enablement_R260020650-1",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Application-Developer---Loan-Servicing---AI-Enablement_R260021240",
-      "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Developer---Java--AWS---PL-SQL--AI-Assisted-Development-_R260018539"
+      "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Software-Developer---Java--AWS---PL-SQL--AI-Assisted-Development-_R260018539",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1"
     ]
   },
   {
@@ -31217,14 +31229,14 @@
       "https://jobs.baesystems.com/global/en/job/134131BR?ph_id=134131BR",
       "https://jobs.baesystems.com/global/en/job/134135BR?ph_id=134135BR",
       "https://jobs.baesystems.com/global/en/job/134144BR?ph_id=134144BR",
-      "https://jobs.baesystems.com/global/en/job/134287BR?ph_id=134287BR",
+      "https://jobs.baesystems.com/global/en/job/134226BR?ph_id=134226BR",
       "https://jobs.baesystems.com/global/en/job/134228BR?ph_id=134228BR",
       "https://jobs.baesystems.com/global/en/job/134229BR?ph_id=134229BR",
       "https://jobs.baesystems.com/global/en/job/134231BR?ph_id=134231BR",
-      "https://jobs.baesystems.com/global/en/job/134239BR?ph_id=134239BR",
-      "https://jobs.baesystems.com/global/en/job/134233BR?ph_id=134233BR",
       "https://jobs.baesystems.com/global/en/job/134232BR?ph_id=134232BR",
-      "https://jobs.baesystems.com/global/en/job/134226BR?ph_id=134226BR"
+      "https://jobs.baesystems.com/global/en/job/134233BR?ph_id=134233BR",
+      "https://jobs.baesystems.com/global/en/job/134239BR?ph_id=134239BR",
+      "https://jobs.baesystems.com/global/en/job/134287BR?ph_id=134287BR"
     ]
   },
   {
@@ -32121,7 +32133,7 @@
     ]
   },
   {
-    "name": "jpmc.fa.oraclecloud.com",
+    "name": "JPMC Candidate Experience page",
     "ats": "oraclecloud",
     "identifier": "jpmc.fa.oraclecloud.com",
     "domain": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job",
