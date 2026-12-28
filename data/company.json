@@ -2648,6 +2648,7 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/anavationllc?mode=json",
     "urls": [
+      "https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c",
       "https://jobs.lever.co/anavationllc/12fbde01-83c9-4e79-9539-58f51455edac",
       "https://jobs.lever.co/anavationllc/1ca32bf4-d947-49ba-b9f9-0479e92cf225",
       "https://jobs.lever.co/anavationllc/376e0c7b-0fa0-48e2-8799-c72ef0795b94",
@@ -2667,8 +2668,7 @@
       "https://jobs.lever.co/anavationllc/b6d788eb-e17a-42ff-9c06-821103960654",
       "https://jobs.lever.co/anavationllc/c781efcb-9d17-4532-a56e-451531adf0b7",
       "https://jobs.lever.co/anavationllc/ebd36cb0-e436-4305-9374-61eb941e4c06",
-      "https://jobs.lever.co/anavationllc/f7c83978-8510-409c-a5a3-17618511f819/apply",
-      "https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c"
+      "https://jobs.lever.co/anavationllc/f7c83978-8510-409c-a5a3-17618511f819/apply"
     ]
   },
   {
@@ -33800,6 +33800,7 @@
       "https://lockheedmartin.eightfold.ai/careers/job/996476892246?domain=lockheedmartin.com&8fold_id=996476892246",
       "https://lockheedmartin.eightfold.ai/careers/job/996477384815",
       "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477505006?domain=lockheedmartin.com&8fold_id=996477505006",
       "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
       "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
       "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
@@ -33808,8 +33809,7 @@
       "https://lockheedmartin.eightfold.ai/careers/job/996478132136",
       "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
       "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
-      "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
-      "https://lockheedmartin.eightfold.ai/careers/job/996477505006?domain=lockheedmartin.com&8fold_id=996477505006"
+      "https://lockheedmartin.eightfold.ai/careers/job/996478761923"
     ]
   },
   {
@@ -55195,7 +55195,11 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1"
     ]
   },
   {
