@@ -2129,13 +2129,13 @@
       "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
       "https://amazon.jobs/en/jobs/10636899",
       "https://amazon.jobs/en/jobs/10636962",
+      "https://amazon.jobs/en/jobs/10637709",
       "https://amazon.jobs/en/jobs/3116030",
       "https://amazon.jobs/en/jobs/3127861",
       "https://amazon.jobs/en/jobs/3179209",
       "https://www.amazon.jobs/en/jobs/3066646/business-intelligence-engineer-co-op-2026-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
-      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1",
-      "https://amazon.jobs/en/jobs/10637709"
+      "https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1"
     ]
   },
   {
@@ -9624,12 +9624,12 @@
       "https://jobs.smartrecruiters.com/BoschGroup/744000169001559",
       "https://jobs.smartrecruiters.com/BoschGroup/744000169001989",
       "https://jobs.smartrecruiters.com/BoschGroup/744000169068889",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169154480",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169109629",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169105419",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169093149",
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169071919",
       "https://jobs.smartrecruiters.com/BoschGroup/744000169075119",
-      "https://jobs.smartrecruiters.com/BoschGroup/744000169071919"
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169093149",
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169105419",
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169109629",
+      "https://jobs.smartrecruiters.com/BoschGroup/744000169154480"
     ]
   },
   {
@@ -13411,6 +13411,16 @@
     "urls": []
   },
   {
+    "name": "careers.irco.com",
+    "ats": "custom",
+    "identifier": "careers.irco.com",
+    "domain": "https://careers.irco.com",
+    "page": "",
+    "urls": [
+      "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors"
+    ]
+  },
+  {
     "name": "careers.itw.com",
     "ats": "custom",
     "identifier": "careers.itw.com",
@@ -13532,7 +13542,8 @@
     "domain": "https://careers.leonardodrs.com",
     "page": "",
     "urls": [
-      "https://careers.leonardodrs.com/job/Bridgeton-Embedded-Software-Engineer-Intern-MO-63044/1311812900/?jobPipeline=Indeed"
+      "https://careers.leonardodrs.com/job/Bridgeton-Embedded-Software-Engineer-Intern-MO-63044/1311812900/?jobPipeline=Indeed",
+      "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors"
     ]
   },
   {
@@ -14353,6 +14364,16 @@
     "page": "",
     "urls": [
       "https://careers.underarmour.com/job/Remote-Summer-2026-Internship%2C-Engineering/1330072600/?feedId=347800&jobPipeline=Indeed"
+    ]
+  },
+  {
+    "name": "careers.united.com",
+    "ats": "custom",
+    "identifier": "careers.united.com",
+    "domain": "https://careers.united.com",
+    "page": "",
+    "urls": [
+      "https://careers.united.com/us/en/job/WHQ00027118"
     ]
   },
   {
@@ -15433,13 +15454,13 @@
       "https://jobs.ashbyhq.com/checkout.com/475b751d-1cff-452c-8251-4f301bd2250b",
       "https://jobs.ashbyhq.com/checkout.com/4aba458c-cb9d-4c64-83f2-7f213ee98fe0",
       "https://jobs.ashbyhq.com/checkout.com/73c31382-2247-408e-9846-2aedbf099275",
+      "https://jobs.ashbyhq.com/checkout.com/85dd3c8d-bbce-4c76-a19b-b4e808975acf",
       "https://jobs.ashbyhq.com/checkout.com/8817f876-2204-4d0f-bdd1-687af13b05e0",
       "https://jobs.ashbyhq.com/checkout.com/946474ab-a422-4585-b72a-b300ca4c404c",
       "https://jobs.ashbyhq.com/checkout.com/9fcea289-7ab0-43a8-a820-e15d4c98a3b5",
       "https://jobs.ashbyhq.com/checkout.com/c0f1a326-2924-4a6f-b649-0ed05cccab8e",
       "https://jobs.ashbyhq.com/checkout.com/c37d4aba-998a-4266-8525-2b5fad1bfb56/application?embed=true",
-      "https://jobs.ashbyhq.com/checkout.com/e35e589f-acd7-4fbd-ae69-f79387393e84",
-      "https://jobs.ashbyhq.com/checkout.com/85dd3c8d-bbce-4c76-a19b-b4e808975acf"
+      "https://jobs.ashbyhq.com/checkout.com/e35e589f-acd7-4fbd-ae69-f79387393e84"
     ]
   },
   {
@@ -16480,6 +16501,16 @@
     "urls": [
       "https://jobs.ashbyhq.com/collective/40516856-b29c-4b38-b434-68be5241bacf/application",
       "https://jobs.ashbyhq.com/collective/874de602-0598-47be-8c07-8775143245c6"
+    ]
+  },
+  {
+    "name": "cologix",
+    "ats": "lever",
+    "identifier": "cologix",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/cologix?mode=json",
+    "urls": [
+      "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply"
     ]
   },
   {
@@ -25886,7 +25917,33 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/2bx?s=y",
+      "https://go.vansh.nyc/2bw?s=y",
+      "https://go.vansh.nyc/2bO?s=y",
+      "https://go.vansh.nyc/2bz?s=y",
+      "https://go.vansh.nyc/2cb?s=y",
+      "https://go.vansh.nyc/2by?s=y",
+      "https://go.vansh.nyc/2c8?s=y",
+      "https://go.vansh.nyc/2bM?s=y",
+      "https://go.vansh.nyc/2bK?s=y",
+      "https://go.vansh.nyc/2bA?s=y",
+      "https://go.vansh.nyc/2bQ?s=y",
+      "https://go.vansh.nyc/2bF?s=y",
+      "https://go.vansh.nyc/2ca?s=y",
+      "https://go.vansh.nyc/2bB?s=y",
+      "https://go.vansh.nyc/2bU?s=y",
+      "https://go.vansh.nyc/2bE?s=y",
+      "https://go.vansh.nyc/2bL?s=y",
+      "https://go.vansh.nyc/2bt?s=y",
+      "https://go.vansh.nyc/2bu?s=y",
+      "https://go.vansh.nyc/2bv?s=y",
+      "https://go.vansh.nyc/2bG?s=z",
+      "https://go.vansh.nyc/2bH?s=z",
+      "https://go.vansh.nyc/2bI?s=z",
+      "https://go.vansh.nyc/2bJ?s=z",
+      "https://go.vansh.nyc/2bV?s=z",
+      "https://go.vansh.nyc/2bN?s=z"
     ]
   },
   {
@@ -26052,6 +26109,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/106684387621249734-software-engineer?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/106790067170616006-research-scientist-samba-deepmind?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/106886473885590214-cloud-engineer-data-and-ai-professional-services-google-cloud-multiple-languages?sort_by=date&page=1",
+      "https://www.google.com/about/careers/applications/jobs/results/106886881102176966-ai-customer-engineer-google-cloud-southeast-asia?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/107087730147500742-software-engineering-phd-intern-2027?sort_by=date&page=9",
       "https://www.google.com/about/careers/applications/jobs/results/107146501406237382-research-scientist-ai?sort_by=date&page=9",
@@ -26108,11 +26166,13 @@
       "https://www.google.com/about/careers/applications/jobs/results/109920679570088646-software-engineer-system-ui?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/109974274587927238-software-engineer-science-and-strategic-initiatives-deepmind?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027?sort_by=date&page=10",
+      "https://www.google.com/about/careers/applications/jobs/results/110029285334360774-partner-forward-deployed-engineer-ai-google-cloud?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/110229252837647046-software-engineer-it-infrastructure?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/110236336849330886-software-engineer-android-google-wallet-device-experiences?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/110372410540073670-customer-engineer-ai-infrastructure-google-public-sector?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/110394152469832390-laser-engineer-quantum-ai?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/110415163718279878-gemini-posttraining-software-engineer-deepmind?sort_by=date&page=1",
+      "https://www.google.com/about/careers/applications/jobs/results/110420161718035142-research-scientist-large-language-model-and-ai-accelerator-codesign-fixedterm-contract-parttime?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/110432414185988806-forward-deployed-engineer-generative-ai-google-cloud?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/110441925391065798-business-data-scientist-ai-foundations?sort_by=date&page=10",
       "https://www.google.com/about/careers/applications/jobs/results/110460255506178758-software-engineer-front-end-pomelli?sort_by=date&page=1",
@@ -26120,6 +26180,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/110574479087674054-software-engineer-firmware?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/110632825144648390-advanced-mechanical-manufacturing-engineer-platforms-and-infrastructure-engineering?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/110799375386452678-mechanical-engineer-quantum-ai?sort_by=date&page=8",
+      "https://www.google.com/about/careers/applications/jobs/results/110802551246332614-ai-customer-engineer-google-cloud-bahasa-indonesia-english?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/110911524230308550-customer-engineer-high-performance-computing-english?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/110968593876689606-software-engineer-service-networking-engineering-productivity?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/111130436834337478-software-engineer-terraform?sort_by=date&page=1",
@@ -26181,6 +26242,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/114576367210635974-cloud-platforms-and-infrastructure-engineer-pso-northam?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/114584494630937286-software-engineer-google-beam-full-stack?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/114612908523954886-software-engineer-applied-ai-pixel?sort_by=date&page=1",
+      "https://www.google.com/about/careers/applications/jobs/results/114656030264042182-ai-customer-engineer-google-cloud-thai-english?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/114670580539499206-ai-threat-defense-engineer-google-cloud-consulting?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/114752395371520710-software-engineer-pixel-mobile-wireless-metrics-analysis-infrastructure?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/114850654828012230-research-scientist-frontier-computation-deepmind?sort_by=date&page=3",
@@ -26205,6 +26267,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/115741073220739782-packaging-mechanical-engineer-quantum-ai?sort_by=date&page=9",
       "https://www.google.com/about/careers/applications/jobs/results/115807151561024198-cloud-ai-engineer-technical-onboarding-center?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/115892714288882374-software-engineer-pixel-camera?sort_by=date&page=2",
+      "https://www.google.com/about/careers/applications/jobs/results/116175555333628614-ai-customer-engineer-startups-google-cloud?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/116289733817967302-software-engineer-ai-and-generative-web-experiences-google-workspace-editors?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?sort_by=date&page=11",
       "https://www.google.com/about/careers/applications/jobs/results/116486974822326982-ai-data-engineer-professional-services-google-cloud?sort_by=date&page=6",
@@ -26241,6 +26304,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/118303299580371654-research-scientist-earth-ai?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/118327182551327430-full-stack-software-engineer-google-photos?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/118407586755027654-software-engineer-health-and-home-infrastructure-health-research-infrastructure?sort_by=date&page=1",
+      "https://www.google.com/about/careers/applications/jobs/results/118472744361697990-ai-customer-engineer-google-cloud-english-korean?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/118479391092024006-software-engineer-business-insights-platform?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/118540325403665094-partner-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/118649579976434374-customer-engineer-cloud-ai-financial-services-google-cloud?sort_by=date&page=2",
@@ -26305,6 +26369,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/122071200032531142-electrical-manufacturing-engineer-platforms-infrastructure-engineering?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/122135917941924550-software-engineer-ai-and-data-protection?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/122138458415080134-research-scientist-human-data-robotics-deepmind?sort_by=date&page=9",
+      "https://www.google.com/about/careers/applications/jobs/results/122202287803114182-outcome-customer-engineer-ai-google-cloud?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/122258040807137990-software-engineer-phd-early-career-aimachine-learning-2026-start?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/122277379132269254-software-engineer-full-stack-scu?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/122305935027643078-business-systems-analyst-quantum-ai?sort_by=date&page=6",
@@ -26403,6 +26468,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/128432525755196102-software-engineer-geminiapp-android-and-chrome-integration-deepmind?sort_by=date&page=16",
       "https://www.google.com/about/careers/applications/jobs/results/128592966406021830-developer-relations-engineer-chrome-ai?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/128696355395642054-customer-engineer-ai-infrastructure-google-public-sector?sort_by=date&page=3",
+      "https://www.google.com/about/careers/applications/jobs/results/128702600546525894-soc-edgeai-design-verification-engineer-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/128780495415583430-software-engineer-engprod-google-one-and-google-photos?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/128833300964745926-practice-customer-engineer-migrations-infrastructure-and-app-cantonese-mandarin-english?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/128931107033752262-ai-governance-analyst-service-delivery-trust-and-safety?sort_by=date&page=7",
@@ -26429,6 +26495,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/130897867047871174-applied-ai-engineer?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/130901835329217222-software-engineer-android-system-ui-laptops-and-tablets?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/131024686426268358-research-scientist-philosophy-and-human-values-deepmind?sort_by=date&page=2",
+      "https://www.google.com/about/careers/applications/jobs/results/131093729099293382-forward-deployed-engineer-generative-ai-google-cloud?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/131111833460187846-ai-threat-defense-engineer-professional-services-organization?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/131255718085829318-ai-customer-engineer-manufacturingautomotive-industry-cloud-ai-google-cloud-english-japanese?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/131392860418122438-cloud-data-and-ai-engineer-professional-services?sort_by=date&page=1",
@@ -26501,6 +26568,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/136766307423920838-research-scientistengineer-autonomous-security-deepmind?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/136778768644481734-early-career-software-engineer-people-with-disabilities?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/136796746930889414-research-data-scientist-search-ads-in-ai-experiences?sort_by=date&page=3",
+      "https://www.google.com/about/careers/applications/jobs/results/136812014197449414-ai-outcome-customer-engineer-google-cloud?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/136860781672047302-software-engineer-gemini-app-skills-platform-deepmind?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/137030331948507846-research-scientist-robotics-rl-deepmind?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/137052634371498694-wafer-bonding-process-engineer-quantum-ai?sort_by=date&page=2",
@@ -26575,6 +26643,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/141408469944017606-financial-analyst-compute-infrastructure-business?sort_by=date&page=8",
       "https://www.google.com/about/careers/applications/jobs/results/141457658325410502-customer-engineer-practice-application-modernization-and-ai-google-cloud?sort_by=date&page=8",
       "https://www.google.com/about/careers/applications/jobs/results/141496697866855110-software-engineer-fleet-analytics-phd-early-career-2026?sort_by=date&page=10",
+      "https://www.google.com/about/careers/applications/jobs/results/141643027771728582-ai-customer-engineer-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/141656761734963910-outcome-customer-engineer-google-cloud-platform-delivery?sort_by=date&page=19",
       "https://www.google.com/about/careers/applications/jobs/results/141668747378074310-software-engineer-flexibility-advisory?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/141767845158494918-software-engineer-android-ai?sort_by=date&page=1",
@@ -26597,6 +26666,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/142995523979092678-software-engineer-google-pay-full-stack?sort_by=date&page=9",
       "https://www.google.com/about/careers/applications/jobs/results/143100309369955014-software-engineer-image-processing-pixel-camera?sort_by=date&page=6",
       "https://www.google.com/about/careers/applications/jobs/results/143122286080074438-forward-deployed-engineer-iv-genai-google-cloud?sort_by=date&page=7",
+      "https://www.google.com/about/careers/applications/jobs/results/143197153097851590-ai-customer-engineer-genai-google-cloud-english-korean?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/143227814064071366-software-engineer-genai-silicon-automation-deepmind?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/143281243457233606-software-engineer-google-cloud-storage?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/143282246063661766-software-engineer-home-and-health-infrastructure-special-projects?sort_by=date&page=6",
@@ -26647,6 +26717,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/73965804575433414-research-engineer-chemical-biological-and-nuclear-ai-safety-deepmind?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/74047937235034822-ai-outcome-customer-engineer-google-cloud-english-japanese?sort_by=date&page=3",
       "https://www.google.com/about/careers/applications/jobs/results/74056712658526918-physical-design-and-implementation-engineer-gpu?sort_by=date&page=1",
+      "https://www.google.com/about/careers/applications/jobs/results/74235783803740870-ai-customer-engineer-google-cloud?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/74253560941814470-outcome-customer-engineer-ai-google-cloud?sort_by=date&page=9",
       "https://www.google.com/about/careers/applications/jobs/results/74431926638650054-research-scientist-ai-secure-code-deepmind?sort_by=date&page=13",
       "https://www.google.com/about/careers/applications/jobs/results/74594104066876102-software-engineer-android-platform-google-beam?sort_by=date&page=1",
@@ -26692,6 +26763,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/76862868464509638-software-engineer-generative-ai-maps?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/76882116897317574-ai-customer-engineer-public-sector-google-cloud?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/76908711519363782-software-engineer-systems-research-phd-early-career?sort_by=date&page=4",
+      "https://www.google.com/about/careers/applications/jobs/results/76924639489467078-ai-outcome-customer-engineer-google-cloud-southeast-asia?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/77058897214350022-research-scientist-ai?sort_by=date&page=5",
       "https://www.google.com/about/careers/applications/jobs/results/77150760659231430-ai-outcome-customer-engineer-forward-deployed-engineering?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/77161400903836358-software-engineer-embedded-systemsfirmware-platforms-and-devices?sort_by=date&page=2",
@@ -26802,6 +26874,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/83487307373388486-software-engineer-applied-ai-agent-building-google-cloud-platform?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/83554578372403910-software-engineer-infrastructure-public-sector?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/83823330850677446-research-scientist-genai-deepmind?sort_by=date&page=3",
+      "https://www.google.com/about/careers/applications/jobs/results/83851322226287302-ai-outcome-customer-engineer-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/83859394885755590-software-engineer-embedded-systemsfirmware-dnn-frameworks?sort_by=date&page=7",
       "https://www.google.com/about/careers/applications/jobs/results/83859872432431814-ai-customer-engineer-google-cloud?sort_by=date&page=1",
       "https://www.google.com/about/careers/applications/jobs/results/83915700833264326-software-engineer?sort_by=date&page=4",
@@ -27035,23 +27108,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/99817746379743942-fullstack-software-engineer-genai-deepmind?sort_by=date&page=2",
       "https://www.google.com/about/careers/applications/jobs/results/99858021361820358-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud?sort_by=date&page=4",
       "https://www.google.com/about/careers/applications/jobs/results/99875129290302150-npi-engineer-embedded-firmware-and-software-emerging-accelerator-software?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/114656030264042182-ai-customer-engineer-google-cloud-thai-english?sort_by=date&page=1",
-      "https://www.google.com/about/careers/applications/jobs/results/76924639489467078-ai-outcome-customer-engineer-google-cloud-southeast-asia?sort_by=date&page=1",
-      "https://www.google.com/about/careers/applications/jobs/results/136812014197449414-ai-outcome-customer-engineer-google-cloud?sort_by=date&page=1",
-      "https://www.google.com/about/careers/applications/jobs/results/110802551246332614-ai-customer-engineer-google-cloud-bahasa-indonesia-english?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/143197153097851590-ai-customer-engineer-genai-google-cloud-english-korean?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/74235783803740870-ai-customer-engineer-google-cloud?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/110420161718035142-research-scientist-large-language-model-and-ai-accelerator-codesign-fixedterm-contract-parttime?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/131093729099293382-forward-deployed-engineer-generative-ai-google-cloud?sort_by=date&page=2",
-      "https://www.google.com/about/careers/applications/jobs/results/118472744361697990-ai-customer-engineer-google-cloud-english-korean?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/106886881102176966-ai-customer-engineer-google-cloud-southeast-asia?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/116175555333628614-ai-customer-engineer-startups-google-cloud?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/110029285334360774-partner-forward-deployed-engineer-ai-google-cloud?sort_by=date&page=3",
-      "https://www.google.com/about/careers/applications/jobs/results/141643027771728582-ai-customer-engineer-google-cloud?sort_by=date&page=4",
-      "https://www.google.com/about/careers/applications/jobs/results/83851322226287302-ai-outcome-customer-engineer-google-cloud?sort_by=date&page=4",
-      "https://www.google.com/about/careers/applications/jobs/results/128702600546525894-soc-edgeai-design-verification-engineer-google-cloud?sort_by=date&page=4",
-      "https://www.google.com/about/careers/applications/jobs/results/122202287803114182-outcome-customer-engineer-ai-google-cloud?sort_by=date&page=5"
+      "https://www.google.com/about/careers/applications/jobs/results/99901850966205126-robotics-automation-engineer-platforms-infrastructure?sort_by=date&page=2"
     ]
   },
   {
@@ -31851,6 +31908,16 @@
     ]
   },
   {
+    "name": "jobs.rwe.com",
+    "ats": "custom",
+    "identifier": "jobs.rwe.com",
+    "domain": "https://jobs.rwe.com",
+    "page": "",
+    "urls": [
+      "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors"
+    ]
+  },
+  {
     "name": "jobs.sap.com",
     "ats": "custom",
     "identifier": "jobs.sap.com",
@@ -32066,9 +32133,9 @@
       "https://johndeere.eightfold.ai/careers/job/137484403529?domain=johndeere.com&8fold_id=137484403529",
       "https://johndeere.eightfold.ai/careers/job/137484432968?domain=johndeere.com&8fold_id=137484432968",
       "https://johndeere.eightfold.ai/careers/job/137484510887?domain=johndeere.com&8fold_id=137484510887",
+      "https://johndeere.eightfold.ai/careers/job/137484870182?domain=johndeere.com&8fold_id=137484870182",
       "https://johndeere.eightfold.ai/careers/job/137485122623?domain=johndeere.com&8fold_id=137485122623",
-      "https://johndeere.eightfold.ai/careers/job/137485137285?domain=johndeere.com&8fold_id=137485137285",
-      "https://johndeere.eightfold.ai/careers/job/137484870182?domain=johndeere.com&8fold_id=137484870182"
+      "https://johndeere.eightfold.ai/careers/job/137485137285?domain=johndeere.com&8fold_id=137485137285"
     ]
   },
   {
@@ -32596,6 +32663,17 @@
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Krakw/Advanced-Software-Engineer--NET-_26-0457",
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Krakw/Software-Engineer_26-0422-1",
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Washington/Advanced-AI-Engineer_26-0533"
+    ]
+  },
+  {
+    "name": "kdrp",
+    "ats": "eightfold",
+    "identifier": "kdrp",
+    "domain": "kdrp.com",
+    "page": "https://kdrp.eightfold.ai/api/pcsx/search?domain=kdrp.com",
+    "urls": [
+      "https://kdrp.eightfold.ai/careers/job/1305713747044",
+      "https://kdrp.eightfold.ai/careers/job/1305713746420"
     ]
   },
   {
@@ -34836,6 +34914,16 @@
     ]
   },
   {
+    "name": "maximus.avature.net",
+    "ats": "custom",
+    "identifier": "maximus.avature.net",
+    "domain": "https://maximus.avature.net",
+    "page": "",
+    "urls": [
+      "https://maximus.avature.net/careers/Job-Description/45786"
+    ]
+  },
+  {
     "name": "Mayo Career Site US",
     "ats": "oraclecloud",
     "identifier": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -35153,11 +35241,11 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/meow",
     "urls": [
+      "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8",
       "https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c",
       "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true",
       "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
-      "https://jobs.ashbyhq.com/meow/d877b189-6f43-4e4e-ac89-54936b57dac8",
-      "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8"
+      "https://jobs.ashbyhq.com/meow/d877b189-6f43-4e4e-ac89-54936b57dac8"
     ]
   },
   {
@@ -35407,6 +35495,7 @@
       "https://www.metacareers.com/profile/job_details/1175501598509771",
       "https://www.metacareers.com/profile/job_details/1176947364994563",
       "https://www.metacareers.com/profile/job_details/1177583138161589",
+      "https://www.metacareers.com/profile/job_details/1179649934451406",
       "https://www.metacareers.com/profile/job_details/1179914281250695",
       "https://www.metacareers.com/profile/job_details/1182314127688102",
       "https://www.metacareers.com/profile/job_details/1182958034123806",
@@ -35691,6 +35780,7 @@
       "https://www.metacareers.com/profile/job_details/1694208765584484",
       "https://www.metacareers.com/profile/job_details/1694337262064234",
       "https://www.metacareers.com/profile/job_details/1696900441391236",
+      "https://www.metacareers.com/profile/job_details/1699326024937141",
       "https://www.metacareers.com/profile/job_details/1699791864446162",
       "https://www.metacareers.com/profile/job_details/1700220538324513",
       "https://www.metacareers.com/profile/job_details/1700962954937243",
@@ -35841,6 +35931,7 @@
       "https://www.metacareers.com/profile/job_details/2022123658430354",
       "https://www.metacareers.com/profile/job_details/2022366255149228",
       "https://www.metacareers.com/profile/job_details/2022384618363288",
+      "https://www.metacareers.com/profile/job_details/2023573541674193",
       "https://www.metacareers.com/profile/job_details/2030616290860683",
       "https://www.metacareers.com/profile/job_details/2034285740545591",
       "https://www.metacareers.com/profile/job_details/2036491263900209",
@@ -35978,6 +36069,7 @@
       "https://www.metacareers.com/profile/job_details/2536089640240663",
       "https://www.metacareers.com/profile/job_details/2554796438372458",
       "https://www.metacareers.com/profile/job_details/2554989011673624",
+      "https://www.metacareers.com/profile/job_details/2557535021423887",
       "https://www.metacareers.com/profile/job_details/2561197087738216",
       "https://www.metacareers.com/profile/job_details/2565836150513853",
       "https://www.metacareers.com/profile/job_details/2572072169967580",
@@ -36074,6 +36166,7 @@
       "https://www.metacareers.com/profile/job_details/4047129245422755",
       "https://www.metacareers.com/profile/job_details/4110138665949300",
       "https://www.metacareers.com/profile/job_details/4173593806295761",
+      "https://www.metacareers.com/profile/job_details/4174376409533796",
       "https://www.metacareers.com/profile/job_details/4230828043875586",
       "https://www.metacareers.com/profile/job_details/4263630903853943",
       "https://www.metacareers.com/profile/job_details/4294526697449283",
@@ -36177,6 +36270,7 @@
       "https://www.metacareers.com/profile/job_details/968490272833104",
       "https://www.metacareers.com/profile/job_details/968722059080516",
       "https://www.metacareers.com/profile/job_details/969100159096154",
+      "https://www.metacareers.com/profile/job_details/969104649572753",
       "https://www.metacareers.com/profile/job_details/969721062271014",
       "https://www.metacareers.com/profile/job_details/969739795749328",
       "https://www.metacareers.com/profile/job_details/971086452342966",
@@ -36201,13 +36295,7 @@
       "https://www.metacareers.com/profile/job_details/994911809842621",
       "https://www.metacareers.com/profile/job_details/997597222780035",
       "https://www.metacareers.com/profile/job_details/997644772875988",
-      "https://www.metacareers.com/profile/job_details/998357492128826",
-      "https://www.metacareers.com/profile/job_details/4174376409533796",
-      "https://www.metacareers.com/profile/job_details/1179649934451406",
-      "https://www.metacareers.com/profile/job_details/1699326024937141",
-      "https://www.metacareers.com/profile/job_details/2557535021423887",
-      "https://www.metacareers.com/profile/job_details/2023573541674193",
-      "https://www.metacareers.com/profile/job_details/969104649572753"
+      "https://www.metacareers.com/profile/job_details/998357492128826"
     ]
   },
   {
@@ -37240,6 +37328,16 @@
     ]
   },
   {
+    "name": "mtsi-va",
+    "ats": "eightfold",
+    "identifier": "mtsi-va",
+    "domain": "mtsi-va.com",
+    "page": "https://mtsi-va.eightfold.ai/api/pcsx/search?domain=mtsi-va.com",
+    "urls": [
+      "https://mtsi-va.eightfold.ai/careers/job/1133916568075"
+    ]
+  },
+  {
     "name": "MUBI",
     "ats": "ashby",
     "identifier": "MUBI",
@@ -37904,8 +38002,8 @@
       "https://explore.jobs.netflix.net/careers/job/790319836457",
       "https://explore.jobs.netflix.net/careers/job/790319856035",
       "https://explore.jobs.netflix.net/careers/job/790320175578",
-      "https://explore.jobs.netflix.net/careers/job?domain=netflix.com&pid=790313310824&location=any&domain=netflix.com&sort_by=new&job_index=5",
-      "https://explore.jobs.netflix.net/careers/job/790320309926"
+      "https://explore.jobs.netflix.net/careers/job/790320309926",
+      "https://explore.jobs.netflix.net/careers/job?domain=netflix.com&pid=790313310824&location=any&domain=netflix.com&sort_by=new&job_index=5"
     ]
   },
   {
@@ -38846,6 +38944,7 @@
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36577",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36722",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37207",
+      "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37302",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37314",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37350",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37639",
@@ -38899,8 +38998,7 @@
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41673",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41827",
       "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42027",
-      "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42057",
-      "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37302"
+      "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42057"
     ]
   },
   {
@@ -40460,9 +40558,9 @@
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352227",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353312",
+      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354598",
-      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355401",
-      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416"
+      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355401"
     ]
   },
   {
@@ -41325,6 +41423,7 @@
       "https://paypal.eightfold.ai/careers/job/274923142599?domain=paypal.com&8fold_id=274923142599",
       "https://paypal.eightfold.ai/careers/job/274923142715?domain=paypal.com&8fold_id=274923142715",
       "https://paypal.eightfold.ai/careers/job/274923178347?domain=paypal.com&8fold_id=274923178347",
+      "https://paypal.eightfold.ai/careers/job/274923178733?domain=paypal.com&8fold_id=274923178733",
       "https://paypal.eightfold.ai/careers/job/274923210258?domain=paypal.com&8fold_id=274923210258",
       "https://paypal.eightfold.ai/careers/job/274923219770?domain=paypal.com&8fold_id=274923219770",
       "https://paypal.eightfold.ai/careers/job/274923244912?domain=paypal.com&8fold_id=274923244912",
@@ -41351,6 +41450,7 @@
       "https://paypal.eightfold.ai/careers/job/274923957822?domain=paypal.com&8fold_id=274923957822",
       "https://paypal.eightfold.ai/careers/job/274923957841?domain=paypal.com&8fold_id=274923957841",
       "https://paypal.eightfold.ai/careers/job/274923957852?domain=paypal.com&8fold_id=274923957852",
+      "https://paypal.eightfold.ai/careers/job/274923957861?domain=paypal.com&8fold_id=274923957861",
       "https://paypal.eightfold.ai/careers/job/274923957864?domain=paypal.com&8fold_id=274923957864",
       "https://paypal.eightfold.ai/careers/job/274923957871?domain=paypal.com&8fold_id=274923957871",
       "https://paypal.eightfold.ai/careers/job/274923957879?domain=paypal.com&8fold_id=274923957879",
@@ -41360,10 +41460,8 @@
       "https://paypal.eightfold.ai/careers/job/274924051583?domain=paypal.com&8fold_id=274924051583",
       "https://paypal.eightfold.ai/careers/job/274924111308?domain=paypal.com&8fold_id=274924111308",
       "https://paypal.eightfold.ai/careers/job/274924114594?domain=paypal.com&8fold_id=274924114594",
-      "https://paypal.eightfold.ai/careers/job/274924248126?domain=paypal.com&8fold_id=274924248126",
-      "https://paypal.eightfold.ai/careers/job/274923178733?domain=paypal.com&8fold_id=274923178733",
-      "https://paypal.eightfold.ai/careers/job/274923957861?domain=paypal.com&8fold_id=274923957861",
-      "https://paypal.eightfold.ai/careers/job/274924220910?domain=paypal.com&8fold_id=274924220910"
+      "https://paypal.eightfold.ai/careers/job/274924220910?domain=paypal.com&8fold_id=274924220910",
+      "https://paypal.eightfold.ai/careers/job/274924248126?domain=paypal.com&8fold_id=274924248126"
     ]
   },
   {
@@ -47437,7 +47535,21 @@
     "domain": "https://sjobs.brassring.com",
     "page": "",
     "urls": [
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141"
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277"
     ]
   },
   {
@@ -48505,6 +48617,7 @@
       "https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002",
       "https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002",
       "https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002",
+      "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
       "https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002",
       "https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002",
       "https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002",
@@ -48514,10 +48627,9 @@
       "https://boards.greenhouse.io/spacex/jobs/8987889002?gh_jid=8987889002",
       "https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002",
       "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002",
-      "https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002",
+      "https://boards.greenhouse.io/spacex/jobs/8998100002?gh_jid=8998100002",
       "https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002",
-      "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
-      "https://boards.greenhouse.io/spacex/jobs/8998100002?gh_jid=8998100002"
+      "https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002"
     ]
   },
   {
@@ -53923,6 +54035,7 @@
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/AI-Engineer---GenAI-and-Agentic-AI_R-1103671-1",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/AI-Platform-Engineer_R-1101077-1",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Agentic-AI-Engineer_R-1102074-1",
+      "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Network-Performance-Engineer_R-1099253-3",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Security-Engineer-IDS---Vulnerability-Infrastructure_R-1100529-1",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Medway-Massachusetts/XMLNAME-5G-Network-Performance-Engineer_R-1101440",
@@ -53931,8 +54044,7 @@
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/AI-Engineer---Go-To-Market_R-1101812-1",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/AI-Engineer---Go-To-Market_R-1102754-1",
       "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I---Systems-Engineering_R-1097946",
-      "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I-Systems-Engineering_R-1103177-1",
-      "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023"
+      "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I-Systems-Engineering_R-1103177-1"
     ]
   },
   {
@@ -55319,14 +55431,14 @@
       "https://jobs.lever.co/woven-by-toyota/92f57d45-e1c9-4ba2-959c-ff2bf55ff2d6",
       "https://jobs.lever.co/woven-by-toyota/9e9570ad-2cf0-46e7-94c4-20b71a222439",
       "https://jobs.lever.co/woven-by-toyota/ba39a024-c4c3-4966-a696-95db0e1dc445",
+      "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6",
       "https://jobs.lever.co/woven-by-toyota/d584f5a4-a639-4987-a609-04d9037ece60",
       "https://jobs.lever.co/woven-by-toyota/e1cec56f-71b8-42d5-9ffe-7572b193b54a",
       "https://jobs.lever.co/woven-by-toyota/e5ebcad9-b648-4d04-8c15-0d8dffb36190",
       "https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7",
       "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
       "https://jobs.lever.co/woven-by-toyota/fce9aba6-af37-45c9-9263-503a9c01ef1b",
-      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff",
-      "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6"
+      "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff"
     ]
   },
   {
