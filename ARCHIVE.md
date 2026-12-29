@@ -18,6 +18,13 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Leonardo DRS</td>
+      <td width="420" align="left" valign="top">Embedded Software Engineer Intern</td>
+      <td width="180" align="left" valign="top">Goleta, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bA?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">ACS Technologies</td>
       <td width="420" align="left" valign="top">Software Engineer Intern</td>
       <td width="180" align="left" valign="top">Florence/Greenville, SC</td>
@@ -2820,6 +2827,20 @@ Every opportunity matching your current filters (country, category, citizenship/
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Boehringer Ingelheim</td>
+      <td width="420" align="left" valign="top">IT Advanced Applications Co-op, AI</td>
+      <td width="180" align="left" valign="top">Athens, GA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bN?s=z" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
+    <tr>
+      <td width="180" align="left" valign="top">Doosan</td>
+      <td width="420" align="left" valign="top">Embedded Software Engineer Intern</td>
+      <td width="180" align="left" valign="top">West Fargo, ND</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bL?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">First Solar</td>
       <td width="420" align="left" valign="top">Software Engineer Intern</td>
       <td width="180" align="left" valign="top">Perrysburg, OH</td>
@@ -4620,4 +4641,4 @@ Every opportunity matching your current filters (country, category, citizenship/
 
 ---
 
-📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-28T23:13:42.960Z`
+📦 Generated from `opportunities.ndjson` &nbsp;•&nbsp; 🕒 Last updated `2026-12-29T02:22:53.352Z`

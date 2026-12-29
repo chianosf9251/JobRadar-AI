@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Parsed-google%20%2F%20gemini--3.1--flash--lite-blue" />
   <img src="https://img.shields.io/badge/Countries-USA%20%C2%B7%20Taiwan-green" />
-  <img src="https://img.shields.io/badge/Updated-2026--12--28-orange" />
+  <img src="https://img.shields.io/badge/Updated-2026--12--29-orange" />
   <img src="https://img.shields.io/badge/License-MIT-yellow" />
 </p>
 
@@ -102,6 +102,13 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="180" align="left" valign="top">Leonardo DRS</td>
+      <td width="420" align="left" valign="top">Embedded Software Engineer Intern</td>
+      <td width="180" align="left" valign="top">Goleta, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bA?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
     <tr>
       <td width="180" align="left" valign="top">ACS Technologies</td>
       <td width="420" align="left" valign="top">Software Engineer Intern</td>
@@ -434,6 +441,20 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Boehringer Ingelheim</td>
+      <td width="420" align="left" valign="top">IT Advanced Applications Co-op, AI</td>
+      <td width="180" align="left" valign="top">Athens, GA</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bN?s=z" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
+    <tr>
+      <td width="180" align="left" valign="top">Doosan</td>
+      <td width="420" align="left" valign="top">Embedded Software Engineer Intern</td>
+      <td width="180" align="left" valign="top">West Fargo, ND</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2bL?s=y" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 28</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">First Solar</td>
       <td width="420" align="left" valign="top">Software Engineer Intern</td>
       <td width="180" align="left" valign="top">Perrysburg, OH</td>
@@ -620,7 +641,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-28T23:13:42.960Z</code>
+      🕒 Last updated <code>2026-12-29T02:22:53.352Z</code>
     </span>
   </p>
 </div>
