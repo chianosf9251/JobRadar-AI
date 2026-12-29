@@ -25791,6 +25791,32 @@
       "https://go.vansh.nyc/2aw?s=y",
       "https://go.vansh.nyc/2b0?s=y",
       "https://go.vansh.nyc/2b1?s=y",
+      "https://go.vansh.nyc/2bA?s=y",
+      "https://go.vansh.nyc/2bB?s=y",
+      "https://go.vansh.nyc/2bE?s=y",
+      "https://go.vansh.nyc/2bF?s=y",
+      "https://go.vansh.nyc/2bG?s=z",
+      "https://go.vansh.nyc/2bH?s=z",
+      "https://go.vansh.nyc/2bI?s=z",
+      "https://go.vansh.nyc/2bJ?s=z",
+      "https://go.vansh.nyc/2bK?s=y",
+      "https://go.vansh.nyc/2bL?s=y",
+      "https://go.vansh.nyc/2bM?s=y",
+      "https://go.vansh.nyc/2bN?s=z",
+      "https://go.vansh.nyc/2bO?s=y",
+      "https://go.vansh.nyc/2bQ?s=y",
+      "https://go.vansh.nyc/2bU?s=y",
+      "https://go.vansh.nyc/2bV?s=z",
+      "https://go.vansh.nyc/2bt?s=y",
+      "https://go.vansh.nyc/2bu?s=y",
+      "https://go.vansh.nyc/2bv?s=y",
+      "https://go.vansh.nyc/2bw?s=y",
+      "https://go.vansh.nyc/2bx?s=y",
+      "https://go.vansh.nyc/2by?s=y",
+      "https://go.vansh.nyc/2bz?s=y",
+      "https://go.vansh.nyc/2c8?s=y",
+      "https://go.vansh.nyc/2ca?s=y",
+      "https://go.vansh.nyc/2cb?s=y",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -25918,32 +25944,12 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/2bx?s=y",
-      "https://go.vansh.nyc/2bw?s=y",
-      "https://go.vansh.nyc/2bO?s=y",
-      "https://go.vansh.nyc/2bz?s=y",
-      "https://go.vansh.nyc/2cb?s=y",
-      "https://go.vansh.nyc/2by?s=y",
-      "https://go.vansh.nyc/2c8?s=y",
-      "https://go.vansh.nyc/2bM?s=y",
-      "https://go.vansh.nyc/2bK?s=y",
-      "https://go.vansh.nyc/2bA?s=y",
-      "https://go.vansh.nyc/2bQ?s=y",
-      "https://go.vansh.nyc/2bF?s=y",
-      "https://go.vansh.nyc/2ca?s=y",
-      "https://go.vansh.nyc/2bB?s=y",
-      "https://go.vansh.nyc/2bU?s=y",
-      "https://go.vansh.nyc/2bE?s=y",
-      "https://go.vansh.nyc/2bL?s=y",
-      "https://go.vansh.nyc/2bt?s=y",
-      "https://go.vansh.nyc/2bu?s=y",
-      "https://go.vansh.nyc/2bv?s=y",
-      "https://go.vansh.nyc/2bG?s=z",
-      "https://go.vansh.nyc/2bH?s=z",
-      "https://go.vansh.nyc/2bI?s=z",
-      "https://go.vansh.nyc/2bJ?s=z",
-      "https://go.vansh.nyc/2bV?s=z",
-      "https://go.vansh.nyc/2bN?s=z"
+      "https://go.vansh.nyc/2cq?s=y",
+      "https://go.vansh.nyc/2cr?s=y",
+      "https://go.vansh.nyc/2co?s=y",
+      "https://go.vansh.nyc/2cp?s=y",
+      "https://go.vansh.nyc/2cs?s=y",
+      "https://go.vansh.nyc/2ct?s=z"
     ]
   },
   {
@@ -30635,7 +30641,8 @@
     "domain": "https://jackhenry.avature.net",
     "page": "",
     "urls": [
-      "https://jackhenry.avature.net/careers/JobDetail/17462"
+      "https://jackhenry.avature.net/careers/JobDetail/17462",
+      "https://jackhenry.avature.net/careers/JobDetail/17712"
     ]
   },
   {
@@ -32672,8 +32679,8 @@
     "domain": "kdrp.com",
     "page": "https://kdrp.eightfold.ai/api/pcsx/search?domain=kdrp.com",
     "urls": [
-      "https://kdrp.eightfold.ai/careers/job/1305713747044",
-      "https://kdrp.eightfold.ai/careers/job/1305713746420"
+      "https://kdrp.eightfold.ai/careers/job/1305713746420",
+      "https://kdrp.eightfold.ai/careers/job/1305713747044"
     ]
   },
   {
@@ -40068,6 +40075,17 @@
     ]
   },
   {
+    "name": "omers",
+    "ats": "workday",
+    "identifier": "omers-omers_external",
+    "domain": "https://omers.wd3.myworkdayjobs.com/omers_external",
+    "page": "https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/omers_external/jobs",
+    "urls": [
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655"
+    ]
+  },
+  {
     "name": "omnicomhealth",
     "ats": "greenhouse",
     "identifier": "omnicomhealth",
@@ -44509,6 +44527,16 @@
     "urls": []
   },
   {
+    "name": "ridgetech.bamboohr.com",
+    "ats": "custom",
+    "identifier": "ridgetech.bamboohr.com",
+    "domain": "https://ridgetech.bamboohr.com",
+    "page": "",
+    "urls": [
+      "https://ridgetech.bamboohr.com/careers/112/"
+    ]
+  },
+  {
     "name": "rilla",
     "ats": "ashby",
     "identifier": "rilla",
@@ -47535,21 +47563,21 @@
     "domain": "https://sjobs.brassring.com",
     "page": "",
     "urls": [
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466",
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277"
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055"
     ]
   },
   {
