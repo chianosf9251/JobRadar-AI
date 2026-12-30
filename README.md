@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Amazon</td>
+      <td width="420" align="left" valign="top">Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware</td>
+      <td width="180" align="left" valign="top">Taipei City, TPE</td>
+      <td width="120" align="left" valign="top"><a href="https://amazon.jobs/en/jobs/10639143" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 30</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">L3Harris Technologies</td>
       <td width="420" align="left" valign="top">Software Engineering Intern</td>
       <td width="180" align="left" valign="top">Lynchburg, VA</td>
@@ -704,7 +711,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-30T15:57:00.189Z</code>
+      🕒 Last updated <code>2026-12-30T20:03:48.986Z</code>
     </span>
   </p>
 </div>
