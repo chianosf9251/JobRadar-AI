@@ -12957,6 +12957,16 @@
     ]
   },
   {
+    "name": "careers.genmab.com",
+    "ats": "custom",
+    "identifier": "careers.genmab.com",
+    "domain": "https://careers.genmab.com",
+    "page": "",
+    "urls": [
+      "https://careers.genmab.com/global/en/job/R19035"
+    ]
+  },
+  {
     "name": "careers.gov2x.com",
     "ats": "custom",
     "identifier": "careers.gov2x.com",
@@ -13889,6 +13899,16 @@
     "page": "",
     "urls": [
       "https://careers.peak6.com/jobs/business-operation-services/austin-texas-united-states-of-america/software-engineering-intern/JR103564"
+    ]
+  },
+  {
+    "name": "careers.phenom.com",
+    "ats": "custom",
+    "identifier": "careers.phenom.com",
+    "domain": "https://careers.phenom.com",
+    "page": "",
+    "urls": [
+      "https://careers.phenom.com/global/en/job/P-104781"
     ]
   },
   {
@@ -19562,6 +19582,17 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/elevationscreditunion/jobs",
     "urls": []
+  },
+  {
+    "name": "elhe.fa.us8.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "elhe.fa.us8.oraclecloud.com",
+    "domain": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job",
+    "page": "https://elhe.fa.us8.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3Dpro%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544",
+      "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417"
+    ]
   },
   {
     "name": "elkay",
@@ -25876,6 +25907,9 @@
       "https://go.vansh.nyc/2d5?s=y",
       "https://go.vansh.nyc/2d6?s=y",
       "https://go.vansh.nyc/2d7?s=y",
+      "https://go.vansh.nyc/2dd?s=z",
+      "https://go.vansh.nyc/2dj?s=y",
+      "https://go.vansh.nyc/2dk?s=z",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -26003,9 +26037,20 @@
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
       "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/2dj?s=y",
-      "https://go.vansh.nyc/2dk?s=z",
-      "https://go.vansh.nyc/2dd?s=z"
+      "https://go.vansh.nyc/2ds?s=y",
+      "https://go.vansh.nyc/2dw?s=y",
+      "https://go.vansh.nyc/2dx?s=y",
+      "https://go.vansh.nyc/2dD?s=y",
+      "https://go.vansh.nyc/2dy?s=y",
+      "https://go.vansh.nyc/2dn?s=y",
+      "https://go.vansh.nyc/2dB?s=y",
+      "https://go.vansh.nyc/2dl?s=y",
+      "https://go.vansh.nyc/2dm?s=y",
+      "https://go.vansh.nyc/2dr?s=y",
+      "https://go.vansh.nyc/2dE?s=y",
+      "https://go.vansh.nyc/2do?s=y",
+      "https://go.vansh.nyc/2dp?s=y",
+      "https://go.vansh.nyc/2dq?s=z"
     ]
   },
   {
@@ -45079,9 +45124,9 @@
       "https://job-boards.greenhouse.io/rocketlab/jobs/8218206003",
       "https://job-boards.greenhouse.io/rocketlab/jobs/8225237003",
       "https://job-boards.greenhouse.io/rocketlab/jobs/8234904003",
+      "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
       "https://job-boards.greenhouse.io/rocketlab/jobs/8238145003",
-      "https://job-boards.greenhouse.io/rocketlab/jobs/8245055003",
-      "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003"
+      "https://job-boards.greenhouse.io/rocketlab/jobs/8245055003"
     ]
   },
   {
@@ -55585,7 +55630,11 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
-      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080"
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1"
     ]
   },
   {
