@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Parsed-google%20%2F%20gemini--3.1--flash--lite-blue" />
   <img src="https://img.shields.io/badge/Countries-USA%20%C2%B7%20Taiwan-green" />
-  <img src="https://img.shields.io/badge/Updated-2026--12--30-orange" />
+  <img src="https://img.shields.io/badge/Updated-2026--12--31-orange" />
   <img src="https://img.shields.io/badge/License-MIT-yellow" />
 </p>
 
@@ -504,6 +504,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Univera Healthcare</td>
+      <td width="420" align="left" valign="top">AI Engineering Intern</td>
+      <td width="180" align="left" valign="top">Rochester, NY</td>
+      <td width="120" align="left" valign="top"><a href="https://go.vansh.nyc/2dq?s=z" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">December 30</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Qualitest</td>
       <td width="420" align="left" valign="top">Enablement Intern, AI Center of Excellence</td>
       <td width="180" align="left" valign="top">Remote, USA</td>
@@ -718,7 +725,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-30T21:59:01.290Z</code>
+      🕒 Last updated <code>2026-12-31T02:26:55.644Z</code>
     </span>
   </p>
 </div>
