@@ -103,6 +103,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">The Church of Jesus Christ of Latter-day Saints</td>
+      <td width="420" align="left" valign="top">Software Engineer Technical Intern</td>
+      <td width="180" align="left" valign="top">Riverton, UT</td>
+      <td width="120" align="left" valign="top"><a href="https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280" target="_blank" rel="noopener noreferrer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="100" align="left" valign="top">January 1</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Nuro</td>
       <td width="420" align="left" valign="top">2027 Summer Intern, Embedded Software Engineer</td>
       <td width="180" align="left" valign="top">Mountain View, CA</td>
@@ -732,7 +739,7 @@
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2027-01-01T03:36:48.946Z</code>
+      🕒 Last updated <code>2027-01-01T16:36:21.223Z</code>
     </span>
   </p>
 </div>
