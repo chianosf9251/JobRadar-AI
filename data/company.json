@@ -1445,10 +1445,10 @@
       "https://www.akunacapital.com/careers/job/8163512/?gh_jid=8163512",
       "https://www.akunacapital.com/careers/job/8359204/?gh_jid=8359204",
       "https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931",
-      "https://www.akunacapital.com/careers/job/8521698/?gh_jid=8521698",
       "https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561",
       "https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669",
-      "https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673"
+      "https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673",
+      "https://www.akunacapital.com/careers/job/8521698/?gh_jid=8521698"
     ]
   },
   {
@@ -4876,6 +4876,7 @@
       "https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200701935-2494/software-engineer-distributed-build-systems-pa-t?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR",
+      "https://jobs.apple.com/en-us/details/200702332-3956/graphics-software-engineer-personas-vision-products-software?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200702422-0321/ml-system-software-engineer?team=OPMFG",
       "https://jobs.apple.com/en-us/details/200702434-3715/software-engineer-intern-core-os?team=SFTWR",
@@ -4885,8 +4886,7 @@
       "https://jobs.apple.com/en-us/details/200702796-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
       "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200702820-3401/ai-application-engineer?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200702820-7141/ai-application-engineer?team=HRDWR",
-      "https://jobs.apple.com/en-us/details/200702332-3956/graphics-software-engineer-personas-vision-products-software?team=SFTWR"
+      "https://jobs.apple.com/en-us/details/200702820-7141/ai-application-engineer?team=HRDWR"
     ]
   },
   {
@@ -12718,6 +12718,7 @@
       "https://careers.cisco.com/global/en/job/2032645?ph_id=2032645",
       "https://careers.cisco.com/global/en/job/2032671?ph_id=2032671",
       "https://careers.cisco.com/global/en/job/2032797?ph_id=2032797",
+      "https://careers.cisco.com/global/en/job/2032824?ph_id=2032824",
       "https://careers.cisco.com/global/en/job/2032995?ph_id=2032995",
       "https://careers.cisco.com/global/en/job/2033001?ph_id=2033001",
       "https://careers.cisco.com/global/en/job/2033100?ph_id=2033100",
@@ -12747,8 +12748,7 @@
       "https://careers.cisco.com/global/en/job/2035072?ph_id=2035072",
       "https://careers.cisco.com/global/en/job/2035076?ph_id=2035076",
       "https://careers.cisco.com/global/en/job/2035276?ph_id=2035276",
-      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546",
-      "https://careers.cisco.com/global/en/job/2032824?ph_id=2032824"
+      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546"
     ]
   },
   {
@@ -19994,6 +19994,16 @@
     ]
   },
   {
+    "name": "epej.fa.us2.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "epej.fa.us2.oraclecloud.com",
+    "domain": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job",
+    "page": "https://epej.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DChurchEmployment%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
+    ]
+  },
+  {
     "name": "epicgames",
     "ats": "greenhouse",
     "identifier": "epicgames",
@@ -21233,9 +21243,9 @@
     "domain": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers",
     "page": "https://firstnational.wd12.myworkdayjobs.com/wday/cxs/firstnational/fnbocareers/jobs",
     "urls": [
+      "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Software-Engineer--Salesforce--Omaha--NE-_R-20262283-1",
       "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Software-Engineer_R-20261773",
-      "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Summer-2027---Technology-Intern_R-20261653",
-      "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Software-Engineer--Salesforce--Omaha--NE-_R-20262283-1"
+      "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Summer-2027---Technology-Intern_R-20261653"
     ]
   },
   {
@@ -26073,7 +26083,8 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/2e3?s=y"
     ]
   },
   {
@@ -31119,6 +31130,16 @@
     "page": "https://jobs-woodcons.icims.com/jobs/14759/job?mobile=true&needsRedirect=false",
     "urls": [
       "https://jobs-woodcons.icims.com/jobs/14759/job?mobile=true&needsRedirect=false"
+    ]
+  },
+  {
+    "name": "jobs.adidas-group.com",
+    "ats": "custom",
+    "identifier": "jobs.adidas-group.com",
+    "domain": "https://jobs.adidas-group.com",
+    "page": "",
+    "urls": [
+      "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
     ]
   },
   {
