@@ -12752,7 +12752,8 @@
       "https://careers.cisco.com/global/en/job/2035072?ph_id=2035072",
       "https://careers.cisco.com/global/en/job/2035076?ph_id=2035076",
       "https://careers.cisco.com/global/en/job/2035276?ph_id=2035276",
-      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546"
+      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546",
+      "https://careers.cisco.com/global/en/job/2034476?ph_id=2034476"
     ]
   },
   {
@@ -19488,6 +19489,22 @@
     "urls": []
   },
   {
+    "name": "eedu.fa.em3.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "eedu.fa.em3.oraclecloud.com",
+    "domain": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job",
+    "page": "https://eedu.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1003%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605020",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605435",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605453",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606659",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607005",
+      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607174"
+    ]
+  },
+  {
     "name": "efficientcomputer",
     "ats": "greenhouse",
     "identifier": "efficientcomputer",
@@ -25962,6 +25979,7 @@
       "https://go.vansh.nyc/2dx?s=y",
       "https://go.vansh.nyc/2dy?s=y",
       "https://go.vansh.nyc/2e3?s=y",
+      "https://go.vansh.nyc/2e8?s=z",
       "https://go.vansh.nyc/BA?s=y",
       "https://go.vansh.nyc/BB?s=y",
       "https://go.vansh.nyc/BC?s=y",
@@ -26088,8 +26106,7 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y",
-      "https://go.vansh.nyc/2e8?s=z"
+      "https://go.vansh.nyc/i?s=y"
     ]
   },
   {
@@ -34761,7 +34778,8 @@
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Software-Engineer--Java--Cloud---Microservices-_JR26032159-1",
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Software-Engineer--Manulife-Bank-Technology-Team_JR26081644-1",
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686",
-      "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081661"
+      "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081661",
+      "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-Stack-Software-Engineer_JR26120828"
     ]
   },
   {
@@ -42455,7 +42473,9 @@
     "identifier": "pluralsight-careers",
     "domain": "https://pluralsight.wd1.myworkdayjobs.com/careers",
     "page": "https://pluralsight.wd1.myworkdayjobs.com/wday/cxs/pluralsight/careers/jobs",
-    "urls": []
+    "urls": [
+      "https://pluralsight.wd1.myworkdayjobs.com/careers/job/Remote---USA/Software-Engineer---Labs_R0014505"
+    ]
   },
   {
     "name": "plus-2",
@@ -46928,7 +46948,8 @@
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/IND-Hyderabad-GCC/Software-Engineer_R0039272",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/AI-Cybersecurity-Engineer_R0037042",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Infrastructure-Engineer_R0038816",
-      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1"
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1",
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1"
     ]
   },
   {
@@ -55787,22 +55808,6 @@
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96047",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96339",
       "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96340"
-    ]
-  },
-  {
-    "name": "WTW External Careers Site",
-    "ats": "oraclecloud",
-    "identifier": "eedu.fa.em3.oraclecloud.com",
-    "domain": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job",
-    "page": "https://eedu.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1003%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
-    "urls": [
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605020",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605435",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605453",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606659",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607005",
-      "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607174"
     ]
   },
   {
