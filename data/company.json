@@ -12742,6 +12742,7 @@
       "https://careers.cisco.com/global/en/job/2034298?ph_id=2034298",
       "https://careers.cisco.com/global/en/job/2034347?ph_id=2034347",
       "https://careers.cisco.com/global/en/job/2034397?ph_id=2034397",
+      "https://careers.cisco.com/global/en/job/2034476?ph_id=2034476",
       "https://careers.cisco.com/global/en/job/2034560?ph_id=2034560",
       "https://careers.cisco.com/global/en/job/2034667?ph_id=2034667",
       "https://careers.cisco.com/global/en/job/2034672?ph_id=2034672",
@@ -12752,8 +12753,7 @@
       "https://careers.cisco.com/global/en/job/2035072?ph_id=2035072",
       "https://careers.cisco.com/global/en/job/2035076?ph_id=2035076",
       "https://careers.cisco.com/global/en/job/2035276?ph_id=2035276",
-      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546",
-      "https://careers.cisco.com/global/en/job/2034476?ph_id=2034476"
+      "https://careers.cisco.com/global/en/job/2035546?ph_id=2035546"
     ]
   },
   {
@@ -16296,7 +16296,8 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/clovirtualfashion?mode=json",
     "urls": [
-      "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply"
+      "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply",
+      "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply"
     ]
   },
   {
@@ -21451,6 +21452,16 @@
     ]
   },
   {
+    "name": "flexisoftware.applytojob.com",
+    "ats": "custom",
+    "identifier": "flexisoftware.applytojob.com",
+    "domain": "https://flexisoftware.applytojob.com",
+    "page": "",
+    "urls": [
+      "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer"
+    ]
+  },
+  {
     "name": "flint",
     "ats": "ashby",
     "identifier": "flint",
@@ -26106,7 +26117,8 @@
       "https://go.vansh.nyc/Zt?s=y",
       "https://go.vansh.nyc/Zw?s=y",
       "https://go.vansh.nyc/Zy?s=y",
-      "https://go.vansh.nyc/i?s=y"
+      "https://go.vansh.nyc/i?s=y",
+      "https://go.vansh.nyc/2ec?s=z"
     ]
   },
   {
@@ -34745,6 +34757,7 @@
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Associate-Applied-AI-Engineer---GenAI-Systems_JR26091743-2",
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-Stack-Software-Engineer_JR26091896",
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-Stack-Software-Engineer_JR26101403-1",
+      "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-Stack-Software-Engineer_JR26120828",
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-stack-engineer_JR26101255",
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Full-Stack-Software-Engineer---React_JR26091836",
       "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Full-Stack-Software-Engineer_JR26091833-1",
@@ -34778,8 +34791,7 @@
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Software-Engineer--Java--Cloud---Microservices-_JR26032159-1",
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Software-Engineer--Manulife-Bank-Technology-Team_JR26081644-1",
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686",
-      "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081661",
-      "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Full-Stack-Software-Engineer_JR26120828"
+      "https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Waterloo-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081661"
     ]
   },
   {
@@ -46946,10 +46958,10 @@
     "page": "https://seic.wd1.myworkdayjobs.com/wday/cxs/seic/sei_global_services/jobs",
     "urls": [
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/IND-Hyderabad-GCC/Software-Engineer_R0039272",
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/AI-Cybersecurity-Engineer_R0037042",
       "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Infrastructure-Engineer_R0038816",
-      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1",
-      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1"
+      "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1"
     ]
   },
   {
@@ -55579,6 +55591,16 @@
       "https://wing.com/careers/8872472002?gh_jid=8872472002",
       "https://wing.com/careers/8872476002?gh_jid=8872476002",
       "https://wing.com/careers/8872477002?gh_jid=8872477002"
+    ]
+  },
+  {
+    "name": "wingswept.bamboohr.com",
+    "ats": "custom",
+    "identifier": "wingswept.bamboohr.com",
+    "domain": "https://wingswept.bamboohr.com",
+    "page": "",
+    "urls": [
+      "https://wingswept.bamboohr.com/careers/10/"
     ]
   },
   {
